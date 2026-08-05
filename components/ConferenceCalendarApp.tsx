@@ -3,8 +3,9 @@
 import { useMemo, useState } from "react";
 import type { ConferenceRecord, SyncResult, SyncStatusFile } from "@/lib/conference-types";
 import { isStale } from "@/lib/date-utils";
+import { getConferenceRegionLabel } from "@/lib/location-utils";
 import { ConferenceDrawer } from "./ConferenceDrawer";
-import { ConferenceFilters, type CategoryFilter, type TierFilter } from "./ConferenceFilters";
+import { ConferenceFilters, type CategoryFilter, type PriorityFilter } from "./ConferenceFilters";
 import { Header } from "./Header";
 import { Hero } from "./Hero";
 import { SyncStatus } from "./SyncStatus";
@@ -19,18 +20,21 @@ interface Props {
 
 const categoryMatches: Record<CategoryFilter, (value: string) => boolean> = {
   all: () => true,
-  general: (value) => value === "General AI / Machine Learning",
-  nlp: (value) => value === "NLP / LLM",
-  vision: (value) => value === "Computer Vision / Graphics / Multimedia",
-  speech: (value) => value === "Speech / Audio AI",
-  search: (value) => value === "Search / Recommendation / Data Mining",
-  robotics: (value) => value === "Robotics / Embodied AI",
-  other: (value) => value === "Other",
+  ai: (value) => value === "人工智能",
+  data: (value) => value === "数据库/数据挖掘/内容检索",
+  graphics: (value) => value === "计算机图形学与多媒体",
+  systems: (value) => value === "计算机体系结构/并行与分布计算/存储系统",
+  network: (value) => value === "计算机网络",
+  security: (value) => value === "网络与信息安全",
+  software: (value) => value === "软件工程/系统软件/程序设计语言",
+  theory: (value) => value === "计算机科学理论",
+  human: (value) => value === "人机交互与普适计算",
+  cross: (value) => value === "交叉/综合/新兴",
 };
 
 export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, year }: Props) {
   const [query, setQuery] = useState("");
-  const [tier, setTier] = useState<TierFilter>("core");
+  const [priority, setPriority] = useState<PriorityFilter>("甲");
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [selected, setSelected] = useState<ConferenceRecord | null>(null);
   const [syncStatus, setSyncStatus] = useState<SyncStatusFile>(initialSyncStatus);
@@ -40,20 +44,25 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
     return conferences.filter((conference) => {
-      const tierMatch = tier === "all" || conference.tier === tier;
-      const categoryMatch = categoryMatches[category](conference.category);
+      const priorityMatch = conference.priority === priority;
+      const categoryMatch = categoryMatches[category](conference.subject);
       const searchable = [
         conference.name,
         conference.fullName,
         conference.category,
+        conference.subject,
+        conference.priority,
+        `CCF ${conference.ccfRank}`,
+        conference.publisher,
+        getConferenceRegionLabel(conference),
         ...conference.locations.flatMap((location) => [location.city, location.country, location.region, location.venue]),
       ]
         .filter(Boolean)
         .join(" ")
         .toLocaleLowerCase();
-      return tierMatch && categoryMatch && (!normalizedQuery || searchable.includes(normalizedQuery));
+      return priorityMatch && categoryMatch && (!normalizedQuery || searchable.includes(normalizedQuery));
     });
-  }, [category, conferences, query, tier]);
+  }, [category, conferences, priority, query]);
 
   const dated = filtered.filter((conference) => conference.overallStart && conference.overallEnd && conference.status !== "cancelled");
   const tba = filtered.filter((conference) => !conference.overallStart || !conference.overallEnd || conference.status === "tba");
@@ -72,14 +81,14 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
             <span className="stale-note">建议同步后再规划行程</span>
           </div>
         ) : null}
-        <Hero conferences={conferences} year={year} />
+        <Hero conferences={filtered} year={year} priority={priority} />
         <ConferenceFilters
           query={query}
-          tier={tier}
+          priority={priority}
           category={category}
           resultCount={filtered.length}
           onQueryChange={setQuery}
-          onTierChange={setTier}
+          onPriorityChange={setPriority}
           onCategoryChange={setCategory}
         />
         <YearCalendar year={year} conferences={dated} onSelect={setSelected} />

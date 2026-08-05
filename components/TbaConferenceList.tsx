@@ -1,4 +1,7 @@
 import type { ConferenceRecord } from "@/lib/conference-types";
+import { getConferenceRegionLabel } from "@/lib/location-utils";
+
+const priorityLabel = { 甲: "重点", 乙: "关注", 丙: "扩展" } as const;
 
 export function TbaConferenceList({ conferences, onSelect }: { conferences: ConferenceRecord[]; onSelect: (conference: ConferenceRecord) => void }) {
   if (!conferences.length) return null;
@@ -12,8 +15,8 @@ export function TbaConferenceList({ conferences, onSelect }: { conferences: Conf
         {conferences.map((conference) => (
           <button className="tba-card" key={conference.id} onClick={() => onSelect(conference)} type="button">
             <span className="tba-monogram">{conference.name.slice(0, 2)}</span>
-            <span><strong>{conference.name} {conference.year}</strong><small>{conference.fullName}</small></span>
-            <em>{conference.tier === "core" ? "核心" : "更多"}</em><i aria-hidden="true">↗</i>
+            <span><strong>{conference.name} {conference.year}<span>{getConferenceRegionLabel(conference) || "地点待定"}</span></strong><small>{conference.fullName}</small></span>
+            <em data-priority={conference.priority}>{conference.priority} · {priorityLabel[conference.priority]}</em><i aria-hidden="true">↗</i>
           </button>
         ))}
       </div>

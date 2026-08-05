@@ -1,14 +1,16 @@
-# AI Conference Calendar · AI 顶会日历
+# Conference Calendar · 学术会议日历
 
-一个纯本地、面向“参会招聘”规划的 2026 AI 学术会议日历。页面只展示实际举办日期、地点、Main Conference、Workshop、Tutorial、Expo 等参会信息，不包含投稿截止日期、录用通知或 Camera-ready 日期。
+一个纯本地、面向参会与招聘规划的 2026 计算机学术会议日历。会议目录来自用户提供的 `CCF_2026_国际学术会议精选_含权重Tag.xlsx`，UI 默认只显示甲类，避免把 94 个会议同时堆进日历。
 
-数据链路保持严格分离：
+页面只展示会议举办日期、地点、Main Conference、Workshop、Tutorial、Expo 等参会信息，不包含投稿截止日期、录用通知或 Camera-ready 日期。
 
-```text
-官方会议网站 → 本地同步程序 → data/conferences.json → Next.js 页面 → 年度日历
-```
+## 关注级别
 
-普通页面刷新只读取本地 JSON，不会访问会议官网。只有运行同步命令或点击网页右上角“同步官方信息”时，才会检查官方来源。
+- 甲 · 重点：7 个目录会议；2026 年实际展示 6 个，ICCV 当年不举办。
+- 乙 · 关注：23 个目录会议；2026 年实际展示 22 个，NAACL 当年不举办。
+- 丙 · 扩展：64 个目录会议；未核验的 2026 信息保持 TBA。
+
+甲、乙、丙是用户表格中的独立关注权重，不等同于 CCF A/B/C。每条记录同时保留 `priority` 与 `ccfRank`，详情抽屉会分别展示。
 
 ## 本地运行
 
@@ -21,109 +23,97 @@ npm run dev
 
 打开 [http://localhost:3000](http://localhost:3000)。
 
-支持的命令：
+可用命令：
 
 ```bash
-# 只启动网页
-npm run dev
-
-# 检查官方会议网站并安全更新本地 JSON
-npm run sync
-
-# 先同步，再启动网页
-npm run dev:sync
-
-# 代码质量与生产构建
+npm run dev            # 启动网页
+npm run sync           # 检查已配置的官方会议网站
+npm run dev:sync       # 先同步，再启动网页
+npm run validate:data  # 校验目录与年度记录的一致性
 npm run lint
 npm run typecheck
 npm run build
 ```
 
-也可以指定同步年份（页面第一版仍只展示系统当前年份）：
+也可以指定同步年份：
 
 ```bash
 npm run sync -- --year=2027
 ```
 
-## 数据安全原则
+## 数据链路
 
-- 只接受 `config/conference-sources.ts` 中 `officialDomains` 允许的官方域名。
-- 优先解析 JSON-LD，其次 metadata，最后才分析页面正文。
-- 日期附近出现 submission、abstract deadline、paper deadline、notification、camera-ready、author response、rebuttal 等词时会显著降低可信度或排除。
-- 日期附近出现 conference、meeting、venue、program、schedule、workshop、tutorial、expo、held in 等词时才会提高可信度。
-- 页面必须包含正确会议身份和年份，日期范围必须合理，可信度必须达到阈值。
-- 单个网站失败不会中断整个同步；失败、跳过和解析问题写入 `data/sync-status.json`。
-- 新结果不可信、页面为 TBA/tentative、官网 403/500、离线或结构变化时，绝不清空旧数据。
-- 写入使用临时文件加原子替换，异常的 `conferences.json` 不会被同步程序覆盖。
+```text
+官方会议网站 → 本地同步程序 → data/conferences.json → Next.js 页面 → 年度日历
+用户会议表格 → data/conference-catalog.json → 会议白名单、优先级和 CCF 元数据
+```
+
+普通页面刷新只读取本地 JSON。只有运行同步命令或点击网页右上角“同步官方信息”时，才会检查官方来源。
 
 ## 项目结构
 
 ```text
 app/                         Next.js 页面、布局和本地同步 API
-components/                  搜索、筛选、日历、会议条、抽屉、同步状态
+components/                  搜索、优先级筛选、日历、会议详情与地图
 config/conference-sources.ts 官方来源白名单和 parser 路由
-data/conferences.json        当前年度本地会议数据
-data/sync-status.json        最近同步结果和友好错误日志
-lib/conference-types.ts      会议、来源、事件与同步类型
-lib/calendar-utils.ts        月历、跨周分段、重叠与会议状态
-lib/sync/                    抓取、日期规范化、解析、校验、合并和同步编排
-scripts/sync-conferences.ts  npm run sync 命令入口
+data/conference-catalog.json 表格导入的 94 个会议目录
+data/conferences.json        2026 年实际展示记录
+data/sync-status.json        最近同步结果与友好错误日志
+lib/conference-types.ts      会议、目录、来源、事件与同步类型
+lib/calendar-utils.ts        月历、跨周与跨月分段、重叠与会议状态
+lib/location-utils.ts        地区标签与地图坐标
+lib/sync/                    抓取、解析、校验、合并和同步编排
 scripts/parsers/             专门 parser 与 generic fallback
+scripts/validate-conference-data.ts 目录和年度数据校验
 ```
 
 ## 新增一个会议
 
-主要改两个地方：
-
-1. 在 `config/conference-sources.ts` 增加会议系列配置，填写简称、全称、分类、层级、年度 URL 模板、官方域名与 parser。
-2. 在 `data/conferences.json` 增加该年份的初始记录。尚未核实的字段必须使用 `null`、空数组和 `status: "tba"`，并写入 `notes: "Requires official verification"`。
-
-配置示例：
-
-```ts
-{
-  id: "example",
-  name: "EXAMPLE",
-  fullName: "Example AI Conference",
-  category: "General AI / Machine Learning",
-  tier: "additional",
-  currentYearUrl: "https://example.org/{year}/",
-  futureMeetingsUrl: "https://example.org/future-meetings/",
-  officialDomains: ["example.org"],
-  parser: "generic",
-}
-```
-
-`{year}` 会替换为四位年份，`{yearShort}` 会替换为两位年份。
+1. 在 `data/conference-catalog.json` 增加目录条目，填写唯一 `id`、简称、全称、表格学科、CCF 等级、甲乙丙优先级、出版社和目录参考链接。
+2. 如果该会议在 2026 年实际举办，在 `data/conferences.json` 增加同 `seriesId` 的年度记录。未核实日期时使用 `status: "tba"`、日期 `null`、空地点/活动/来源数组，并写入 `notes: "Requires official verification"`。
+3. 如果某年明确不举办，把年份加入目录条目的 `inactiveYears`，不要生成该年的 TBA 卡片。
+4. 如果需要自动同步，再在 `config/conference-sources.ts` 配置官方年度 URL、官方域名和 parser。
+5. 运行 `npm run validate:data`。
 
 ## 修改官方来源
 
-在 `config/conference-sources.ts` 找到对应 `id`，修改 `currentYearUrl`、`futureMeetingsUrl` 或 `officialDomains`。如果官网换域名，必须同时更新 `officialDomains`，否则同步校验会按非官方重定向拒绝结果。UI 组件中没有任何来源配置。
+在 `config/conference-sources.ts` 找到对应 `id`，修改 `currentYearUrl`、`futureMeetingsUrl` 或 `officialDomains`。官网换域名时必须同步更新 `officialDomains`，否则同步器会按非官方重定向拒绝结果。
 
-会议详情里的链接来自 `data/conferences.json` 的 `sources`。同步程序确认新结果后会保留记录中的官方来源；如需增加 Program、Venue 或 Workshop Schedule 链接，可直接在该记录的 `sources` 数组中添加官方页面。
+详情抽屉中的链接来自年度记录的 `sources`。CCF / DBLP 目录链接单独显示为“Catalog reference”，不会被误标为官方日期来源。
 
 ## 增加专门 parser
 
-1. 在 `scripts/parsers/` 新建 `example-parser.ts`，返回 `ParsedConferenceCandidate`。
-2. 在 `lib/conference-types.ts` 的 `ParserName` 联合类型中加入 `"example"`。
-3. 在 `lib/sync/run-sync.ts` 的 `parsers` registry 注册函数。
-4. 将 `config/conference-sources.ts` 对应会议的 `parser` 改为 `"example"`。
-5. 复用 `parseOfficialPage` 与 `extractDateRanges`，只增加该官网稳定、明确的结构提示；不要把某届具体日期硬编码进 parser。
+1. 在 `scripts/parsers/` 新建 parser，返回 `ParsedConferenceCandidate`。
+2. 在 `lib/conference-types.ts` 的 `ParserName` 中加入 parser 名称。
+3. 在 `lib/sync/run-sync.ts` 的 registry 注册函数。
+4. 将来源配置的 `parser` 指向它。
+5. 复用通用日期提取，只增加官网稳定结构的识别规则；不要把某届具体日期硬编码进 parser。
 
-当前专门 parser：ICML、NeurIPS、ICLR、ACL 系列（ACL / EMNLP / EACL / COLING）、CVPR 系列（CVPR / ECCV / WACV）、KDD、AAAI、IEEE 通用、ACM 通用。
+当前专门 parser：ICML、NeurIPS、ICLR、ACL 系列、CVPR 系列、SIGKDD、AAAI、IEEE 通用、ACM 通用。
 
-当前使用 generic fallback：IJCAI、AISTATS、MLSys、COLM、Interspeech、RSS、CoRL、COLT、UAI、BMVC、ACML、AutoML、ALT。
+当前使用 generic fallback 的已配置会议包括：IJCAI / ECAI、COLT、UAI、VLDB、ICAPS、ICCBR、KR、PPSN。AAMAS 等尚未配置可靠年度官方来源的会议不会参与网络同步，只保留本地 TBA。
 
-## 初始数据说明
+## 数据安全原则
 
-2026 初始数据中的 confirmed / partial / postponed 项均带有官方来源。当前 TBA 项包括：CIKM、COLING、WACV、BMVC、3DV、ICDM、ACML、AutoML、ALT。它们不会为了填满日历而使用往年日期推算。
+- 只接受来源配置中 `officialDomains` 允许的官方域名。
+- 优先解析 JSON-LD，其次 metadata，最后分析页面正文。
+- submission、abstract deadline、paper deadline、notification、camera-ready、author response、rebuttal 附近的日期会降权或排除。
+- 页面必须包含正确会议身份和年份，日期范围合理且可信度达到阈值。
+- 单个网站失败不影响其他会议；错误保存到 `data/sync-status.json`。
+- TBA、tentative、403/500、离线、解析失败或官网结构变化都不会清空旧数据。
+- 写入采用临时文件和原子替换；异常 JSON 不会被同步程序覆盖。
 
-ICCV、NAACL、AACL 没有作为 2026 TBA 卡片写入，因为当前配置没有将它们标记为 2026 实际举办会议；ECCV 和 EACL 有 2026 官方页面，因此正常展示。
+## 2026 初始数据状态
+
+- 甲：6 个实际举办记录全部已有日期；ICCV 作为非 2026 会议不展示。
+- 乙：22 个实际举办记录中 20 个已有日期，AAMAS、COLING 保持 TBA；NAACL 不展示。
+- 丙：64 个目录会议中 3 个沿用已有可靠日期，其余 61 个保持 TBA，等待逐项增加官方来源与核验。
 
 ## 已知限制
 
-- 官网结构高度分散；generic parser 以保守为优先，可能跳过真实但表达不标准的信息。
-- 一些已确认会议只公布整体日期，尚未能可靠拆分 Main / Workshop / Tutorial，因此显示为 partial。
-- 多会场会议（例如 NeurIPS 2026）在年度月历使用整个最早至最晚范围，详情抽屉会展示各会场。
-- 同步抓取依赖本机网络环境；某些官网可能主动返回 403。此时旧数据和最后一次可靠验证时间会保留。
-- 第一版保留 `year` 字段与 URL 年份模板，但界面只展示系统当前年份。
+- 表格是会议目录，不是 2026 日程表；除已明确标注的非举办年份外，多年一届会议仍需逐项核验，不能把 TBA 视为已确认举办。
+- 甲类和大部分乙类已有较完整的 2026 信息；丙类当前以目录覆盖和诚实 TBA 为主。
+- 官网结构差异很大，generic parser 会保守跳过表达不明确的真实信息。
+- 部分会议只公布整体日期，无法可靠拆分 Main / Workshop / Tutorial 时显示为 partial。
+- 同步依赖本机网络；官网返回 403 时会继续展示上一次可靠数据。
+- 第一版保留 `year` 和 URL 年份模板，但 UI 只展示系统当前年份。

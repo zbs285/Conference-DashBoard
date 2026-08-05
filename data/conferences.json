@@ -1,63 +1,30 @@
 [
   {
-    "id": "neurips-2026",
-    "seriesId": "neurips",
-    "name": "NeurIPS",
-    "fullName": "Conference on Neural Information Processing Systems",
+    "id": "aaai-2026",
+    "seriesId": "aaai",
+    "name": "AAAI",
+    "fullName": "AAAI Conference on Artificial Intelligence",
     "year": 2026,
     "category": "General AI / Machine Learning",
     "tier": "core",
     "status": "partial",
-    "overallStart": "2026-12-06",
-    "overallEnd": "2026-12-13",
+    "overallStart": "2026-01-20",
+    "overallEnd": "2026-01-27",
     "locations": [
       {
-        "city": "Sydney",
-        "country": "Australia",
+        "city": "Singapore",
+        "country": "Singapore",
         "region": null,
-        "role": "main"
-      },
-      {
-        "city": "Atlanta",
-        "country": "United States",
-        "region": null,
-        "role": "satellite"
-      },
-      {
-        "city": "Paris",
-        "country": "France",
-        "region": null,
-        "role": "satellite"
+        "role": "main",
+        "venue": "Singapore EXPO"
       }
     ],
-    "events": [
-      {
-        "type": "other",
-        "label": "Sydney program",
-        "start": "2026-12-06",
-        "end": "2026-12-12",
-        "locationIndex": 0
-      },
-      {
-        "type": "other",
-        "label": "Atlanta satellite",
-        "start": "2026-12-08",
-        "end": "2026-12-13",
-        "locationIndex": 1
-      },
-      {
-        "type": "other",
-        "label": "Paris satellite",
-        "start": "2026-12-09",
-        "end": "2026-12-13",
-        "locationIndex": 2
-      }
-    ],
+    "events": [],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "Official Conference Website",
-        "url": "https://neurips.cc/Conferences/2026",
+        "label": "AAAI-26 Official Page",
+        "url": "https://aaai.org/conference/aaai/aaai-26/",
         "supports": [
           "overall_dates",
           "location"
@@ -65,7 +32,148 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Venue-specific main, tutorial and workshop schedules are not yet fully separated."
+    "notes": "Overall dates and venue are confirmed; event-day breakdown is not normalized yet.",
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "AAAI",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/aaai/"
+  },
+  {
+    "id": "acl-2026",
+    "seriesId": "acl",
+    "name": "ACL",
+    "fullName": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-07-02",
+    "overallEnd": "2026-07-07",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Manchester Grand Hyatt"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-07-02",
+        "end": "2026-07-02"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-07-03",
+        "end": "2026-07-04"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-05",
+        "end": "2026-07-07"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACL 2026 Official Website",
+        "url": "https://2026.aclweb.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Conference Overview",
+        "url": "https://2026.aclweb.org/program/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "ACL",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/acl/"
+  },
+  {
+    "id": "cvpr-2026",
+    "seriesId": "cvpr",
+    "name": "CVPR",
+    "fullName": "IEEE/CVF Computer Vision and Pattern Recognition Conference",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-06-03",
+    "overallEnd": "2026-06-07",
+    "locations": [
+      {
+        "city": "Denver",
+        "country": "United States",
+        "region": "Colorado",
+        "role": "main",
+        "venue": "Colorado Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-03",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-03",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-05",
+        "end": "2026-06-07"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CVPR 2026 Official Website",
+        "url": "https://cvpr.thecvf.com/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Meeting Dates",
+        "url": "https://cvpr.thecvf.com/Conferences/2026/Dates",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/cvpr/"
   },
   {
     "id": "iclr-2026",
@@ -114,7 +222,12 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "notes": null,
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "OpenReview",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/iclr/index.html"
   },
   {
     "id": "icml-2026",
@@ -183,34 +296,72 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "notes": null,
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icml/"
   },
   {
-    "id": "aaai-2026",
-    "seriesId": "aaai",
-    "name": "AAAI",
-    "fullName": "AAAI Conference on Artificial Intelligence",
+    "id": "neurips-2026",
+    "seriesId": "neurips",
+    "name": "NeurIPS",
+    "fullName": "Conference on Neural Information Processing Systems",
     "year": 2026,
     "category": "General AI / Machine Learning",
     "tier": "core",
     "status": "partial",
-    "overallStart": "2026-01-20",
-    "overallEnd": "2026-01-27",
+    "overallStart": "2026-12-06",
+    "overallEnd": "2026-12-13",
     "locations": [
       {
-        "city": "Singapore",
-        "country": "Singapore",
+        "city": "Sydney",
+        "country": "Australia",
         "region": null,
-        "role": "main",
-        "venue": "Singapore EXPO"
+        "role": "main"
+      },
+      {
+        "city": "Atlanta",
+        "country": "United States",
+        "region": null,
+        "role": "satellite"
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "region": null,
+        "role": "satellite"
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "type": "other",
+        "label": "Sydney program",
+        "start": "2026-12-06",
+        "end": "2026-12-12",
+        "locationIndex": 0
+      },
+      {
+        "type": "other",
+        "label": "Atlanta satellite",
+        "start": "2026-12-08",
+        "end": "2026-12-13",
+        "locationIndex": 1
+      },
+      {
+        "type": "other",
+        "label": "Paris satellite",
+        "start": "2026-12-09",
+        "end": "2026-12-13",
+        "locationIndex": 2
+      }
+    ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "AAAI-26 Official Page",
-        "url": "https://aaai.org/conference/aaai/aaai-26/",
+        "label": "Official Conference Website",
+        "url": "https://neurips.cc/Conferences/2026",
         "supports": [
           "overall_dates",
           "location"
@@ -218,16 +369,164 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Overall dates and venue are confirmed; event-day breakdown is not normalized yet."
+    "notes": "Venue-specific main, tutorial and workshop schedules are not yet fully separated.",
+    "priority": "甲",
+    "ccfRank": "A",
+    "subject": "人工智能",
+    "publisher": "MIT Press",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/nips/"
   },
   {
-    "id": "ijcai-2026",
-    "seriesId": "ijcai",
-    "name": "IJCAI",
-    "fullName": "International Joint Conference on Artificial Intelligence",
+    "id": "aamas-2026",
+    "seriesId": "aamas",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "AAMAS",
+    "fullName": "International Joint Conference on Autonomous Agents and Multi-agent Systems",
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/ifaamas/index.html"
+  },
+  {
+    "id": "acm-mm-2026",
+    "seriesId": "acm-mm",
+    "name": "ACM MM",
+    "fullName": "ACM International Conference on Multimedia",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-11-10",
+    "overallEnd": "2026-11-14",
+    "locations": [
+      {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "region": null,
+        "role": "main",
+        "venue": "Windsor Convention & Expo Center"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACM MM 2026 Official Website",
+        "url": "https://2026.acmmm.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:15.178Z",
+    "notes": "Program-day breakdown is not yet announced in a normalized form.",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "计算机图形学与多媒体",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/mm/"
+  },
+  {
+    "id": "coling-2026",
+    "seriesId": "coling",
+    "name": "COLING",
+    "fullName": "International Conference on Computational Linguistics",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "COLING Conference Series",
+        "url": "https://coling.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "International Committee on Computational Linguistics",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/coling/"
+  },
+  {
+    "id": "colt-2026",
+    "seriesId": "colt",
+    "name": "COLT",
+    "fullName": "Annual Conference on Computational Learning Theory",
     "year": 2026,
     "category": "General AI / Machine Learning",
     "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-06-29",
+    "overallEnd": "2026-07-03",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Bahia Resort Hotel"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-29",
+        "end": "2026-06-29"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-30",
+        "end": "2026-07-03"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "COLT 2026 Official Website",
+        "url": "https://learningtheory.org/colt2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/colt/"
+  },
+  {
+    "id": "ecai-2026",
+    "seriesId": "ecai",
+    "year": 2026,
     "status": "confirmed",
     "overallStart": "2026-08-15",
     "overallEnd": "2026-08-21",
@@ -236,14 +535,13 @@
         "city": "Bremen",
         "country": "Germany",
         "region": null,
-        "role": "main",
-        "venue": "Congress Centrum Bremen / University of Bremen"
+        "role": "main"
       }
     ],
     "events": [
       {
         "type": "workshop",
-        "label": "Workshops & Tutorials",
+        "label": "Workshops",
         "start": "2026-08-15",
         "end": "2026-08-17"
       },
@@ -255,22 +553,16 @@
       },
       {
         "type": "main",
-        "label": "Main Technical Program",
+        "label": "IJCAI-ECAI Main Conference",
         "start": "2026-08-18",
         "end": "2026-08-21"
-      },
-      {
-        "type": "industry",
-        "label": "Industry Day",
-        "start": "2026-08-19",
-        "end": "2026-08-19"
       }
     ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "Official Conference Website",
-        "url": "https://2026.ijcai.org/at-a-glance2/",
+        "label": "IJCAI-ECAI 2026 Official Website",
+        "url": "https://2026.ijcai.org/",
         "supports": [
           "overall_dates",
           "location",
@@ -278,432 +570,17 @@
         ]
       }
     ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
-  },
-  {
-    "id": "aistats-2026",
-    "seriesId": "aistats",
-    "name": "AISTATS",
-    "fullName": "International Conference on Artificial Intelligence and Statistics",
-    "year": 2026,
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "ECAI 2026 is held jointly with IJCAI 2026.",
+    "name": "ECAI",
+    "fullName": "European Conference on Artificial Intelligence",
     "category": "General AI / Machine Learning",
     "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-05-02",
-    "overallEnd": "2026-05-05",
-    "locations": [
-      {
-        "city": "Tangier",
-        "country": "Morocco",
-        "region": null,
-        "role": "main",
-        "venue": "Hilton Tangier Al Houara Resort & Spa"
-      }
-    ],
-    "events": [
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-05-02",
-        "end": "2026-05-04"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops",
-        "start": "2026-05-05",
-        "end": "2026-05-05"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "Official Conference Website",
-        "url": "https://virtual.aistats.org/",
-        "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:11.932Z",
-    "notes": null
-  },
-  {
-    "id": "mlsys-2026",
-    "seriesId": "mlsys",
-    "name": "MLSys",
-    "fullName": "Conference on Machine Learning and Systems",
-    "year": 2026,
-    "category": "General AI / Machine Learning",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-05-18",
-    "overallEnd": "2026-05-22",
-    "locations": [
-      {
-        "city": "Bellevue",
-        "country": "United States",
-        "region": "Washington",
-        "role": "main",
-        "venue": "Hyatt Regency Bellevue"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "Official Conference Website",
-        "url": "https://mlsys.org/Conferences/2026",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:10.594Z",
-    "notes": "Official pages disagree on whether May 17 is part of the attendee program; conservative range uses the public conference header."
-  },
-  {
-    "id": "acl-2026",
-    "seriesId": "acl",
-    "name": "ACL",
-    "fullName": "Annual Meeting of the Association for Computational Linguistics",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-07-02",
-    "overallEnd": "2026-07-07",
-    "locations": [
-      {
-        "city": "San Diego",
-        "country": "United States",
-        "region": "California",
-        "role": "main",
-        "venue": "Manchester Grand Hyatt"
-      }
-    ],
-    "events": [
-      {
-        "type": "tutorial",
-        "label": "Tutorials",
-        "start": "2026-07-02",
-        "end": "2026-07-02"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops",
-        "start": "2026-07-03",
-        "end": "2026-07-04"
-      },
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-07-05",
-        "end": "2026-07-07"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "ACL 2026 Official Website",
-        "url": "https://2026.aclweb.org/",
-        "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      },
-      {
-        "type": "official_program",
-        "label": "Conference Overview",
-        "url": "https://2026.aclweb.org/program/",
-        "supports": [
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
-  },
-  {
-    "id": "emnlp-2026",
-    "seriesId": "emnlp",
-    "name": "EMNLP",
-    "fullName": "Conference on Empirical Methods in Natural Language Processing",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-10-24",
-    "overallEnd": "2026-10-29",
-    "locations": [
-      {
-        "city": "Budapest",
-        "country": "Hungary",
-        "region": null,
-        "role": "main",
-        "venue": "Hungexpo"
-      }
-    ],
-    "events": [
-      {
-        "type": "main",
-        "label": "Conference program",
-        "start": "2026-10-24",
-        "end": "2026-10-29"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "EMNLP 2026 Official Website",
-        "url": "https://2026.emnlp.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Workshop and tutorial dates are still marked TBD by the official site."
-  },
-  {
-    "id": "eacl-2026",
-    "seriesId": "eacl",
-    "name": "EACL",
-    "fullName": "European Chapter of the Association for Computational Linguistics",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-03-24",
-    "overallEnd": "2026-03-29",
-    "locations": [
-      {
-        "city": "Rabat",
-        "country": "Morocco",
-        "region": null,
-        "role": "main"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "EACL 2026 Official Website",
-        "url": "https://2026.eacl.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:12.250Z",
-    "notes": "Overall dates are official; normalized event-day breakdown remains incomplete."
-  },
-  {
-    "id": "colm-2026",
-    "seriesId": "colm",
-    "name": "COLM",
-    "fullName": "Conference on Language Modeling",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-10-06",
-    "overallEnd": "2026-10-09",
-    "locations": [
-      {
-        "city": "San Francisco",
-        "country": "United States",
-        "region": "California",
-        "role": "main",
-        "venue": "Hilton Union Square"
-      }
-    ],
-    "events": [
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-10-06",
-        "end": "2026-10-08"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops",
-        "start": "2026-10-09",
-        "end": "2026-10-09"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "COLM Official Website",
-        "url": "https://colmweb.org/",
-        "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:12.307Z",
-    "notes": null
-  },
-  {
-    "id": "interspeech-2026",
-    "seriesId": "interspeech",
-    "name": "Interspeech",
-    "fullName": "Conference of the International Speech Communication Association",
-    "year": 2026,
-    "category": "Speech / Audio AI",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-09-28",
-    "overallEnd": "2026-10-01",
-    "locations": [
-      {
-        "city": "Sydney",
-        "country": "Australia",
-        "region": null,
-        "role": "main"
-      }
-    ],
-    "events": [
-      {
-        "type": "main",
-        "label": "Conference program",
-        "start": "2026-09-28",
-        "end": "2026-10-01"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "ISCA Event Page",
-        "url": "https://www.isca-speech.org/event-5462701",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Satellite events are separate and not included in the overall range."
-  },
-  {
-    "id": "icassp-2026",
-    "seriesId": "icassp",
-    "name": "ICASSP",
-    "fullName": "IEEE International Conference on Acoustics, Speech and Signal Processing",
-    "year": 2026,
-    "category": "Speech / Audio AI",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-05-04",
-    "overallEnd": "2026-05-08",
-    "locations": [
-      {
-        "city": "Barcelona",
-        "country": "Spain",
-        "region": null,
-        "role": "main",
-        "venue": "CCIB"
-      }
-    ],
-    "events": [
-      {
-        "type": "workshop",
-        "label": "Satellite Workshops",
-        "start": "2026-05-04",
-        "end": "2026-05-04"
-      },
-      {
-        "type": "main",
-        "label": "Conference program",
-        "start": "2026-05-04",
-        "end": "2026-05-08"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "ICASSP 2026 Official Website",
-        "url": "https://2026.ieeeicassp.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "The overall program and workshop day overlap on May 4."
-  },
-  {
-    "id": "cvpr-2026",
-    "seriesId": "cvpr",
-    "name": "CVPR",
-    "fullName": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-06-03",
-    "overallEnd": "2026-06-07",
-    "locations": [
-      {
-        "city": "Denver",
-        "country": "United States",
-        "region": "Colorado",
-        "role": "main",
-        "venue": "Colorado Convention Center"
-      }
-    ],
-    "events": [
-      {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-06-03",
-        "end": "2026-06-04"
-      },
-      {
-        "type": "tutorial",
-        "label": "Tutorials",
-        "start": "2026-06-03",
-        "end": "2026-06-04"
-      },
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-06-05",
-        "end": "2026-06-07"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "CVPR 2026 Official Website",
-        "url": "https://cvpr.thecvf.com/Conferences/2026",
-        "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      },
-      {
-        "type": "official_program",
-        "label": "Meeting Dates",
-        "url": "https://cvpr.thecvf.com/Conferences/2026/Dates",
-        "supports": [
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "IOS Press",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ecai/"
   },
   {
     "id": "eccv-2026",
@@ -764,415 +641,198 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T04:40:13.660Z",
-    "notes": null
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/eccv/"
   },
   {
-    "id": "siggraph-2026",
-    "seriesId": "siggraph",
-    "name": "SIGGRAPH",
-    "fullName": "ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques",
+    "id": "emnlp-2026",
+    "seriesId": "emnlp",
+    "name": "EMNLP",
+    "fullName": "Conference on Empirical Methods in Natural Language Processing",
     "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
+    "category": "NLP / LLM",
     "tier": "core",
     "status": "partial",
-    "overallStart": "2026-07-19",
-    "overallEnd": "2026-07-23",
+    "overallStart": "2026-10-24",
+    "overallEnd": "2026-10-29",
     "locations": [
       {
-        "city": "Los Angeles",
-        "country": "United States",
-        "region": "California",
-        "role": "main",
-        "venue": "Los Angeles Convention Center"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "SIGGRAPH 2026 Official Website",
-        "url": "https://s2026.siggraph.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:15.073Z",
-    "notes": "Overall dates are confirmed; event-type breakdown is not normalized."
-  },
-  {
-    "id": "siggraph-asia-2026",
-    "seriesId": "siggraph-asia",
-    "name": "SIGGRAPH Asia",
-    "fullName": "ACM SIGGRAPH Conference and Exhibition on Computer Graphics in Asia",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-12-01",
-    "overallEnd": "2026-12-04",
-    "locations": [
-      {
-        "city": "Kuala Lumpur",
-        "country": "Malaysia",
+        "city": "Budapest",
+        "country": "Hungary",
         "region": null,
         "role": "main",
-        "venue": "Kuala Lumpur Convention Centre"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "ACM SIGGRAPH Announcement",
-        "url": "https://blog.siggraph.org/2026/06/get-to-know-the-siggraph-asia-2026-committee.html/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Overall dates are confirmed; detailed program is not normalized."
-  },
-  {
-    "id": "acm-mm-2026",
-    "seriesId": "acm-mm",
-    "name": "ACM MM",
-    "fullName": "ACM International Conference on Multimedia",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-11-10",
-    "overallEnd": "2026-11-14",
-    "locations": [
-      {
-        "city": "Rio de Janeiro",
-        "country": "Brazil",
-        "region": null,
-        "role": "main",
-        "venue": "Windsor Convention & Expo Center"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "ACM MM 2026 Official Website",
-        "url": "https://2026.acmmm.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:15.178Z",
-    "notes": "Program-day breakdown is not yet announced in a normalized form."
-  },
-  {
-    "id": "kdd-2026",
-    "seriesId": "kdd",
-    "name": "KDD",
-    "fullName": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
-    "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-08-09",
-    "overallEnd": "2026-08-13",
-    "locations": [
-      {
-        "city": "Jeju",
-        "country": "South Korea",
-        "region": null,
-        "role": "main",
-        "venue": "International Convention Center Jeju"
+        "venue": "Hungexpo"
       }
     ],
     "events": [
       {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-08-09",
-        "end": "2026-08-10"
-      },
-      {
-        "type": "tutorial",
-        "label": "Tutorials",
-        "start": "2026-08-09",
-        "end": "2026-08-10"
-      },
-      {
         "type": "main",
-        "label": "Main Conference",
-        "start": "2026-08-11",
-        "end": "2026-08-13"
+        "label": "Conference program",
+        "start": "2026-10-24",
+        "end": "2026-10-29"
       }
     ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "KDD 2026 Official Website",
-        "url": "https://kdd2026.kdd.org/",
+        "label": "EMNLP 2026 Official Website",
+        "url": "https://2026.emnlp.org/",
         "supports": [
           "overall_dates",
-          "location"
-        ]
-      },
-      {
-        "type": "official_program",
-        "label": "Schedule at a Glance",
-        "url": "https://kdd2026.kdd.org/schedule-at-a-glance/",
-        "supports": [
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
-  },
-  {
-    "id": "www-2026",
-    "seriesId": "www",
-    "name": "The Web Conference",
-    "fullName": "ACM Web Conference (WWW)",
-    "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "core",
-    "status": "postponed",
-    "overallStart": "2026-06-29",
-    "overallEnd": "2026-07-03",
-    "locations": [
-      {
-        "city": "Dubai",
-        "country": "United Arab Emirates",
-        "region": null,
-        "role": "main",
-        "venue": "InterContinental Dubai Festival City"
-      }
-    ],
-    "events": [
-      {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-06-29",
-        "end": "2026-06-30"
-      },
-      {
-        "type": "tutorial",
-        "label": "Tutorials",
-        "start": "2026-06-29",
-        "end": "2026-06-30"
-      },
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-07-01",
-        "end": "2026-07-03"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "The Web Conference 2026",
-        "url": "https://www2026.thewebconf.org/important-dates.html",
-        "supports": [
-          "overall_dates",
-          "events",
-          "status"
-        ]
-      },
-      {
-        "type": "official_conference_site",
-        "label": "Official Venue Page",
-        "url": "https://www2026.thewebconf.org/attending/venue.html",
-        "supports": [
           "location"
         ]
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Official site states that the conference was postponed to these dates."
+    "notes": "Workshop and tutorial dates are still marked TBD by the official site.",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "ACL",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/emnlp/"
   },
   {
-    "id": "sigir-2026",
-    "seriesId": "sigir",
-    "name": "SIGIR",
-    "fullName": "ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "id": "icaps-2026",
+    "seriesId": "icaps",
     "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "core",
     "status": "partial",
-    "overallStart": "2026-07-20",
-    "overallEnd": "2026-07-24",
+    "overallStart": "2026-06-27",
+    "overallEnd": "2026-07-02",
     "locations": [
       {
-        "city": "Melbourne",
-        "country": "Australia",
+        "city": "Dublin",
+        "country": "Ireland",
         "region": null,
         "role": "main",
-        "venue": "Melbourne Convention and Exhibition Centre"
+        "venue": "Clayton Hotel Burlington Road"
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-06-27",
+        "end": "2026-07-02"
+      }
+    ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "SIGIR 2026 Official Website",
-        "url": "https://sigir2026.org/",
+        "label": "ICAPS 2026 Official Website",
+        "url": "https://icaps26.icaps-conference.org/",
         "supports": [
           "overall_dates",
           "location"
         ]
       }
     ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Detailed event-day breakdown is not normalized."
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Overall dates, city and venue are official; detailed program phases require verification.",
+    "name": "ICAPS",
+    "fullName": "International Conference on Automated Planning and Scheduling",
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "AAAI",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/icaps/index.html"
   },
   {
-    "id": "wsdm-2026",
-    "seriesId": "wsdm",
-    "name": "WSDM",
-    "fullName": "ACM International Conference on Web Search and Data Mining",
+    "id": "iccbr-2026",
+    "seriesId": "iccbr",
     "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-02-22",
-    "overallEnd": "2026-02-26",
+    "status": "partial",
+    "overallStart": "2026-08-13",
+    "overallEnd": "2026-08-16",
     "locations": [
       {
-        "city": "Boise",
-        "country": "United States",
-        "region": "Idaho",
-        "role": "main",
-        "venue": "Boise Centre"
+        "city": "Bremen",
+        "country": "Germany",
+        "region": null,
+        "role": "main"
       }
     ],
     "events": [
       {
-        "type": "tutorial",
-        "label": "Tutorials & Industry Day",
-        "start": "2026-02-22",
-        "end": "2026-02-22"
-      },
-      {
         "type": "main",
-        "label": "Main Conference",
-        "start": "2026-02-23",
-        "end": "2026-02-25"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops / WSDM Day",
-        "start": "2026-02-26",
-        "end": "2026-02-26"
+        "label": "Conference program",
+        "start": "2026-08-13",
+        "end": "2026-08-16"
       }
     ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "WSDM 2026 Official Website",
-        "url": "https://wsdm-conference.org/2026/",
+        "label": "ICCBR 2026 Official Website",
+        "url": "https://2026.iccbr.org/",
         "supports": [
           "overall_dates",
           "location"
         ]
-      },
-      {
-        "type": "official_program",
-        "label": "Official Calls",
-        "url": "https://wsdm-conference.org/2026/index.php/call-for-workshops/",
-        "supports": [
-          "events"
-        ]
       }
     ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Overall dates and location are official; detailed program phases require verification.",
+    "name": "ICCBR",
+    "fullName": "International Conference on Case-Based Reasoning",
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/iccbr/"
   },
   {
-    "id": "recsys-2026",
-    "seriesId": "recsys",
-    "name": "RecSys",
-    "fullName": "ACM Conference on Recommender Systems",
+    "id": "icde-2026",
+    "seriesId": "icde",
     "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-09-28",
-    "overallEnd": "2026-10-02",
+    "status": "partial",
+    "overallStart": "2026-05-04",
+    "overallEnd": "2026-05-08",
     "locations": [
       {
-        "city": "Minneapolis",
-        "country": "United States",
-        "region": "Minnesota",
-        "role": "main",
-        "venue": "Marriott City Center"
+        "city": "Montréal",
+        "country": "Canada",
+        "region": "Québec",
+        "role": "main"
       }
     ],
     "events": [
       {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-09-28",
-        "end": "2026-09-28"
-      },
-      {
         "type": "main",
-        "label": "Main Sessions",
-        "start": "2026-09-29",
-        "end": "2026-10-01"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-10-02",
-        "end": "2026-10-02"
+        "label": "Conference program",
+        "start": "2026-05-04",
+        "end": "2026-05-08"
       }
     ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "RecSys 2026 Official Website",
-        "url": "https://recsys.acm.org/recsys26/",
+        "label": "ICDE 2026 Official Website",
+        "url": "https://icde2026.github.io/",
         "supports": [
           "overall_dates",
-          "location",
-          "events"
+          "location"
         ]
       }
     ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Doctoral symposium on Sep 27 is tentative and excluded from the overall range."
-  },
-  {
-    "id": "cikm-2026",
-    "seriesId": "cikm",
-    "name": "CIKM",
-    "fullName": "ACM International Conference on Information and Knowledge Management",
-    "year": 2026,
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Overall dates and location are official; detailed program phases require verification.",
+    "name": "ICDE",
+    "fullName": "IEEE International Conference on Data Engineering",
     "category": "Search / Recommendation / Data Mining",
     "tier": "core",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "CIKM Conference Series",
-        "url": "https://www.cikmconference.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "数据库/数据挖掘/内容检索",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icde/"
   },
   {
     "id": "icra-2026",
@@ -1240,16 +900,1495 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icra/"
+  },
+  {
+    "id": "ieee-vis-2026",
+    "seriesId": "ieee-vis",
+    "year": 2026,
+    "status": "partial",
+    "overallStart": "2026-11-09",
+    "overallEnd": "2026-11-13",
+    "locations": [
+      {
+        "city": "Boston",
+        "country": "United States",
+        "region": "Massachusetts",
+        "role": "main"
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "region": null,
+        "role": "satellite"
+      },
+      {
+        "city": "Tianjin",
+        "country": "China",
+        "region": null,
+        "role": "satellite"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Global conference week",
+        "start": "2026-11-09",
+        "end": "2026-11-13"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "IEEE VIS Official Website",
+        "url": "https://ieeevis.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Official 2026 dates and the Boston, Paris and Tianjin locations are published; local program breakdowns require verification.",
+    "name": "IEEE VIS",
+    "fullName": "IEEE Visualization Conference",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "计算机图形学与多媒体",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/visualization/index.html"
+  },
+  {
+    "id": "ijcai-2026",
+    "seriesId": "ijcai",
+    "name": "IJCAI",
+    "fullName": "International Joint Conference on Artificial Intelligence",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-08-15",
+    "overallEnd": "2026-08-21",
+    "locations": [
+      {
+        "city": "Bremen",
+        "country": "Germany",
+        "region": null,
+        "role": "main",
+        "venue": "Congress Centrum Bremen / University of Bremen"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-08-15",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-15",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "main",
+        "label": "Main Technical Program",
+        "start": "2026-08-18",
+        "end": "2026-08-21"
+      },
+      {
+        "type": "industry",
+        "label": "Industry Day",
+        "start": "2026-08-19",
+        "end": "2026-08-19"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://2026.ijcai.org/at-a-glance2/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Morgan Kaufmann",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ijcai/"
+  },
+  {
+    "id": "kr-2026",
+    "seriesId": "kr",
+    "year": 2026,
+    "status": "confirmed",
+    "overallStart": "2026-07-18",
+    "overallEnd": "2026-07-25",
+    "locations": [
+      {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "region": null,
+        "role": "main"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Opening Workshops",
+        "start": "2026-07-18",
+        "end": "2026-07-19"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-20",
+        "end": "2026-07-23"
+      },
+      {
+        "type": "workshop",
+        "label": "Closing Workshops",
+        "start": "2026-07-24",
+        "end": "2026-07-25"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "KR 2026 Official Website",
+        "url": "https://kr.org/KR2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": null,
+    "name": "KR",
+    "fullName": "International Conference on Principles of Knowledge Representation and Reasoning",
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Morgan Kaufmann",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/kr/"
+  },
+  {
+    "id": "ppsn-2026",
+    "seriesId": "ppsn",
+    "year": 2026,
+    "status": "confirmed",
+    "overallStart": "2026-08-29",
+    "overallEnd": "2026-09-02",
+    "locations": [
+      {
+        "city": "Trento",
+        "country": "Italy",
+        "region": null,
+        "role": "main"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-08-29",
+        "end": "2026-08-29"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-29",
+        "end": "2026-08-29"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-30",
+        "end": "2026-09-02"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "PPSN 2026 Official Website",
+        "url": "https://ppsn2026.disi.unitn.it/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": null,
+    "name": "PPSN",
+    "fullName": "Parallel Problem Solving from Nature",
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ppsn/"
+  },
+  {
+    "id": "siggraph-2026",
+    "seriesId": "siggraph",
+    "name": "SIGGRAPH",
+    "fullName": "ACM Special Interest Group on Computer Graphics",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-07-19",
+    "overallEnd": "2026-07-23",
+    "locations": [
+      {
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Los Angeles Convention Center"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGGRAPH 2026 Official Website",
+        "url": "https://s2026.siggraph.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:15.073Z",
+    "notes": "Overall dates are confirmed; event-type breakdown is not normalized.",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "计算机图形学与多媒体",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/siggraph/index.html"
+  },
+  {
+    "id": "sigir-2026",
+    "seriesId": "sigir",
+    "name": "SIGIR",
+    "fullName": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-07-20",
+    "overallEnd": "2026-07-24",
+    "locations": [
+      {
+        "city": "Melbourne",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "Melbourne Convention and Exhibition Centre"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGIR 2026 Official Website",
+        "url": "https://sigir2026.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Detailed event-day breakdown is not normalized.",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "数据库/数据挖掘/内容检索",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sigir/"
+  },
+  {
+    "id": "kdd-2026",
+    "seriesId": "kdd",
+    "name": "SIGKDD",
+    "fullName": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-08-09",
+    "overallEnd": "2026-08-13",
+    "locations": [
+      {
+        "city": "Jeju",
+        "country": "South Korea",
+        "region": null,
+        "role": "main",
+        "venue": "International Convention Center Jeju"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-08-09",
+        "end": "2026-08-10"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-09",
+        "end": "2026-08-10"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-11",
+        "end": "2026-08-13"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "KDD 2026 Official Website",
+        "url": "https://kdd2026.kdd.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Schedule at a Glance",
+        "url": "https://kdd2026.kdd.org/schedule-at-a-glance/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "数据库/数据挖掘/内容检索",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/kdd/"
+  },
+  {
+    "id": "sigmod-2026",
+    "seriesId": "sigmod",
+    "year": 2026,
+    "status": "partial",
+    "overallStart": "2026-05-31",
+    "overallEnd": "2026-06-05",
+    "locations": [
+      {
+        "city": "Bengaluru",
+        "country": "India",
+        "region": null,
+        "role": "main"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-05-31",
+        "end": "2026-06-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGMOD 2026 Official Website",
+        "url": "https://2026.sigmod.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Overall dates and location are official; detailed program phases require verification.",
+    "name": "SIGMOD",
+    "fullName": "ACM SIGMOD Conference",
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "数据库/数据挖掘/内容检索",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sigmod/"
+  },
+  {
+    "id": "uai-2026",
+    "seriesId": "uai",
+    "name": "UAI",
+    "fullName": "Conference on Uncertainty in Artificial Intelligence",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-08-17",
+    "overallEnd": "2026-08-21",
+    "locations": [
+      {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": null,
+        "role": "main",
+        "venue": "KIT Events"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-17",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-18",
+        "end": "2026-08-20"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-08-21",
+        "end": "2026-08-21"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "UAI 2026 Official Website",
+        "url": "https://www.auai.org/uai2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null,
+    "priority": "乙",
+    "ccfRank": "B",
+    "subject": "人工智能",
+    "publisher": "AUAI",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/uai/"
+  },
+  {
+    "id": "vldb-2026",
+    "seriesId": "vldb",
+    "year": 2026,
+    "status": "partial",
+    "overallStart": "2026-08-31",
+    "overallEnd": "2026-09-04",
+    "locations": [
+      {
+        "city": "Boston",
+        "country": "United States",
+        "region": "Massachusetts",
+        "role": "main"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-08-31",
+        "end": "2026-09-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "VLDB 2026 Official Website",
+        "url": "https://vldb.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": "Overall dates and location are official; detailed program phases require verification.",
+    "name": "VLDB",
+    "fullName": "International Conference on Very Large Data Bases",
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "数据库/数据挖掘/内容检索",
+    "publisher": "Morgan Kaufmann/ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/vldb/"
+  },
+  {
+    "id": "vr-2026",
+    "seriesId": "vr",
+    "year": 2026,
+    "status": "confirmed",
+    "overallStart": "2026-03-21",
+    "overallEnd": "2026-03-25",
+    "locations": [
+      {
+        "city": "Daegu",
+        "country": "South Korea",
+        "region": null,
+        "role": "main",
+        "venue": "EXCO"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-03-21",
+        "end": "2026-03-22"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-03-21",
+        "end": "2026-03-22"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-03-23",
+        "end": "2026-03-25"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "IEEE VR 2026 Official Website",
+        "url": "https://ieeevr.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T10:00:00Z",
+    "notes": null,
+    "name": "VR",
+    "fullName": "IEEE Conference on Virtual Reality and 3D User Interfaces （原IEEE Virtual Reality）",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "priority": "乙",
+    "ccfRank": "A",
+    "subject": "计算机图形学与多媒体",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/vr/"
+  },
+  {
+    "id": "accv-2026",
+    "seriesId": "accv",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ACCV",
+    "fullName": "Asian Conference on Computer Vision",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/accv/"
+  },
+  {
+    "id": "usenix-atc-2026",
+    "seriesId": "usenix-atc",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ACM SIGOPS ATC",
+    "fullName": "ACM SIGOPS Annual Technical Conference",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/usenix/index.html"
+  },
+  {
+    "id": "acml-2026",
+    "seriesId": "acml",
+    "name": "ACML",
+    "fullName": "Asian Conference on Machine Learning",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ACML Conference Series",
+        "url": "https://www.acml-conf.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "JMLR",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/acml/"
+  },
+  {
+    "id": "aistats-2026",
+    "seriesId": "aistats",
+    "name": "AISTATS",
+    "fullName": "International Conference on Artificial Intelligence and Statistics",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "confirmed",
+    "overallStart": "2026-05-02",
+    "overallEnd": "2026-05-05",
+    "locations": [
+      {
+        "city": "Tangier",
+        "country": "Morocco",
+        "region": null,
+        "role": "main",
+        "venue": "Hilton Tangier Al Houara Resort & Spa"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-02",
+        "end": "2026-05-04"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-05-05",
+        "end": "2026-05-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://virtual.aistats.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:11.932Z",
+    "notes": null,
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "JMLR",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/aistats/"
+  },
+  {
+    "id": "alt-2026",
+    "seriesId": "alt",
+    "name": "ALT",
+    "fullName": "International Conference on Algorithmic Learning Theory",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ALT Conference Series",
+        "url": "https://algorithmiclearningtheory.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/alt/"
+  },
+  {
+    "id": "ase-2026",
+    "seriesId": "ase",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ASE",
+    "fullName": "International Conference on Automated Software Engineering",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "IEEE/ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/kbse/"
+  },
+  {
+    "id": "asplos-2026",
+    "seriesId": "asplos",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ASPLOS",
+    "fullName": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/asplos/"
+  },
+  {
+    "id": "bmvc-2026",
+    "seriesId": "bmvc",
+    "name": "BMVC",
+    "fullName": "British Machine Vision Conference",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "BMVC Conference Series",
+        "url": "https://www.bmvc.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "British Machine Vision Association",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/bmvc/"
+  },
+  {
+    "id": "cav-2026",
+    "seriesId": "cav",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CAV",
+    "fullName": "International Conference on Computer Aided Verification",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机科学理论",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/cav/"
+  },
+  {
+    "id": "ccs-2026",
+    "seriesId": "ccs",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CCS",
+    "fullName": "ACM Conference on Computer and Communications Security",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ccs/"
+  },
+  {
+    "id": "chi-2026",
+    "seriesId": "chi",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CHI",
+    "fullName": "ACM Conference on Human Factors in Computing Systems",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "人机交互与普适计算",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/chi"
+  },
+  {
+    "id": "conll-2026",
+    "seriesId": "conll",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CoNLL",
+    "fullName": "Conference on Computational Natural Language Learning",
+    "category": "NLP / LLM",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Association for Computational Linguistics",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/conll"
+  },
+  {
+    "id": "crypto-2026",
+    "seriesId": "crypto",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CRYPTO",
+    "fullName": "International Cryptology Conference",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/crypto/"
+  },
+  {
+    "id": "cscw-2026",
+    "seriesId": "cscw",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "CSCW",
+    "fullName": "ACM Conference On Computer-Supported Cooperative Work And Social Computing",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "人机交互与普适计算",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/cscw"
+  },
+  {
+    "id": "dac-2026",
+    "seriesId": "dac",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "DAC",
+    "fullName": "Design Automation Conference",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "ACM",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/dac/"
+  },
+  {
+    "id": "dai-2026",
+    "seriesId": "dai",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "DAI",
+    "fullName": "International Conference on Distributed Artificial Intelligence",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "ACM/Springer",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/dai2/index.html"
+  },
+  {
+    "id": "eurocrypt-2026",
+    "seriesId": "eurocrypt",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "EUROCRYPT",
+    "fullName": "International Conference on the Theory and Applications of Cryptographic Techniques",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/eurocrypt/"
+  },
+  {
+    "id": "eurosys-2026",
+    "seriesId": "eurosys",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "EuroSys",
+    "fullName": "European Conference on Computer Systems",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/eurosys/"
+  },
+  {
+    "id": "fast-2026",
+    "seriesId": "fast",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "FAST",
+    "fullName": "USENIX Conference on File and Storage Technologies",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "USENIX",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/fast/"
+  },
+  {
+    "id": "fg-2026",
+    "seriesId": "fg",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "FG",
+    "fullName": "IEEE International Conference on Automatic Face and Gesture Recognition",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/fgr/"
+  },
+  {
+    "id": "fm-2026",
+    "seriesId": "fm",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "FM",
+    "fullName": "International Symposium on Formal Methods",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "FME",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/fm/"
+  },
+  {
+    "id": "focs-2026",
+    "seriesId": "focs",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "FOCS",
+    "fullName": "IEEE Annual Symposium on Foundations of Computer Science",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机科学理论",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/focs/"
+  },
+  {
+    "id": "fse-2026",
+    "seriesId": "fse",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "FSE",
+    "fullName": "ACM International Conference on the Foundations of Software Engineering",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sigsoft/"
+  },
+  {
+    "id": "gecco-2026",
+    "seriesId": "gecco",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "GECCO",
+    "fullName": "Genetic and Evolutionary Computation Conference",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/gecco/"
+  },
+  {
+    "id": "hpca-2026",
+    "seriesId": "hpca",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "HPCA",
+    "fullName": "IEEE International Symposium on High Performance Computer Architecture",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/hpca/"
+  },
+  {
+    "id": "hpdc-2026",
+    "seriesId": "hpdc",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "HPDC",
+    "fullName": "The International ACM Symposium on High-Performance Parallel and Distributed Computing",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/hpdc/"
+  },
+  {
+    "id": "icann-2026",
+    "seriesId": "icann",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICANN",
+    "fullName": "International Conference on Artificial Neural Networks",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icann/"
+  },
+  {
+    "id": "icdar-2026",
+    "seriesId": "icdar",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICDAR",
+    "fullName": "International Conference on Document Analysis and Recognition",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icdar/"
+  },
+  {
+    "id": "iconip-2026",
+    "seriesId": "iconip",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICONIP",
+    "fullName": "International Conference on Neural Information Processing",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/iconip/"
+  },
+  {
+    "id": "icpr-2026",
+    "seriesId": "icpr",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICPR",
+    "fullName": "International Conference on Pattern Recognition",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icpr/"
+  },
+  {
+    "id": "icse-2026",
+    "seriesId": "icse",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICSE",
+    "fullName": "International Conference on Software Engineering",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "IEEE/ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icse/"
+  },
+  {
+    "id": "ictai-2026",
+    "seriesId": "ictai",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ICTAI",
+    "fullName": "IEEE International Conference on Tools with Artificial Intelligence",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ictai/"
+  },
+  {
+    "id": "ieee-cec-2026",
+    "seriesId": "ieee-cec",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "IEEE CEC",
+    "fullName": "Congress on Evolutionary Computation",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/cec/index.html"
+  },
+  {
+    "id": "ijcb-2026",
+    "seriesId": "ijcb",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "IJCB",
+    "fullName": "International Joint Conference on Biometrics",
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/icb/"
+  },
+  {
+    "id": "ijcnn-2026",
+    "seriesId": "ijcnn",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "IJCNN",
+    "fullName": "International Joint Conference on Neural Networks",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ijcnn/"
+  },
+  {
+    "id": "ilp-2026",
+    "seriesId": "ilp",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ILP",
+    "fullName": "International Conference on Inductive Logic Programming",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ilp/"
+  },
+  {
+    "id": "infocom-2026",
+    "seriesId": "infocom",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "INFOCOM",
+    "fullName": "IEEE International Conference on Computer Communications",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机网络",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/infocom/"
   },
   {
     "id": "iros-2026",
     "seriesId": "iros",
     "name": "IROS",
-    "fullName": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "fullName": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
     "year": 2026,
     "category": "Robotics / Embodied AI",
-    "tier": "core",
+    "tier": "additional",
     "status": "confirmed",
     "overallStart": "2026-09-27",
     "overallEnd": "2026-10-01",
@@ -1303,110 +2442,581 @@
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
+    "notes": null,
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/iros/"
   },
   {
-    "id": "rss-2026",
-    "seriesId": "rss",
-    "name": "RSS",
-    "fullName": "Robotics: Science and Systems",
+    "id": "isca-2026",
+    "seriesId": "isca",
     "year": 2026,
-    "category": "Robotics / Embodied AI",
-    "tier": "core",
-    "status": "partial",
-    "overallStart": "2026-07-13",
-    "overallEnd": "2026-07-17",
-    "locations": [
-      {
-        "city": "Sydney",
-        "country": "Australia",
-        "region": null,
-        "role": "main",
-        "venue": "ICC Sydney / University of Technology Sydney"
-      }
-    ],
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
     "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "RSS 2026 Official Website",
-        "url": "https://roboticsconference.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:18.974Z",
-    "notes": "Overall dates are confirmed; the main/workshop split is not normalized."
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ISCA",
+    "fullName": "International Symposium on Computer Architecture",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "IEEE/ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/isca/"
   },
   {
-    "id": "corl-2026",
-    "seriesId": "corl",
-    "name": "CoRL",
-    "fullName": "Conference on Robot Learning",
+    "id": "issta-2026",
+    "seriesId": "issta",
     "year": 2026,
-    "category": "Robotics / Embodied AI",
-    "tier": "core",
-    "status": "confirmed",
-    "overallStart": "2026-11-09",
-    "overallEnd": "2026-11-12",
-    "locations": [
-      {
-        "city": "Austin",
-        "country": "United States",
-        "region": "Texas",
-        "role": "main",
-        "venue": "JW Marriott Austin"
-      }
-    ],
-    "events": [
-      {
-        "type": "workshop",
-        "label": "Workshops & Tutorials",
-        "start": "2026-11-09",
-        "end": "2026-11-09"
-      },
-      {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-11-10",
-        "end": "2026-11-12"
-      }
-    ],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "CoRL 2026 Official Website",
-        "url": "https://2026.corl.org/home",
-        "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:21.980Z",
-    "notes": null
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "ISSTA",
+    "fullName": "International Symposium on Software Testing and Analysis",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/issta/"
   },
   {
-    "id": "colt-2026",
-    "seriesId": "colt",
-    "name": "COLT",
-    "fullName": "Conference on Learning Theory",
+    "id": "ksem-2026",
+    "seriesId": "ksem",
     "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "KSEM",
+    "fullName": "International conference on Knowledge Science, Engineering and Management",
     "category": "General AI / Machine Learning",
     "tier": "additional",
-    "status": "confirmed",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ksem/"
+  },
+  {
+    "id": "lics-2026",
+    "seriesId": "lics",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "LICS",
+    "fullName": "ACM/IEEE Symposium on Logic in Computer Science",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机科学理论",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/lics/"
+  },
+  {
+    "id": "micro-2026",
+    "seriesId": "micro",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "MICRO",
+    "fullName": "IEEE/ACM International Symposium on Microarchitecture",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "IEEE/ACM",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/micro/index.html"
+  },
+  {
+    "id": "mobicom-2026",
+    "seriesId": "mobicom",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "MobiCom",
+    "fullName": "ACM International Conference on Mobile Computing and Networking",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机网络",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/mobicom/"
+  },
+  {
+    "id": "ndss-2026",
+    "seriesId": "ndss",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "NDSS",
+    "fullName": "Network and Distributed System Security Symposium",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "ISOC",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ndss/"
+  },
+  {
+    "id": "nlpcc-2026",
+    "seriesId": "nlpcc",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "NLPCC",
+    "fullName": "CCF International Conference on Natural Language Processing and Chinese Computing",
+    "category": "NLP / LLM",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/nlpcc/"
+  },
+  {
+    "id": "nsdi-2026",
+    "seriesId": "nsdi",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "NSDI",
+    "fullName": "Symposium on Network System Design and Implementation",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机网络",
+    "publisher": "USENIX",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/nsdi/"
+  },
+  {
+    "id": "oopsla-2026",
+    "seriesId": "oopsla",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "OOPSLA",
+    "fullName": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/oopsla/"
+  },
+  {
+    "id": "osdi-2026",
+    "seriesId": "osdi",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "OSDI",
+    "fullName": "USENIX Symposium on Operating Systems Design and Implementation",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "USENIX",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/osdi/"
+  },
+  {
+    "id": "pldi-2026",
+    "seriesId": "pldi",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "PLDI",
+    "fullName": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/pldi/"
+  },
+  {
+    "id": "popl-2026",
+    "seriesId": "popl",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "POPL",
+    "fullName": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/popl/"
+  },
+  {
+    "id": "ppopp-2026",
+    "seriesId": "ppopp",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "PPoPP",
+    "fullName": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ppopp/"
+  },
+  {
+    "id": "pricai-2026",
+    "seriesId": "pricai",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "PRICAI",
+    "fullName": "Pacific Rim International Conference on Artificial Intelligence",
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "C",
+    "subject": "人工智能",
+    "publisher": "Springer",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/pricai/"
+  },
+  {
+    "id": "rtss-2026",
+    "seriesId": "rtss",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "RTSS",
+    "fullName": "IEEE Real-Time Systems Symposium",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "交叉/综合/新兴",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/rtss/"
+  },
+  {
+    "id": "ieee-sp-2026",
+    "seriesId": "ieee-sp",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "S&P",
+    "fullName": "IEEE Symposium on Security and Privacy",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sp/"
+  },
+  {
+    "id": "sc-2026",
+    "seriesId": "sc",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "SC",
+    "fullName": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机体系结构/并行与分布计算/存储系统",
+    "publisher": "IEEE",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sc/"
+  },
+  {
+    "id": "sigcomm-2026",
+    "seriesId": "sigcomm",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "SIGCOMM",
+    "fullName": "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机网络",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sigcomm/index.html"
+  },
+  {
+    "id": "soda-2026",
+    "seriesId": "soda",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "SODA",
+    "fullName": "ACM-SIAM Symposium on Discrete Algorithms",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机科学理论",
+    "publisher": "SIAM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/soda/"
+  },
+  {
+    "id": "sosp-2026",
+    "seriesId": "sosp",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "SOSP",
+    "fullName": "ACM Symposium on Operating Systems Principles",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "软件工程/系统软件/程序设计语言",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/sosp/"
+  },
+  {
+    "id": "stoc-2026",
+    "seriesId": "stoc",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "STOC",
+    "fullName": "ACM Symposium on the Theory of Computing",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "计算机科学理论",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/stoc/"
+  },
+  {
+    "id": "ubicomp-2026",
+    "seriesId": "ubicomp",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "UbiComp",
+    "fullName": "ACM international joint conference on Pervasive and Ubiquitous Computing",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "人机交互与普适计算",
+    "publisher": "ACM",
+    "catalogUrl": "https://dblp.uni-trier.de/db/conf/huc/"
+  },
+  {
+    "id": "uist-2026",
+    "seriesId": "uist",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "UIST",
+    "fullName": "ACM Symposium on User Interface Software and Technology",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "人机交互与普适计算",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/uist/"
+  },
+  {
+    "id": "usenix-security-2026",
+    "seriesId": "usenix-security",
+    "year": 2026,
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification",
+    "name": "USENIX Security",
+    "fullName": "USENIX Security Symposium",
+    "category": "Other",
+    "tier": "additional",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "网络与信息安全",
+    "publisher": "USENIX Association",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/uss/"
+  },
+  {
+    "id": "www-2026",
+    "seriesId": "www",
+    "name": "WWW",
+    "fullName": "The Web Conference （原International World Wide Web Conference）",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "additional",
+    "status": "postponed",
     "overallStart": "2026-06-29",
     "overallEnd": "2026-07-03",
     "locations": [
       {
-        "city": "San Diego",
-        "country": "United States",
-        "region": "California",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "region": null,
         "role": "main",
-        "venue": "Bahia Resort Hotel"
+        "venue": "InterContinental Dubai Festival City"
       }
     ],
     "events": [
@@ -1414,361 +3024,47 @@
         "type": "workshop",
         "label": "Workshops & Tutorials",
         "start": "2026-06-29",
-        "end": "2026-06-29"
+        "end": "2026-06-30"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-29",
+        "end": "2026-06-30"
       },
       {
         "type": "main",
         "label": "Main Conference",
-        "start": "2026-06-30",
+        "start": "2026-07-01",
         "end": "2026-07-03"
       }
     ],
     "sources": [
       {
         "type": "official_conference_site",
-        "label": "COLT 2026 Official Website",
-        "url": "https://learningtheory.org/colt2026/",
+        "label": "The Web Conference 2026",
+        "url": "https://www2026.thewebconf.org/important-dates.html",
         "supports": [
           "overall_dates",
-          "location",
-          "events"
+          "events",
+          "status"
         ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
-  },
-  {
-    "id": "uai-2026",
-    "seriesId": "uai",
-    "name": "UAI",
-    "fullName": "Conference on Uncertainty in Artificial Intelligence",
-    "year": 2026,
-    "category": "General AI / Machine Learning",
-    "tier": "additional",
-    "status": "confirmed",
-    "overallStart": "2026-08-17",
-    "overallEnd": "2026-08-21",
-    "locations": [
-      {
-        "city": "Amsterdam",
-        "country": "Netherlands",
-        "region": null,
-        "role": "main",
-        "venue": "KIT Events"
-      }
-    ],
-    "events": [
-      {
-        "type": "tutorial",
-        "label": "Tutorials",
-        "start": "2026-08-17",
-        "end": "2026-08-17"
       },
       {
-        "type": "main",
-        "label": "Main Conference",
-        "start": "2026-08-18",
-        "end": "2026-08-20"
-      },
-      {
-        "type": "workshop",
-        "label": "Workshops",
-        "start": "2026-08-21",
-        "end": "2026-08-21"
-      }
-    ],
-    "sources": [
-      {
         "type": "official_conference_site",
-        "label": "UAI 2026 Official Website",
-        "url": "https://www.auai.org/uai2026/",
+        "label": "Official Venue Page",
+        "url": "https://www2026.thewebconf.org/attending/venue.html",
         "supports": [
-          "overall_dates",
-          "location",
-          "events"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": null
-  },
-  {
-    "id": "facct-2026",
-    "seriesId": "facct",
-    "name": "FAccT",
-    "fullName": "ACM Conference on Fairness, Accountability, and Transparency",
-    "year": 2026,
-    "category": "Other",
-    "tier": "additional",
-    "status": "partial",
-    "overallStart": "2026-06-25",
-    "overallEnd": "2026-06-28",
-    "locations": [
-      {
-        "city": "Montréal",
-        "country": "Canada",
-        "region": "Québec",
-        "role": "main",
-        "venue": "Le Centre Sheraton Montréal"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_conference_site",
-        "label": "FAccT 2026 Registration",
-        "url": "https://facctconference.org/2026/registration.html",
-        "supports": [
-          "overall_dates",
           "location"
         ]
       }
     ],
     "lastVerifiedAt": "2026-08-05T03:00:00Z",
-    "notes": "Detailed program-day breakdown is not normalized."
-  },
-  {
-    "id": "aies-2026",
-    "seriesId": "aies",
-    "name": "AIES",
-    "fullName": "AAAI/ACM Conference on AI, Ethics, and Society",
-    "year": 2026,
-    "category": "Other",
-    "tier": "additional",
-    "status": "partial",
-    "overallStart": "2026-10-12",
-    "overallEnd": "2026-10-14",
-    "locations": [
-      {
-        "city": "Malmö",
-        "country": "Sweden",
-        "region": null,
-        "role": "main",
-        "venue": "Malmö Live"
-      }
-    ],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "AAAI Official Calendar",
-        "url": "https://aaai.org/",
-        "supports": [
-          "overall_dates",
-          "location"
-        ]
-      }
-    ],
-    "lastVerifiedAt": "2026-08-05T04:40:23.558Z",
-    "notes": "Detailed program-day breakdown is not normalized."
-  },
-  {
-    "id": "coling-2026",
-    "seriesId": "coling",
-    "name": "COLING",
-    "fullName": "International Conference on Computational Linguistics",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "COLING Conference Series",
-        "url": "https://coling.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "wacv-2026",
-    "seriesId": "wacv",
-    "name": "WACV",
-    "fullName": "IEEE/CVF Winter Conference on Applications of Computer Vision",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "CVF Conference Series",
-        "url": "https://wacv.thecvf.com/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "bmvc-2026",
-    "seriesId": "bmvc",
-    "name": "BMVC",
-    "fullName": "British Machine Vision Conference",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "BMVC Conference Series",
-        "url": "https://www.bmvc.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "3dv-2026",
-    "seriesId": "3dv",
-    "name": "3DV",
-    "fullName": "International Conference on 3D Vision",
-    "year": 2026,
-    "category": "Computer Vision / Graphics / Multimedia",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "3DV Conference Series",
-        "url": "https://3dvconf.github.io/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "icdm-2026",
-    "seriesId": "icdm",
-    "name": "ICDM",
-    "fullName": "IEEE International Conference on Data Mining",
-    "year": 2026,
-    "category": "Search / Recommendation / Data Mining",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "IEEE ICDM Series",
-        "url": "https://www.computer.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "acml-2026",
-    "seriesId": "acml",
-    "name": "ACML",
-    "fullName": "Asian Conference on Machine Learning",
-    "year": 2026,
-    "category": "General AI / Machine Learning",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "ACML Conference Series",
-        "url": "https://www.acml-conf.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "automl-2026",
-    "seriesId": "automl",
-    "name": "AutoML",
-    "fullName": "International Conference on Automated Machine Learning",
-    "year": 2026,
-    "category": "General AI / Machine Learning",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "AutoML Conference Series",
-        "url": "https://automl.cc/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
-  },
-  {
-    "id": "alt-2026",
-    "seriesId": "alt",
-    "name": "ALT",
-    "fullName": "International Conference on Algorithmic Learning Theory",
-    "year": 2026,
-    "category": "General AI / Machine Learning",
-    "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "ALT Conference Series",
-        "url": "https://algorithmiclearningtheory.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification"
+    "notes": "Official site states that the conference was postponed to these dates.",
+    "priority": "丙",
+    "ccfRank": "A",
+    "subject": "交叉/综合/新兴",
+    "publisher": "ACM",
+    "catalogUrl": "http://dblp.uni-trier.de/db/conf/www/"
   }
 ]

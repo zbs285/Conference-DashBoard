@@ -4,6 +4,8 @@ import { useEffect } from "react";
 import type { ConferenceRecord, ConferenceStatus } from "@/lib/conference-types";
 import { formatLocation } from "@/lib/calendar-utils";
 import { formatDateRange, formatTimestamp } from "@/lib/date-utils";
+import { getConferenceRegionLabel } from "@/lib/location-utils";
+import { LocationMap } from "./LocationMap";
 
 const statusLabel: Record<ConferenceStatus, string> = {
   confirmed: "Officially Confirmed",
@@ -13,6 +15,8 @@ const statusLabel: Record<ConferenceStatus, string> = {
   postponed: "Postponed · Current dates official",
   cancelled: "Cancelled",
 };
+
+const priorityLabel = { 甲: "重点", 乙: "关注", 丙: "扩展" } as const;
 
 export function ConferenceDrawer({ conference, onClose }: { conference: ConferenceRecord | null; onClose: () => void }) {
   useEffect(() => {
@@ -27,6 +31,7 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
   }, [conference, onClose]);
 
   if (!conference) return null;
+  const regionLabel = getConferenceRegionLabel(conference) || "地点待定";
 
   return (
     <div className="drawer-layer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
@@ -34,13 +39,15 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
       <aside className="drawer-panel">
         <div className="drawer-handle" />
         <button className="drawer-close" onClick={onClose} aria-label="关闭" type="button">×</button>
-        <div className="drawer-topline"><span>{conference.category}</span><em>{conference.tier === "core" ? "CORE" : "MORE"}</em></div>
-        <h2 id="drawer-title">{conference.name} <span>{conference.year}</span></h2>
+        <div className="drawer-topline"><span>{conference.subject}</span><em data-priority={conference.priority}>{conference.priority} · {priorityLabel[conference.priority]}</em></div>
+        <h2 id="drawer-title">{conference.name} <span>{conference.year}</span><small>{regionLabel}</small></h2>
         <p className="drawer-fullname">{conference.fullName}</p>
         <div className="drawer-summary">
           <div><span>DATE</span><strong>{formatDateRange(conference.overallStart, conference.overallEnd)}</strong></div>
           <div><span>LOCATION</span><strong>{formatLocation(conference)}</strong></div>
         </div>
+
+        <LocationMap conference={conference} />
 
         <section className="drawer-section">
           <h3>Program breakdown</h3>
@@ -61,16 +68,27 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
         <section className="drawer-section detail-facts">
           <div><span>Status</span><strong data-status={conference.status}>{statusLabel[conference.status]}</strong></div>
           <div><span>Last verified</span><strong>{formatTimestamp(conference.lastVerifiedAt)}</strong></div>
+          <div><span>CCF classification</span><strong>CCF {conference.ccfRank}</strong></div>
+          <div><span>Publisher</span><strong>{conference.publisher}</strong></div>
         </section>
 
         <section className="drawer-section">
           <h3>Official Sources</h3>
-          <div className="source-list">
+          {conference.sources.length ? <div className="source-list">
             {conference.sources.map((source) => (
               <a key={source.url} href={source.url} target="_blank" rel="noreferrer">
                 <span><strong>{source.label}</strong><small>{new URL(source.url).hostname}</small></span><i>↗</i>
               </a>
             ))}
+          </div> : <div className="detail-empty">2026 official source not configured yet</div>}
+        </section>
+
+        <section className="drawer-section">
+          <h3>Catalog reference</h3>
+          <div className="source-list">
+            <a href={conference.catalogUrl} target="_blank" rel="noreferrer">
+              <span><strong>CCF catalog metadata</strong><small>索引参考，不作为日期确认来源</small></span><i>↗</i>
+            </a>
           </div>
         </section>
         {conference.notes ? <p className="drawer-note"><span>NOTE</span>{conference.notes}</p> : null}

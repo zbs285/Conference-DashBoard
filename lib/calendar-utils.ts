@@ -23,21 +23,17 @@ export function conferenceCoversDate(conference: ConferenceRecord, dateKey: stri
   return Boolean(conference.overallStart && conference.overallEnd && dateKey >= conference.overallStart && dateKey <= conference.overallEnd);
 }
 
-export function getConferenceLanes(conferences: ConferenceRecord[], days: CalendarDay[]): Map<string, number> {
+export function getConferenceLanes(conferences: ConferenceRecord[]): Map<string, number> {
   const ranges = conferences
-    .map((conference) => {
-      const covered = days
-        .map((day, index) => ({ day, index }))
-        .filter(({ day }) => day.inMonth && conferenceCoversDate(conference, day.key));
+    .filter((conference) => conference.overallStart && conference.overallEnd)
+    .map((conference) => ({
+      conference,
+      start: conference.overallStart!,
+      end: conference.overallEnd!,
+    }))
+    .sort((a, b) => a.start.localeCompare(b.start) || a.conference.name.localeCompare(b.conference.name));
 
-      return covered.length
-        ? { conference, start: covered[0].index, end: covered[covered.length - 1].index }
-        : null;
-    })
-    .filter((range): range is { conference: ConferenceRecord; start: number; end: number } => Boolean(range))
-    .sort((a, b) => a.start - b.start || b.end - a.end || a.conference.name.localeCompare(b.conference.name));
-
-  const laneEnds: number[] = [];
+  const laneEnds: string[] = [];
   const lanes = new Map<string, number>();
 
   for (const range of ranges) {

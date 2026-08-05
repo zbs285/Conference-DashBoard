@@ -1,5 +1,5 @@
 import type { ConferenceRecord } from "@/lib/conference-types";
-import { conferenceCoversDate, getConferenceLanes, getMonthGrid } from "@/lib/calendar-utils";
+import { conferenceCoversDate, getMonthGrid } from "@/lib/calendar-utils";
 import { toDateKey } from "@/lib/date-utils";
 import { ConferenceEvent } from "./ConferenceEvent";
 
@@ -7,13 +7,12 @@ const monthNames = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP
 const monthNamesZh = ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"];
 const weekdays = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
-export function MonthCalendar({ year, month, conferences, onSelect }: { year: number; month: number; conferences: ConferenceRecord[]; onSelect: (conference: ConferenceRecord) => void }) {
+export function MonthCalendar({ year, month, conferences, lanes, onSelect }: { year: number; month: number; conferences: ConferenceRecord[]; lanes: Map<string, number>; onSelect: (conference: ConferenceRecord) => void }) {
   const days = getMonthGrid(year, month);
   const today = toDateKey(new Date());
   const monthStart = toDateKey(new Date(year, month, 1));
   const monthEnd = toDateKey(new Date(year, month + 1, 0));
   const monthly = conferences.filter((conference) => conference.overallStart && conference.overallEnd && conference.overallStart <= monthEnd && conference.overallEnd >= monthStart);
-  const lanes = getConferenceLanes(monthly, days);
 
   return (
     <article className="month-card">

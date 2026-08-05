@@ -10,6 +10,8 @@ export const CONFERENCE_CATEGORIES = [
 
 export type ConferenceCategory = (typeof CONFERENCE_CATEGORIES)[number];
 export type ConferenceTier = "core" | "additional";
+export type ConferencePriority = "甲" | "乙" | "丙";
+export type CCFRank = "A" | "B" | "C";
 export type ConferenceStatus = "confirmed" | "partial" | "tentative" | "tba" | "postponed" | "cancelled";
 export type ConferenceEventType = "main" | "workshop" | "tutorial" | "expo" | "industry" | "career" | "other";
 
@@ -46,6 +48,11 @@ export interface ConferenceRecord {
   year: number;
   category: ConferenceCategory;
   tier: ConferenceTier;
+  priority: ConferencePriority;
+  ccfRank: CCFRank;
+  subject: string;
+  publisher: string;
+  catalogUrl: string;
   status: ConferenceStatus;
   overallStart: string | null;
   overallEnd: string | null;
@@ -54,6 +61,20 @@ export interface ConferenceRecord {
   sources: ConferenceSource[];
   lastVerifiedAt: string | null;
   notes: string | null;
+}
+
+export interface ConferenceCatalogEntry {
+  id: string;
+  name: string;
+  fullName: string;
+  subject: string;
+  ccfRank: CCFRank;
+  priority: ConferencePriority;
+  publisher: string;
+  catalogUrl: string;
+  pdfPage: number;
+  category: ConferenceCategory;
+  inactiveYears: number[];
 }
 
 export type ParserName = "generic" | "icml" | "neurips" | "iclr" | "acl" | "cvpr" | "kdd" | "aaai" | "ieee" | "acm";

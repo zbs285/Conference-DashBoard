@@ -11,9 +11,9 @@ interface Props {
 export function Header({ year, syncStatus, onSyncStateChange }: Props) {
   return (
     <header className="topbar">
-      <a className="brand" href="#top" aria-label="AI Conference Calendar 首页">
-        <span className="brand-mark">AC</span>
-        <span><strong>AI Conference Calendar</strong><small>AI 顶会日历</small></span>
+      <a className="brand" href="#top" aria-label="Conference Calendar 首页">
+        <span className="brand-mark">CC</span>
+        <span><strong>Conference Calendar</strong><small>学术会议日历</small></span>
       </a>
       <div className="header-meta">
         <div className="year-chip" aria-label={`当前年份 ${year}`}><span>YEAR</span>{year}</div>

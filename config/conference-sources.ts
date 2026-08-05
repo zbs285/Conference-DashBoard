@@ -1,4 +1,5 @@
-import type { ConferenceSourceConfig } from "@/lib/conference-types";
+import catalogData from "@/data/conference-catalog.json";
+import type { ConferenceCatalogEntry, ConferenceSourceConfig } from "@/lib/conference-types";
 
 export const conferenceSources: ConferenceSourceConfig[] = [
   {
@@ -161,8 +162,33 @@ export const conferenceSources: ConferenceSourceConfig[] = [
     category: "Robotics / Embodied AI", tier: "core",
     currentYearUrl: "https://{year}.corl.org/home", officialDomains: ["corl.org"], parser: "generic",
   },
+  ...makeCatalogSourceAdditions(),
   ...makeAdditionalSources(),
 ];
+
+function makeCatalogSourceAdditions(): ConferenceSourceConfig[] {
+  return [
+    ["sigmod", "SIGMOD", "ACM SIGMOD International Conference on Management of Data", "https://2026.sigmod.org/", ["sigmod.org", "acm.org"], "acm", "Search / Recommendation / Data Mining"],
+    ["icde", "ICDE", "IEEE International Conference on Data Engineering", "https://icde2026.github.io/", ["icde2026.github.io", "ieee.org"], "ieee", "Search / Recommendation / Data Mining"],
+    ["vldb", "VLDB", "International Conference on Very Large Data Bases", "https://vldb.org/2026/", ["vldb.org"], "generic", "Search / Recommendation / Data Mining"],
+    ["vr", "VR", "IEEE Virtual Reality", "https://ieeevr.org/2026/", ["ieeevr.org", "ieee.org"], "ieee", "Computer Vision / Graphics / Multimedia"],
+    ["ieee-vis", "IEEE VIS", "IEEE Visualization Conference", "https://ieeevis.org/", ["ieeevis.org", "ieee.org"], "ieee", "Computer Vision / Graphics / Multimedia"],
+    ["ecai", "ECAI", "European Conference on Artificial Intelligence", "https://2026.ijcai.org/", ["ijcai.org", "eurai.org"], "generic", "General AI / Machine Learning"],
+    ["icaps", "ICAPS", "International Conference on Automated Planning and Scheduling", "https://icaps26.icaps-conference.org/", ["icaps-conference.org"], "generic", "General AI / Machine Learning"],
+    ["iccbr", "ICCBR", "International Conference on Case-Based Reasoning", "https://2026.iccbr.org/", ["iccbr.org"], "generic", "General AI / Machine Learning"],
+    ["kr", "KR", "International Conference on Principles of Knowledge Representation and Reasoning", "https://kr.org/KR2026/", ["kr.org"], "generic", "General AI / Machine Learning"],
+    ["ppsn", "PPSN", "Parallel Problem Solving from Nature", "https://ppsn2026.disi.unitn.it/", ["unitn.it"], "generic", "General AI / Machine Learning"],
+  ].map(([id, name, fullName, currentYearUrl, officialDomains, parser, category]) => ({
+    id: id as string,
+    name: name as string,
+    fullName: fullName as string,
+    currentYearUrl: currentYearUrl as string,
+    officialDomains: officialDomains as string[],
+    parser: parser as ConferenceSourceConfig["parser"],
+    category: category as ConferenceSourceConfig["category"],
+    tier: "core" as const,
+  }));
+}
 
 function makeAdditionalSources(): ConferenceSourceConfig[] {
   return [
@@ -197,5 +223,11 @@ export function sourceUrlForYear(source: ConferenceSourceConfig, year: number): 
 }
 
 export function sourcesForYear(year: number): ConferenceSourceConfig[] {
-  return conferenceSources.filter((source) => !source.activeYears || source.activeYears.includes(year));
+  const catalog = catalogData as ConferenceCatalogEntry[];
+  const activeCatalogIds = new Set(
+    catalog.filter((entry) => !entry.inactiveYears.includes(year)).map((entry) => entry.id),
+  );
+  return conferenceSources.filter((source) =>
+    activeCatalogIds.has(source.id) && (!source.activeYears || source.activeYears.includes(year)),
+  );
 }
