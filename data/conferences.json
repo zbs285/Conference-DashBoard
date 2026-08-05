@@ -1,0 +1,1774 @@
+[
+  {
+    "id": "neurips-2026",
+    "seriesId": "neurips",
+    "name": "NeurIPS",
+    "fullName": "Conference on Neural Information Processing Systems",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-12-06",
+    "overallEnd": "2026-12-13",
+    "locations": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": null,
+        "role": "main"
+      },
+      {
+        "city": "Atlanta",
+        "country": "United States",
+        "region": null,
+        "role": "satellite"
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "region": null,
+        "role": "satellite"
+      }
+    ],
+    "events": [
+      {
+        "type": "other",
+        "label": "Sydney program",
+        "start": "2026-12-06",
+        "end": "2026-12-12",
+        "locationIndex": 0
+      },
+      {
+        "type": "other",
+        "label": "Atlanta satellite",
+        "start": "2026-12-08",
+        "end": "2026-12-13",
+        "locationIndex": 1
+      },
+      {
+        "type": "other",
+        "label": "Paris satellite",
+        "start": "2026-12-09",
+        "end": "2026-12-13",
+        "locationIndex": 2
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://neurips.cc/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Venue-specific main, tutorial and workshop schedules are not yet fully separated."
+  },
+  {
+    "id": "iclr-2026",
+    "seriesId": "iclr",
+    "name": "ICLR",
+    "fullName": "International Conference on Learning Representations",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-04-23",
+    "overallEnd": "2026-04-27",
+    "locations": [
+      {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "region": null,
+        "role": "main",
+        "venue": "Riocentro Convention and Event Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-04-23",
+        "end": "2026-04-25"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-04-26",
+        "end": "2026-04-27"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://iclr.cc/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "icml-2026",
+    "seriesId": "icml",
+    "name": "ICML",
+    "fullName": "International Conference on Machine Learning",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-07-06",
+    "overallEnd": "2026-07-11",
+    "locations": [
+      {
+        "city": "Seoul",
+        "country": "South Korea",
+        "region": null,
+        "role": "main",
+        "venue": "COEX Convention & Exhibition Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "expo",
+        "label": "Expo & Tutorials",
+        "start": "2026-07-06",
+        "end": "2026-07-06"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-07-06",
+        "end": "2026-07-06"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-07",
+        "end": "2026-07-09"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-07-10",
+        "end": "2026-07-11"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://icml.cc/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Meeting Dates",
+        "url": "https://icml.cc/Conferences/2026/Dates",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "aaai-2026",
+    "seriesId": "aaai",
+    "name": "AAAI",
+    "fullName": "AAAI Conference on Artificial Intelligence",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-01-20",
+    "overallEnd": "2026-01-27",
+    "locations": [
+      {
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": null,
+        "role": "main",
+        "venue": "Singapore EXPO"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "AAAI-26 Official Page",
+        "url": "https://aaai.org/conference/aaai/aaai-26/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Overall dates and venue are confirmed; event-day breakdown is not normalized yet."
+  },
+  {
+    "id": "ijcai-2026",
+    "seriesId": "ijcai",
+    "name": "IJCAI",
+    "fullName": "International Joint Conference on Artificial Intelligence",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-08-15",
+    "overallEnd": "2026-08-21",
+    "locations": [
+      {
+        "city": "Bremen",
+        "country": "Germany",
+        "region": null,
+        "role": "main",
+        "venue": "Congress Centrum Bremen / University of Bremen"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-08-15",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-15",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "main",
+        "label": "Main Technical Program",
+        "start": "2026-08-18",
+        "end": "2026-08-21"
+      },
+      {
+        "type": "industry",
+        "label": "Industry Day",
+        "start": "2026-08-19",
+        "end": "2026-08-19"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://2026.ijcai.org/at-a-glance2/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "aistats-2026",
+    "seriesId": "aistats",
+    "name": "AISTATS",
+    "fullName": "International Conference on Artificial Intelligence and Statistics",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-05-02",
+    "overallEnd": "2026-05-05",
+    "locations": [
+      {
+        "city": "Tangier",
+        "country": "Morocco",
+        "region": null,
+        "role": "main",
+        "venue": "Hilton Tangier Al Houara Resort & Spa"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-02",
+        "end": "2026-05-04"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-05-05",
+        "end": "2026-05-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://virtual.aistats.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:11.932Z",
+    "notes": null
+  },
+  {
+    "id": "mlsys-2026",
+    "seriesId": "mlsys",
+    "name": "MLSys",
+    "fullName": "Conference on Machine Learning and Systems",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-05-18",
+    "overallEnd": "2026-05-22",
+    "locations": [
+      {
+        "city": "Bellevue",
+        "country": "United States",
+        "region": "Washington",
+        "role": "main",
+        "venue": "Hyatt Regency Bellevue"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "Official Conference Website",
+        "url": "https://mlsys.org/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:10.594Z",
+    "notes": "Official pages disagree on whether May 17 is part of the attendee program; conservative range uses the public conference header."
+  },
+  {
+    "id": "acl-2026",
+    "seriesId": "acl",
+    "name": "ACL",
+    "fullName": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-07-02",
+    "overallEnd": "2026-07-07",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Manchester Grand Hyatt"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-07-02",
+        "end": "2026-07-02"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-07-03",
+        "end": "2026-07-04"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-05",
+        "end": "2026-07-07"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACL 2026 Official Website",
+        "url": "https://2026.aclweb.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Conference Overview",
+        "url": "https://2026.aclweb.org/program/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "emnlp-2026",
+    "seriesId": "emnlp",
+    "name": "EMNLP",
+    "fullName": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-10-24",
+    "overallEnd": "2026-10-29",
+    "locations": [
+      {
+        "city": "Budapest",
+        "country": "Hungary",
+        "region": null,
+        "role": "main",
+        "venue": "Hungexpo"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-10-24",
+        "end": "2026-10-29"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "EMNLP 2026 Official Website",
+        "url": "https://2026.emnlp.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Workshop and tutorial dates are still marked TBD by the official site."
+  },
+  {
+    "id": "eacl-2026",
+    "seriesId": "eacl",
+    "name": "EACL",
+    "fullName": "European Chapter of the Association for Computational Linguistics",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-03-24",
+    "overallEnd": "2026-03-29",
+    "locations": [
+      {
+        "city": "Rabat",
+        "country": "Morocco",
+        "region": null,
+        "role": "main"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "EACL 2026 Official Website",
+        "url": "https://2026.eacl.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:12.250Z",
+    "notes": "Overall dates are official; normalized event-day breakdown remains incomplete."
+  },
+  {
+    "id": "colm-2026",
+    "seriesId": "colm",
+    "name": "COLM",
+    "fullName": "Conference on Language Modeling",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-10-06",
+    "overallEnd": "2026-10-09",
+    "locations": [
+      {
+        "city": "San Francisco",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Hilton Union Square"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-06",
+        "end": "2026-10-08"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-10-09",
+        "end": "2026-10-09"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "COLM Official Website",
+        "url": "https://colmweb.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:12.307Z",
+    "notes": null
+  },
+  {
+    "id": "interspeech-2026",
+    "seriesId": "interspeech",
+    "name": "Interspeech",
+    "fullName": "Conference of the International Speech Communication Association",
+    "year": 2026,
+    "category": "Speech / Audio AI",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-09-28",
+    "overallEnd": "2026-10-01",
+    "locations": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": null,
+        "role": "main"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-09-28",
+        "end": "2026-10-01"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ISCA Event Page",
+        "url": "https://www.isca-speech.org/event-5462701",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Satellite events are separate and not included in the overall range."
+  },
+  {
+    "id": "icassp-2026",
+    "seriesId": "icassp",
+    "name": "ICASSP",
+    "fullName": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "year": 2026,
+    "category": "Speech / Audio AI",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-05-04",
+    "overallEnd": "2026-05-08",
+    "locations": [
+      {
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": null,
+        "role": "main",
+        "venue": "CCIB"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Satellite Workshops",
+        "start": "2026-05-04",
+        "end": "2026-05-04"
+      },
+      {
+        "type": "main",
+        "label": "Conference program",
+        "start": "2026-05-04",
+        "end": "2026-05-08"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICASSP 2026 Official Website",
+        "url": "https://2026.ieeeicassp.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "The overall program and workshop day overlap on May 4."
+  },
+  {
+    "id": "cvpr-2026",
+    "seriesId": "cvpr",
+    "name": "CVPR",
+    "fullName": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-06-03",
+    "overallEnd": "2026-06-07",
+    "locations": [
+      {
+        "city": "Denver",
+        "country": "United States",
+        "region": "Colorado",
+        "role": "main",
+        "venue": "Colorado Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-03",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-03",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-05",
+        "end": "2026-06-07"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CVPR 2026 Official Website",
+        "url": "https://cvpr.thecvf.com/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Meeting Dates",
+        "url": "https://cvpr.thecvf.com/Conferences/2026/Dates",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "eccv-2026",
+    "seriesId": "eccv",
+    "name": "ECCV",
+    "fullName": "European Conference on Computer Vision",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-09-08",
+    "overallEnd": "2026-09-12",
+    "locations": [
+      {
+        "city": "Malmö",
+        "country": "Sweden",
+        "region": null,
+        "role": "main",
+        "venue": "Malmö Arena and Malmömässan"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-09-08",
+        "end": "2026-09-09"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-09-08",
+        "end": "2026-09-09"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-09-10",
+        "end": "2026-09-12"
+      },
+      {
+        "type": "expo",
+        "label": "Expo",
+        "start": "2026-09-10",
+        "end": "2026-09-12"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ECCV 2026 Official Website",
+        "url": "https://eccv.ecva.net/Conferences/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:13.660Z",
+    "notes": null
+  },
+  {
+    "id": "siggraph-2026",
+    "seriesId": "siggraph",
+    "name": "SIGGRAPH",
+    "fullName": "ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-07-19",
+    "overallEnd": "2026-07-23",
+    "locations": [
+      {
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Los Angeles Convention Center"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGGRAPH 2026 Official Website",
+        "url": "https://s2026.siggraph.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:15.073Z",
+    "notes": "Overall dates are confirmed; event-type breakdown is not normalized."
+  },
+  {
+    "id": "siggraph-asia-2026",
+    "seriesId": "siggraph-asia",
+    "name": "SIGGRAPH Asia",
+    "fullName": "ACM SIGGRAPH Conference and Exhibition on Computer Graphics in Asia",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-12-01",
+    "overallEnd": "2026-12-04",
+    "locations": [
+      {
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "region": null,
+        "role": "main",
+        "venue": "Kuala Lumpur Convention Centre"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ACM SIGGRAPH Announcement",
+        "url": "https://blog.siggraph.org/2026/06/get-to-know-the-siggraph-asia-2026-committee.html/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Overall dates are confirmed; detailed program is not normalized."
+  },
+  {
+    "id": "acm-mm-2026",
+    "seriesId": "acm-mm",
+    "name": "ACM MM",
+    "fullName": "ACM International Conference on Multimedia",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-11-10",
+    "overallEnd": "2026-11-14",
+    "locations": [
+      {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "region": null,
+        "role": "main",
+        "venue": "Windsor Convention & Expo Center"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACM MM 2026 Official Website",
+        "url": "https://2026.acmmm.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:15.178Z",
+    "notes": "Program-day breakdown is not yet announced in a normalized form."
+  },
+  {
+    "id": "kdd-2026",
+    "seriesId": "kdd",
+    "name": "KDD",
+    "fullName": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-08-09",
+    "overallEnd": "2026-08-13",
+    "locations": [
+      {
+        "city": "Jeju",
+        "country": "South Korea",
+        "region": null,
+        "role": "main",
+        "venue": "International Convention Center Jeju"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-08-09",
+        "end": "2026-08-10"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-09",
+        "end": "2026-08-10"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-11",
+        "end": "2026-08-13"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "KDD 2026 Official Website",
+        "url": "https://kdd2026.kdd.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Schedule at a Glance",
+        "url": "https://kdd2026.kdd.org/schedule-at-a-glance/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "www-2026",
+    "seriesId": "www",
+    "name": "The Web Conference",
+    "fullName": "ACM Web Conference (WWW)",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "postponed",
+    "overallStart": "2026-06-29",
+    "overallEnd": "2026-07-03",
+    "locations": [
+      {
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "region": null,
+        "role": "main",
+        "venue": "InterContinental Dubai Festival City"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-29",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-29",
+        "end": "2026-06-30"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-01",
+        "end": "2026-07-03"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "The Web Conference 2026",
+        "url": "https://www2026.thewebconf.org/important-dates.html",
+        "supports": [
+          "overall_dates",
+          "events",
+          "status"
+        ]
+      },
+      {
+        "type": "official_conference_site",
+        "label": "Official Venue Page",
+        "url": "https://www2026.thewebconf.org/attending/venue.html",
+        "supports": [
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Official site states that the conference was postponed to these dates."
+  },
+  {
+    "id": "sigir-2026",
+    "seriesId": "sigir",
+    "name": "SIGIR",
+    "fullName": "ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-07-20",
+    "overallEnd": "2026-07-24",
+    "locations": [
+      {
+        "city": "Melbourne",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "Melbourne Convention and Exhibition Centre"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGIR 2026 Official Website",
+        "url": "https://sigir2026.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Detailed event-day breakdown is not normalized."
+  },
+  {
+    "id": "wsdm-2026",
+    "seriesId": "wsdm",
+    "name": "WSDM",
+    "fullName": "ACM International Conference on Web Search and Data Mining",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-02-22",
+    "overallEnd": "2026-02-26",
+    "locations": [
+      {
+        "city": "Boise",
+        "country": "United States",
+        "region": "Idaho",
+        "role": "main",
+        "venue": "Boise Centre"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials & Industry Day",
+        "start": "2026-02-22",
+        "end": "2026-02-22"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-02-23",
+        "end": "2026-02-25"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops / WSDM Day",
+        "start": "2026-02-26",
+        "end": "2026-02-26"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "WSDM 2026 Official Website",
+        "url": "https://wsdm-conference.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Official Calls",
+        "url": "https://wsdm-conference.org/2026/index.php/call-for-workshops/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "recsys-2026",
+    "seriesId": "recsys",
+    "name": "RecSys",
+    "fullName": "ACM Conference on Recommender Systems",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-09-28",
+    "overallEnd": "2026-10-02",
+    "locations": [
+      {
+        "city": "Minneapolis",
+        "country": "United States",
+        "region": "Minnesota",
+        "role": "main",
+        "venue": "Marriott City Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-09-28",
+        "end": "2026-09-28"
+      },
+      {
+        "type": "main",
+        "label": "Main Sessions",
+        "start": "2026-09-29",
+        "end": "2026-10-01"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-10-02",
+        "end": "2026-10-02"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "RecSys 2026 Official Website",
+        "url": "https://recsys.acm.org/recsys26/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Doctoral symposium on Sep 27 is tentative and excluded from the overall range."
+  },
+  {
+    "id": "cikm-2026",
+    "seriesId": "cikm",
+    "name": "CIKM",
+    "fullName": "ACM International Conference on Information and Knowledge Management",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "core",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "CIKM Conference Series",
+        "url": "https://www.cikmconference.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "icra-2026",
+    "seriesId": "icra",
+    "name": "ICRA",
+    "fullName": "IEEE International Conference on Robotics and Automation",
+    "year": 2026,
+    "category": "Robotics / Embodied AI",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-06-01",
+    "overallEnd": "2026-06-05",
+    "locations": [
+      {
+        "city": "Vienna",
+        "country": "Austria",
+        "region": null,
+        "role": "main",
+        "venue": "VIECON"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-01",
+        "end": "2026-06-01"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-02",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "expo",
+        "label": "Exhibition",
+        "start": "2026-06-01",
+        "end": "2026-06-04"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-05",
+        "end": "2026-06-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICRA 2026 Official Website",
+        "url": "https://2026.ieee-icra.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      },
+      {
+        "type": "official_program",
+        "label": "Daily Schedule",
+        "url": "https://2026.ieee-icra.org/calendar-2/",
+        "supports": [
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "iros-2026",
+    "seriesId": "iros",
+    "name": "IROS",
+    "fullName": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "year": 2026,
+    "category": "Robotics / Embodied AI",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-09-27",
+    "overallEnd": "2026-10-01",
+    "locations": [
+      {
+        "city": "Pittsburgh",
+        "country": "United States",
+        "region": "Pennsylvania",
+        "role": "main",
+        "venue": "David L. Lawrence Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-09-27",
+        "end": "2026-09-27"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-09-28",
+        "end": "2026-09-30"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-10-01",
+        "end": "2026-10-01"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "IROS 2026 Official Website",
+        "url": "https://iros-pittsburgh.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      },
+      {
+        "type": "official_organization",
+        "label": "IEEE RAS IROS Page",
+        "url": "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/",
+        "supports": [
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "rss-2026",
+    "seriesId": "rss",
+    "name": "RSS",
+    "fullName": "Robotics: Science and Systems",
+    "year": 2026,
+    "category": "Robotics / Embodied AI",
+    "tier": "core",
+    "status": "partial",
+    "overallStart": "2026-07-13",
+    "overallEnd": "2026-07-17",
+    "locations": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "ICC Sydney / University of Technology Sydney"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "RSS 2026 Official Website",
+        "url": "https://roboticsconference.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:18.974Z",
+    "notes": "Overall dates are confirmed; the main/workshop split is not normalized."
+  },
+  {
+    "id": "corl-2026",
+    "seriesId": "corl",
+    "name": "CoRL",
+    "fullName": "Conference on Robot Learning",
+    "year": 2026,
+    "category": "Robotics / Embodied AI",
+    "tier": "core",
+    "status": "confirmed",
+    "overallStart": "2026-11-09",
+    "overallEnd": "2026-11-12",
+    "locations": [
+      {
+        "city": "Austin",
+        "country": "United States",
+        "region": "Texas",
+        "role": "main",
+        "venue": "JW Marriott Austin"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-11-09",
+        "end": "2026-11-09"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-10",
+        "end": "2026-11-12"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CoRL 2026 Official Website",
+        "url": "https://2026.corl.org/home",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:21.980Z",
+    "notes": null
+  },
+  {
+    "id": "colt-2026",
+    "seriesId": "colt",
+    "name": "COLT",
+    "fullName": "Conference on Learning Theory",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "confirmed",
+    "overallStart": "2026-06-29",
+    "overallEnd": "2026-07-03",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Bahia Resort Hotel"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops & Tutorials",
+        "start": "2026-06-29",
+        "end": "2026-06-29"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-30",
+        "end": "2026-07-03"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "COLT 2026 Official Website",
+        "url": "https://learningtheory.org/colt2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "uai-2026",
+    "seriesId": "uai",
+    "name": "UAI",
+    "fullName": "Conference on Uncertainty in Artificial Intelligence",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "confirmed",
+    "overallStart": "2026-08-17",
+    "overallEnd": "2026-08-21",
+    "locations": [
+      {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": null,
+        "role": "main",
+        "venue": "KIT Events"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-17",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-18",
+        "end": "2026-08-20"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-08-21",
+        "end": "2026-08-21"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "UAI 2026 Official Website",
+        "url": "https://www.auai.org/uai2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "facct-2026",
+    "seriesId": "facct",
+    "name": "FAccT",
+    "fullName": "ACM Conference on Fairness, Accountability, and Transparency",
+    "year": 2026,
+    "category": "Other",
+    "tier": "additional",
+    "status": "partial",
+    "overallStart": "2026-06-25",
+    "overallEnd": "2026-06-28",
+    "locations": [
+      {
+        "city": "Montréal",
+        "country": "Canada",
+        "region": "Québec",
+        "role": "main",
+        "venue": "Le Centre Sheraton Montréal"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FAccT 2026 Registration",
+        "url": "https://facctconference.org/2026/registration.html",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T03:00:00Z",
+    "notes": "Detailed program-day breakdown is not normalized."
+  },
+  {
+    "id": "aies-2026",
+    "seriesId": "aies",
+    "name": "AIES",
+    "fullName": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "year": 2026,
+    "category": "Other",
+    "tier": "additional",
+    "status": "partial",
+    "overallStart": "2026-10-12",
+    "overallEnd": "2026-10-14",
+    "locations": [
+      {
+        "city": "Malmö",
+        "country": "Sweden",
+        "region": null,
+        "role": "main",
+        "venue": "Malmö Live"
+      }
+    ],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "AAAI Official Calendar",
+        "url": "https://aaai.org/",
+        "supports": [
+          "overall_dates",
+          "location"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T04:40:23.558Z",
+    "notes": "Detailed program-day breakdown is not normalized."
+  },
+  {
+    "id": "coling-2026",
+    "seriesId": "coling",
+    "name": "COLING",
+    "fullName": "International Conference on Computational Linguistics",
+    "year": 2026,
+    "category": "NLP / LLM",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "COLING Conference Series",
+        "url": "https://coling.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "wacv-2026",
+    "seriesId": "wacv",
+    "name": "WACV",
+    "fullName": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "CVF Conference Series",
+        "url": "https://wacv.thecvf.com/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "bmvc-2026",
+    "seriesId": "bmvc",
+    "name": "BMVC",
+    "fullName": "British Machine Vision Conference",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "BMVC Conference Series",
+        "url": "https://www.bmvc.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "3dv-2026",
+    "seriesId": "3dv",
+    "name": "3DV",
+    "fullName": "International Conference on 3D Vision",
+    "year": 2026,
+    "category": "Computer Vision / Graphics / Multimedia",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "3DV Conference Series",
+        "url": "https://3dvconf.github.io/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "icdm-2026",
+    "seriesId": "icdm",
+    "name": "ICDM",
+    "fullName": "IEEE International Conference on Data Mining",
+    "year": 2026,
+    "category": "Search / Recommendation / Data Mining",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "IEEE ICDM Series",
+        "url": "https://www.computer.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "acml-2026",
+    "seriesId": "acml",
+    "name": "ACML",
+    "fullName": "Asian Conference on Machine Learning",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ACML Conference Series",
+        "url": "https://www.acml-conf.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "automl-2026",
+    "seriesId": "automl",
+    "name": "AutoML",
+    "fullName": "International Conference on Automated Machine Learning",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "AutoML Conference Series",
+        "url": "https://automl.cc/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  },
+  {
+    "id": "alt-2026",
+    "seriesId": "alt",
+    "name": "ALT",
+    "fullName": "International Conference on Algorithmic Learning Theory",
+    "year": 2026,
+    "category": "General AI / Machine Learning",
+    "tier": "additional",
+    "status": "tba",
+    "overallStart": null,
+    "overallEnd": null,
+    "locations": [],
+    "events": [],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "ALT Conference Series",
+        "url": "https://algorithmiclearningtheory.org/",
+        "supports": [
+          "status"
+        ]
+      }
+    ],
+    "lastVerifiedAt": null,
+    "notes": "Requires official verification"
+  }
+]
