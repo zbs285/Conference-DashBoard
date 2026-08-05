@@ -779,7 +779,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/coling/",
     "pdfPage": 58,
     "category": "NLP / LLM",
-    "inactiveYears": []
+    "inactiveYears": [
+      2026
+    ]
   },
   {
     "id": "kr",
@@ -1041,7 +1043,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/ilp/",
     "pdfPage": 60,
     "category": "General AI / Machine Learning",
-    "inactiveYears": []
+    "inactiveYears": [
+      2026
+    ]
   },
   {
     "id": "ksem",

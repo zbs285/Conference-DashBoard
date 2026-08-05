@@ -34,6 +34,17 @@ function explicitStatus(text: string): ParsedConferenceCandidate["status"] {
   return "partial";
 }
 
+function statusEvidence(metadata: string, evidence: string[], overallStart: string | null, overallEnd: string | null): string {
+  // Status words are only meaningful when they describe the conference dates we selected.
+  // Scanning the whole page caused phrases such as "Tentative Program Overview" or a
+  // workshop's "TBA speaker" to incorrectly turn an otherwise confirmed conference into TBA.
+  const selectedDateEvidence = evidence.filter((item) => item.startsWith("Visible text:"));
+  const structuredDateSummary = overallStart && overallEnd
+    ? `${metadata} conference dates ${overallStart} ${overallEnd}`
+    : metadata;
+  return [...selectedDateEvidence, structuredDateSummary].join(" ");
+}
+
 function eventFromText(text: string, year: number, type: ConferenceEvent["type"], keywords: string[]): ConferenceEvent | null {
   for (const keyword of keywords) {
     const index = text.toLowerCase().indexOf(keyword.toLowerCase());
@@ -108,7 +119,7 @@ export function parseOfficialPage(source: ConferenceSourceConfig, html: string, 
     .map(([type, keywords]) => eventFromText(text, year, type, keywords))
     .filter((event): event is ConferenceEvent => Boolean(event));
 
-  const status = explicitStatus(text.slice(0, 25_000));
+  const status = explicitStatus(statusEvidence(metadata, evidence, overallStart, overallEnd));
   if (overallStart && overallEnd && locations.length && events.some((event) => event.type === "main")) confidence = Math.min(1, confidence + 0.07);
   return { overallStart, overallEnd, locations, events, status, confidence, evidence };
 }

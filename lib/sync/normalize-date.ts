@@ -43,6 +43,10 @@ export function extractDateRanges(text: string, year: number): DateRangeCandidat
   const monthPattern = Object.keys(MONTHS).sort((a, b) => b.length - a.length).join("|");
   const patterns: Array<{ regex: RegExp; parse: (match: RegExpExecArray) => [string | null, string | null] }> = [
     {
+      regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\s*[-]\\s*(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
+      parse: (m) => [iso(Number(m[5]), MONTHS[m[1].toLowerCase()], Number(m[2])), iso(Number(m[5]), MONTHS[m[3].toLowerCase()], Number(m[4]))],
+    },
+    {
       regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\s*[-]\\s*(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
       parse: (m) => [iso(Number(m[4]), MONTHS[m[1].toLowerCase()], Number(m[2])), iso(Number(m[4]), MONTHS[m[1].toLowerCase()], Number(m[3]))],
     },

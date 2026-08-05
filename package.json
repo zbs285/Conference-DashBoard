@@ -10,6 +10,7 @@
     "lint": "eslint . --ignore-pattern .next --ignore-pattern node_modules",
     "typecheck": "tsc --noEmit",
     "validate:data": "tsx scripts/validate-conference-data.ts",
+    "test:sync-parser": "tsx scripts/test-sync-parser.ts",
     "sync": "tsx scripts/sync-conferences.ts",
     "dev:sync": "npm run sync && npm run dev"
   },

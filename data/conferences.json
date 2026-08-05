@@ -380,14 +380,40 @@
     "id": "aamas-2026",
     "seriesId": "aamas",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-25",
+    "overallEnd": "2026-05-29",
+    "locations": [
+      {
+        "city": "Paphos",
+        "country": "Cyprus",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-25",
+        "end": "2026-05-29"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "AAMAS 2026 Official Source",
+        "url": "https://www.ifaamas.org/previousaamas.html",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "AAMAS",
     "fullName": "International Joint Conference on Autonomous Agents and Multi-agent Systems",
     "category": "General AI / Machine Learning",
@@ -437,37 +463,6 @@
     "subject": "计算机图形学与多媒体",
     "publisher": "ACM",
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/mm/"
-  },
-  {
-    "id": "coling-2026",
-    "seriesId": "coling",
-    "name": "COLING",
-    "fullName": "International Conference on Computational Linguistics",
-    "year": 2026,
-    "category": "NLP / LLM",
-    "tier": "core",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [
-      {
-        "type": "official_organization",
-        "label": "COLING Conference Series",
-        "url": "https://coling.org/",
-        "supports": [
-          "status"
-        ]
-      }
-    ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
-    "priority": "乙",
-    "ccfRank": "B",
-    "subject": "人工智能",
-    "publisher": "International Committee on Computational Linguistics",
-    "catalogUrl": "http://dblp.uni-trier.de/db/conf/coling/"
   },
   {
     "id": "colt-2026",
@@ -1512,14 +1507,52 @@
     "id": "accv-2026",
     "seriesId": "accv",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-12-14",
+    "overallEnd": "2026-12-18",
+    "locations": [
+      {
+        "city": "Osaka",
+        "country": "Japan",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-12-14",
+        "end": "2026-12-15"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-12-14",
+        "end": "2026-12-15"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-12-16",
+        "end": "2026-12-18"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACCV 2026 Official Source",
+        "url": "https://accv2026.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ACCV",
     "fullName": "Asian Conference on Computer Vision",
     "category": "Computer Vision / Graphics / Multimedia",
@@ -1534,14 +1567,40 @@
     "id": "usenix-atc-2026",
     "seriesId": "usenix-atc",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-15",
+    "overallEnd": "2026-11-18",
+    "locations": [
+      {
+        "city": "Shatin",
+        "country": "China",
+        "region": "Hong Kong",
+        "role": "main",
+        "venue": "Hyatt Hotel"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-15",
+        "end": "2026-11-18"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ACM SIGOPS ATC 2026 Official Source",
+        "url": "https://sigops.org/s/conferences/atc/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ACM SIGOPS ATC",
     "fullName": "ACM SIGOPS Annual Technical Conference",
     "category": "Other",
@@ -1560,23 +1619,37 @@
     "year": 2026,
     "category": "General AI / Machine Learning",
     "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
+    "status": "partial",
+    "overallStart": "2026-12-01",
+    "overallEnd": "2026-12-04",
     "locations": [],
-    "events": [],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      }
+    ],
     "sources": [
       {
-        "type": "official_organization",
-        "label": "ACML Conference Series",
-        "url": "https://www.acml-conf.org/",
+        "type": "official_conference_site",
+        "label": "ACML 2026 Official Source",
+        "url": "https://www.acml-conf.org/2026/",
         "supports": [
-          "status"
+          "overall_dates",
+          "events"
         ]
       }
     ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "Main-conference dates and location have not yet been separated from the official overall dates.",
     "priority": "丙",
     "ccfRank": "C",
     "subject": "人工智能",
@@ -1645,23 +1718,40 @@
     "year": 2026,
     "category": "General AI / Machine Learning",
     "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
+    "status": "confirmed",
+    "overallStart": "2026-02-23",
+    "overallEnd": "2026-02-26",
+    "locations": [
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-02-23",
+        "end": "2026-02-26"
+      }
+    ],
     "sources": [
       {
-        "type": "official_organization",
-        "label": "ALT Conference Series",
-        "url": "https://algorithmiclearningtheory.org/",
+        "type": "official_conference_site",
+        "label": "ALT 2026 Official Source",
+        "url": "https://algorithmiclearningtheory.org/alt2026/",
         "supports": [
-          "status"
+          "overall_dates",
+          "location",
+          "events"
         ]
       }
     ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "priority": "丙",
     "ccfRank": "C",
     "subject": "人工智能",
@@ -1672,14 +1762,40 @@
     "id": "ase-2026",
     "seriesId": "ase",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-12",
+    "overallEnd": "2026-10-16",
+    "locations": [
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "region": null,
+        "role": "main",
+        "venue": "Holiday Inn Munich – City Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-12",
+        "end": "2026-10-16"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ASE 2026 Official Source",
+        "url": "https://conf.researchr.org/home/ase-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ASE",
     "fullName": "International Conference on Automated Software Engineering",
     "category": "Other",
@@ -1694,14 +1810,52 @@
     "id": "asplos-2026",
     "seriesId": "asplos",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-03-22",
+    "overallEnd": "2026-03-26",
+    "locations": [
+      {
+        "city": "Pittsburgh",
+        "country": "United States",
+        "region": "Pennsylvania",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-03-22",
+        "end": "2026-03-23"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-03-22",
+        "end": "2026-03-23"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-03-24",
+        "end": "2026-03-26"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ASPLOS 2026 Official Source",
+        "url": "https://www.asplos-conference.org/asplos2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ASPLOS",
     "fullName": "International Conference on Architectural Support for Programming Languages and Operating Systems",
     "category": "Other",
@@ -1720,23 +1874,40 @@
     "year": 2026,
     "category": "Computer Vision / Graphics / Multimedia",
     "tier": "additional",
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
+    "status": "confirmed",
+    "overallStart": "2026-11-23",
+    "overallEnd": "2026-11-26",
+    "locations": [
+      {
+        "city": "Lancaster",
+        "country": "United Kingdom",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-23",
+        "end": "2026-11-26"
+      }
+    ],
     "sources": [
       {
         "type": "official_organization",
-        "label": "BMVC Conference Series",
-        "url": "https://www.bmvc.org/",
+        "label": "BMVC 2026 Official Source",
+        "url": "https://www.bmva.org/bmvc.html",
         "supports": [
-          "status"
+          "overall_dates",
+          "location",
+          "events"
         ]
       }
     ],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "priority": "丙",
     "ccfRank": "C",
     "subject": "人工智能",
@@ -1747,14 +1918,40 @@
     "id": "cav-2026",
     "seriesId": "cav",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-26",
+    "overallEnd": "2026-07-29",
+    "locations": [
+      {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-26",
+        "end": "2026-07-29"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CAV 2026 Official Source",
+        "url": "https://conferences.i-cav.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CAV",
     "fullName": "International Conference on Computer Aided Verification",
     "category": "Other",
@@ -1769,14 +1966,40 @@
     "id": "ccs-2026",
     "seriesId": "ccs",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-15",
+    "overallEnd": "2026-11-19",
+    "locations": [
+      {
+        "city": "The Hague",
+        "country": "Netherlands",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-15",
+        "end": "2026-11-19"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CCS 2026 Official Source",
+        "url": "https://www.sigsac.org/ccs/CCS2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CCS",
     "fullName": "ACM Conference on Computer and Communications Security",
     "category": "Other",
@@ -1791,14 +2014,40 @@
     "id": "chi-2026",
     "seriesId": "chi",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-04-13",
+    "overallEnd": "2026-04-17",
+    "locations": [
+      {
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": null,
+        "role": "main",
+        "venue": "Centre de Convencions Internacional de Barcelona"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-04-13",
+        "end": "2026-04-17"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CHI 2026 Official Source",
+        "url": "https://chi2026.acm.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CHI",
     "fullName": "ACM Conference on Human Factors in Computing Systems",
     "category": "Other",
@@ -1813,14 +2062,40 @@
     "id": "conll-2026",
     "seriesId": "conll",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-03",
+    "overallEnd": "2026-07-04",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-03",
+        "end": "2026-07-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CoNLL 2026 Official Source",
+        "url": "https://www.conll.org/2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CoNLL",
     "fullName": "Conference on Computational Natural Language Learning",
     "category": "NLP / LLM",
@@ -1835,14 +2110,40 @@
     "id": "crypto-2026",
     "seriesId": "crypto",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-08-17",
+    "overallEnd": "2026-08-20",
+    "locations": [
+      {
+        "city": "Santa Barbara",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-17",
+        "end": "2026-08-20"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "CRYPTO 2026 Official Source",
+        "url": "https://www.iacr.org/meetings/crypto/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CRYPTO",
     "fullName": "International Cryptology Conference",
     "category": "Other",
@@ -1857,14 +2158,46 @@
     "id": "cscw-2026",
     "seriesId": "cscw",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-10",
+    "overallEnd": "2026-10-14",
+    "locations": [
+      {
+        "city": "Salt Lake City",
+        "country": "United States",
+        "region": "Utah",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-10-10",
+        "end": "2026-10-11"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-12",
+        "end": "2026-10-14"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "CSCW 2026 Official Source",
+        "url": "https://cscw.acm.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "CSCW",
     "fullName": "ACM Conference On Computer-Supported Cooperative Work And Social Computing",
     "category": "Other",
@@ -1879,14 +2212,40 @@
     "id": "dac-2026",
     "seriesId": "dac",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-26",
+    "overallEnd": "2026-07-29",
+    "locations": [
+      {
+        "city": "Long Beach",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Long Beach Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-26",
+        "end": "2026-07-29"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "DAC 2026 Official Source",
+        "url": "https://dac.com/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "DAC",
     "fullName": "Design Automation Conference",
     "category": "Other",
@@ -1901,14 +2260,40 @@
     "id": "dai-2026",
     "seriesId": "dai",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-29",
+    "overallEnd": "2026-12-02",
+    "locations": [
+      {
+        "city": "Hong Kong",
+        "country": "China",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-29",
+        "end": "2026-12-02"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "DAI 2026 Official Source",
+        "url": "https://www.adai.ai/dai/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "DAI",
     "fullName": "International Conference on Distributed Artificial Intelligence",
     "category": "General AI / Machine Learning",
@@ -1923,14 +2308,40 @@
     "id": "eurocrypt-2026",
     "seriesId": "eurocrypt",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-10",
+    "overallEnd": "2026-05-14",
+    "locations": [
+      {
+        "city": "Rome",
+        "country": "Italy",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-10",
+        "end": "2026-05-14"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "EUROCRYPT 2026 Official Source",
+        "url": "https://www.iacr.org/meetings/eurocrypt/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "EUROCRYPT",
     "fullName": "International Conference on the Theory and Applications of Cryptographic Techniques",
     "category": "Other",
@@ -1945,14 +2356,46 @@
     "id": "eurosys-2026",
     "seriesId": "eurosys",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-04-27",
+    "overallEnd": "2026-04-30",
+    "locations": [
+      {
+        "city": "Edinburgh",
+        "country": "United Kingdom",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-04-27",
+        "end": "2026-04-27"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-04-28",
+        "end": "2026-04-30"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "EuroSys 2026 Official Source",
+        "url": "https://2026.eurosys.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "EuroSys",
     "fullName": "European Conference on Computer Systems",
     "category": "Other",
@@ -1967,14 +2410,40 @@
     "id": "fast-2026",
     "seriesId": "fast",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-02-24",
+    "overallEnd": "2026-02-26",
+    "locations": [
+      {
+        "city": "Santa Clara",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Hyatt Regency Santa Clara"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-02-24",
+        "end": "2026-02-26"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FAST 2026 Official Source",
+        "url": "https://www.usenix.org/conference/fast26",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "FAST",
     "fullName": "USENIX Conference on File and Storage Technologies",
     "category": "Other",
@@ -1989,14 +2458,40 @@
     "id": "fg-2026",
     "seriesId": "fg",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-25",
+    "overallEnd": "2026-05-29",
+    "locations": [
+      {
+        "city": "Kyoto",
+        "country": "Japan",
+        "region": null,
+        "role": "main",
+        "venue": "Kyoto Research Park"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-25",
+        "end": "2026-05-29"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FG 2026 Official Source",
+        "url": "https://fg2026.ieee-biometrics.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "FG",
     "fullName": "IEEE International Conference on Automatic Face and Gesture Recognition",
     "category": "Computer Vision / Graphics / Multimedia",
@@ -2011,14 +2506,40 @@
     "id": "fm-2026",
     "seriesId": "fm",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-20",
+    "overallEnd": "2026-05-22",
+    "locations": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-20",
+        "end": "2026-05-22"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FM 2026 Official Source",
+        "url": "https://conf.researchr.org/home/fm-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "FM",
     "fullName": "International Symposium on Formal Methods",
     "category": "Other",
@@ -2033,14 +2554,40 @@
     "id": "focs-2026",
     "seriesId": "focs",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-08",
+    "overallEnd": "2026-11-11",
+    "locations": [
+      {
+        "city": "New York City",
+        "country": "United States",
+        "region": "New York",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-08",
+        "end": "2026-11-11"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FOCS 2026 Official Source",
+        "url": "https://focs.computer.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "FOCS",
     "fullName": "IEEE Annual Symposium on Foundations of Computer Science",
     "category": "Other",
@@ -2055,14 +2602,40 @@
     "id": "fse-2026",
     "seriesId": "fse",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-05",
+    "overallEnd": "2026-07-09",
+    "locations": [
+      {
+        "city": "Montreal",
+        "country": "Canada",
+        "region": null,
+        "role": "main",
+        "venue": "Concordia University SGW Campus"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-05",
+        "end": "2026-07-09"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "FSE 2026 Official Source",
+        "url": "https://conf.researchr.org/home/fse-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "FSE",
     "fullName": "ACM International Conference on the Foundations of Software Engineering",
     "category": "Other",
@@ -2077,14 +2650,40 @@
     "id": "gecco-2026",
     "seriesId": "gecco",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-13",
+    "overallEnd": "2026-07-17",
+    "locations": [
+      {
+        "city": "San Antonio de Belén",
+        "country": "Costa Rica",
+        "region": "San José",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-13",
+        "end": "2026-07-17"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "GECCO 2026 Official Source",
+        "url": "https://gecco-2026.sigevo.org/HomePage",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "GECCO",
     "fullName": "Genetic and Evolutionary Computation Conference",
     "category": "General AI / Machine Learning",
@@ -2099,14 +2698,40 @@
     "id": "hpca-2026",
     "seriesId": "hpca",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-01-31",
+    "overallEnd": "2026-02-04",
+    "locations": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "ICC Sydney"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-01-31",
+        "end": "2026-02-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "HPCA 2026 Official Source",
+        "url": "https://2026.hpca-conf.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "HPCA",
     "fullName": "IEEE International Symposium on High Performance Computer Architecture",
     "category": "Other",
@@ -2121,14 +2746,40 @@
     "id": "hpdc-2026",
     "seriesId": "hpdc",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-13",
+    "overallEnd": "2026-07-16",
+    "locations": [
+      {
+        "city": "Cleveland",
+        "country": "United States",
+        "region": "Ohio",
+        "role": "main",
+        "venue": "Linsalata Alumni Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-13",
+        "end": "2026-07-16"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "HPDC 2026 Official Source",
+        "url": "https://hpdc.sci.utah.edu/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "HPDC",
     "fullName": "The International ACM Symposium on High-Performance Parallel and Distributed Computing",
     "category": "Other",
@@ -2143,14 +2794,40 @@
     "id": "icann-2026",
     "seriesId": "icann",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-09-14",
+    "overallEnd": "2026-09-17",
+    "locations": [
+      {
+        "city": "Padua",
+        "country": "Italy",
+        "region": null,
+        "role": "main",
+        "venue": "University of Padua Conference Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-09-14",
+        "end": "2026-09-17"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICANN 2026 Official Source",
+        "url": "https://e-nns.org/icann2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ICANN",
     "fullName": "International Conference on Artificial Neural Networks",
     "category": "General AI / Machine Learning",
@@ -2165,14 +2842,52 @@
     "id": "icdar-2026",
     "seriesId": "icdar",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-08-30",
+    "overallEnd": "2026-09-04",
+    "locations": [
+      {
+        "city": "Vienna",
+        "country": "Austria",
+        "region": null,
+        "role": "main",
+        "venue": "TU Wien Campus Gußhaus"
+      }
+    ],
+    "events": [
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-30",
+        "end": "2026-08-30"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-31",
+        "end": "2026-09-02"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-09-03",
+        "end": "2026-09-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICDAR 2026 Official Source",
+        "url": "https://icdar2026.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ICDAR",
     "fullName": "International Conference on Document Analysis and Recognition",
     "category": "Computer Vision / Graphics / Multimedia",
@@ -2187,14 +2902,40 @@
     "id": "iconip-2026",
     "seriesId": "iconip",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-23",
+    "overallEnd": "2026-11-27",
+    "locations": [
+      {
+        "city": "Melbourne",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "Melbourne Convention and Exhibition Centre"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICONIP 2026 Official Source",
+        "url": "https://www.iconip2026.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ICONIP",
     "fullName": "International Conference on Neural Information Processing",
     "category": "General AI / Machine Learning",
@@ -2209,14 +2950,52 @@
     "id": "icpr-2026",
     "seriesId": "icpr",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-08-17",
+    "overallEnd": "2026-08-22",
+    "locations": [
+      {
+        "city": "Lyon",
+        "country": "France",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-17",
+        "end": "2026-08-20"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-21",
+        "end": "2026-08-21"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-08-21",
+        "end": "2026-08-22"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICPR 2026 Official Source",
+        "url": "https://icpr2026.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ICPR",
     "fullName": "International Conference on Pattern Recognition",
     "category": "Computer Vision / Graphics / Multimedia",
@@ -2231,14 +3010,46 @@
     "id": "icse-2026",
     "seriesId": "icse",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-04-12",
+    "overallEnd": "2026-04-18",
+    "locations": [
+      {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "region": null,
+        "role": "main",
+        "venue": "Windsor Convention Center and Hotels"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-04-15",
+        "end": "2026-04-17"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-04-12",
+        "end": "2026-04-18"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICSE 2026 Official Source",
+        "url": "https://conf.researchr.org/home/icse-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "The official program spans April 12–18; core conference days are April 15–17. Workshop activities occur across the conference week.",
     "name": "ICSE",
     "fullName": "International Conference on Software Engineering",
     "category": "Other",
@@ -2253,14 +3064,40 @@
     "id": "ictai-2026",
     "seriesId": "ictai",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-02",
+    "overallEnd": "2026-11-04",
+    "locations": [
+      {
+        "city": "Boca Raton",
+        "country": "United States",
+        "region": "Florida",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-02",
+        "end": "2026-11-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ICTAI 2026 Official Source",
+        "url": "https://ictai.computer.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ICTAI",
     "fullName": "IEEE International Conference on Tools with Artificial Intelligence",
     "category": "General AI / Machine Learning",
@@ -2275,14 +3112,40 @@
     "id": "ieee-cec-2026",
     "seriesId": "ieee-cec",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-06-21",
+    "overallEnd": "2026-06-26",
+    "locations": [
+      {
+        "city": "Maastricht",
+        "country": "Netherlands",
+        "region": null,
+        "role": "main",
+        "venue": "MECC Maastricht"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-21",
+        "end": "2026-06-26"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "IEEE CEC 2026 Official Source",
+        "url": "https://attend.ieee.org/wcci-2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "IEEE CEC 2026 is held as part of IEEE WCCI 2026.",
     "name": "IEEE CEC",
     "fullName": "Congress on Evolutionary Computation",
     "category": "General AI / Machine Learning",
@@ -2297,14 +3160,40 @@
     "id": "ijcb-2026",
     "seriesId": "ijcb",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-09-01",
+    "overallEnd": "2026-09-04",
+    "locations": [
+      {
+        "city": "Rome",
+        "country": "Italy",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-09-01",
+        "end": "2026-09-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "IJCB 2026 Official Source",
+        "url": "https://ieee-biometrics.org/conferences/flagship/ijcb/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "IJCB",
     "fullName": "International Joint Conference on Biometrics",
     "category": "Computer Vision / Graphics / Multimedia",
@@ -2319,14 +3208,40 @@
     "id": "ijcnn-2026",
     "seriesId": "ijcnn",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-06-21",
+    "overallEnd": "2026-06-26",
+    "locations": [
+      {
+        "city": "Maastricht",
+        "country": "Netherlands",
+        "region": null,
+        "role": "main",
+        "venue": "MECC Maastricht"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-21",
+        "end": "2026-06-26"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "IJCNN 2026 Official Source",
+        "url": "https://www.inns.org/ijcnn-home",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "IJCNN 2026 is held as part of IEEE WCCI 2026.",
     "name": "IJCNN",
     "fullName": "International Joint Conference on Neural Networks",
     "category": "General AI / Machine Learning",
@@ -2338,39 +3253,43 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/ijcnn/"
   },
   {
-    "id": "ilp-2026",
-    "seriesId": "ilp",
-    "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
-    "name": "ILP",
-    "fullName": "International Conference on Inductive Logic Programming",
-    "category": "General AI / Machine Learning",
-    "tier": "additional",
-    "priority": "丙",
-    "ccfRank": "C",
-    "subject": "人工智能",
-    "publisher": "Springer",
-    "catalogUrl": "http://dblp.uni-trier.de/db/conf/ilp/"
-  },
-  {
     "id": "infocom-2026",
     "seriesId": "infocom",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-18",
+    "overallEnd": "2026-05-21",
+    "locations": [
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-18",
+        "end": "2026-05-21"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "INFOCOM 2026 Official Source",
+        "url": "https://infocom2026.ieee-infocom.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "INFOCOM",
     "fullName": "IEEE International Conference on Computer Communications",
     "category": "Other",
@@ -2453,14 +3372,52 @@
     "id": "isca-2026",
     "seriesId": "isca",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-06-27",
+    "overallEnd": "2026-07-01",
+    "locations": [
+      {
+        "city": "Raleigh",
+        "country": "United States",
+        "region": "North Carolina",
+        "role": "main",
+        "venue": "Raleigh Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-06-27",
+        "end": "2026-06-28"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-27",
+        "end": "2026-06-28"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-29",
+        "end": "2026-07-01"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ISCA 2026 Official Source",
+        "url": "https://www.iscaconf.org/isca2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "ISCA",
     "fullName": "International Symposium on Computer Architecture",
     "category": "Other",
@@ -2475,14 +3432,46 @@
     "id": "issta-2026",
     "seriesId": "issta",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-03",
+    "overallEnd": "2026-10-09",
+    "locations": [
+      {
+        "city": "Oakland",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-07",
+        "end": "2026-10-09"
+      },
+      {
+        "type": "other",
+        "label": "SPLASH/ISSTA Activities",
+        "start": "2026-10-03",
+        "end": "2026-10-09"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "ISSTA 2026 Official Source",
+        "url": "https://conf.researchr.org/home/issta-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "ISSTA main conference is October 7–9 within the October 3–9 SPLASH/ISSTA program.",
     "name": "ISSTA",
     "fullName": "International Symposium on Software Testing and Analysis",
     "category": "Other",
@@ -2497,14 +3486,40 @@
     "id": "ksem-2026",
     "seriesId": "ksem",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-17",
+    "overallEnd": "2026-07-19",
+    "locations": [
+      {
+        "city": "Beijing",
+        "country": "China",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-17",
+        "end": "2026-07-19"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "KSEM 2026 Official Source",
+        "url": "https://ksem2026.rosc.org.cn/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "KSEM",
     "fullName": "International conference on Knowledge Science, Engineering and Management",
     "category": "General AI / Machine Learning",
@@ -2519,14 +3534,40 @@
     "id": "lics-2026",
     "seriesId": "lics",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-20",
+    "overallEnd": "2026-07-23",
+    "locations": [
+      {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-20",
+        "end": "2026-07-23"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "LICS 2026 Official Source",
+        "url": "https://lics.siglog.org/lics26/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "LICS",
     "fullName": "ACM/IEEE Symposium on Logic in Computer Science",
     "category": "Other",
@@ -2541,14 +3582,40 @@
     "id": "micro-2026",
     "seriesId": "micro",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-31",
+    "overallEnd": "2026-11-04",
+    "locations": [
+      {
+        "city": "Athens",
+        "country": "Greece",
+        "region": null,
+        "role": "main",
+        "venue": "InterContinental Athenaeum Athens"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-31",
+        "end": "2026-11-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "MICRO 2026 Official Source",
+        "url": "https://microarch.org/micro59/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "MICRO",
     "fullName": "IEEE/ACM International Symposium on Microarchitecture",
     "category": "Other",
@@ -2563,14 +3630,40 @@
     "id": "mobicom-2026",
     "seriesId": "mobicom",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-26",
+    "overallEnd": "2026-10-30",
+    "locations": [
+      {
+        "city": "Austin",
+        "country": "United States",
+        "region": "Texas",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-26",
+        "end": "2026-10-30"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "MobiCom 2026 Official Source",
+        "url": "https://sigmobile.org/mobicom/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "MobiCom",
     "fullName": "ACM International Conference on Mobile Computing and Networking",
     "category": "Other",
@@ -2585,14 +3678,52 @@
     "id": "ndss-2026",
     "seriesId": "ndss",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-02-23",
+    "overallEnd": "2026-02-27",
+    "locations": [
+      {
+        "city": "San Diego",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Wyndham San Diego Bayside"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-02-23",
+        "end": "2026-02-23"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-02-24",
+        "end": "2026-02-26"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-02-27",
+        "end": "2026-02-27"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "NDSS 2026 Official Source",
+        "url": "https://www.ndss-symposium.org/ndss2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "NDSS",
     "fullName": "Network and Distributed System Security Symposium",
     "category": "Other",
@@ -2607,14 +3738,40 @@
     "id": "nlpcc-2026",
     "seriesId": "nlpcc",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-03",
+    "overallEnd": "2026-11-05",
+    "locations": [
+      {
+        "city": "Macau",
+        "country": "China",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-03",
+        "end": "2026-11-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "NLPCC 2026 Official Source",
+        "url": "https://tcci.ccf.org.cn/conference/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "NLPCC",
     "fullName": "CCF International Conference on Natural Language Processing and Chinese Computing",
     "category": "NLP / LLM",
@@ -2629,14 +3786,40 @@
     "id": "nsdi-2026",
     "seriesId": "nsdi",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-04",
+    "overallEnd": "2026-05-06",
+    "locations": [
+      {
+        "city": "Renton",
+        "country": "United States",
+        "region": "Washington",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-04",
+        "end": "2026-05-06"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "NSDI 2026 Official Source",
+        "url": "https://www.usenix.org/conference/nsdi26",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "NSDI",
     "fullName": "Symposium on Network System Design and Implementation",
     "category": "Other",
@@ -2651,14 +3834,46 @@
     "id": "oopsla-2026",
     "seriesId": "oopsla",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-03",
+    "overallEnd": "2026-10-09",
+    "locations": [
+      {
+        "city": "Oakland",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-05",
+        "end": "2026-10-07"
+      },
+      {
+        "type": "other",
+        "label": "SPLASH Activities",
+        "start": "2026-10-03",
+        "end": "2026-10-09"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "OOPSLA 2026 Official Source",
+        "url": "https://conf.researchr.org/home/splash-2026",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": "OOPSLA main program is October 5–7 within SPLASH 2026, October 3–9.",
     "name": "OOPSLA",
     "fullName": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
     "category": "Other",
@@ -2673,14 +3888,40 @@
     "id": "osdi-2026",
     "seriesId": "osdi",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-07-13",
+    "overallEnd": "2026-07-15",
+    "locations": [
+      {
+        "city": "Seattle",
+        "country": "United States",
+        "region": "Washington",
+        "role": "main",
+        "venue": "The Westin Seattle"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-07-13",
+        "end": "2026-07-15"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "OSDI 2026 Official Source",
+        "url": "https://www.usenix.org/conference/osdi26",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "OSDI",
     "fullName": "USENIX Symposium on Operating Systems Design and Implementation",
     "category": "Other",
@@ -2695,14 +3936,52 @@
     "id": "pldi-2026",
     "seriesId": "pldi",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-06-15",
+    "overallEnd": "2026-06-19",
+    "locations": [
+      {
+        "city": "Boulder",
+        "country": "United States",
+        "region": "Colorado",
+        "role": "main",
+        "venue": "Limelight Boulder"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-06-15",
+        "end": "2026-06-16"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-06-15",
+        "end": "2026-06-16"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-17",
+        "end": "2026-06-19"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "PLDI 2026 Official Source",
+        "url": "https://pldi26.sigplan.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "PLDI",
     "fullName": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
     "category": "Other",
@@ -2717,14 +3996,40 @@
     "id": "popl-2026",
     "seriesId": "popl",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-01-11",
+    "overallEnd": "2026-01-17",
+    "locations": [
+      {
+        "city": "Rennes",
+        "country": "France",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-01-11",
+        "end": "2026-01-17"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "POPL 2026 Official Source",
+        "url": "https://popl26.sigplan.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "POPL",
     "fullName": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
     "category": "Other",
@@ -2739,14 +4044,40 @@
     "id": "ppopp-2026",
     "seriesId": "ppopp",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-01-31",
+    "overallEnd": "2026-02-04",
+    "locations": [
+      {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": null,
+        "role": "main",
+        "venue": "ICC Sydney"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-01-31",
+        "end": "2026-02-04"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "PPoPP 2026 Official Source",
+        "url": "https://ppopp26.sigplan.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "PPoPP",
     "fullName": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
     "category": "Other",
@@ -2761,14 +4092,40 @@
     "id": "pricai-2026",
     "seriesId": "pricai",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-17",
+    "overallEnd": "2026-11-20",
+    "locations": [
+      {
+        "city": "Guangzhou",
+        "country": "China",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-17",
+        "end": "2026-11-20"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "PRICAI 2026 Official Source",
+        "url": "https://2026.pricai.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "PRICAI",
     "fullName": "Pacific Rim International Conference on Artificial Intelligence",
     "category": "General AI / Machine Learning",
@@ -2783,14 +4140,46 @@
     "id": "rtss-2026",
     "seriesId": "rtss",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-12-08",
+    "overallEnd": "2026-12-11",
+    "locations": [
+      {
+        "city": "Yokohama",
+        "country": "Japan",
+        "region": null,
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "other",
+        "label": "Hot Topic Day",
+        "start": "2026-12-08",
+        "end": "2026-12-08"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-12-09",
+        "end": "2026-12-11"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "RTSS 2026 Official Source",
+        "url": "https://2026.rtss.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "RTSS",
     "fullName": "IEEE Real-Time Systems Symposium",
     "category": "Other",
@@ -2805,14 +4194,46 @@
     "id": "ieee-sp-2026",
     "seriesId": "ieee-sp",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-05-18",
+    "overallEnd": "2026-05-21",
+    "locations": [
+      {
+        "city": "San Francisco",
+        "country": "United States",
+        "region": "California",
+        "role": "main",
+        "venue": "Hilton San Francisco Union Square"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-05-18",
+        "end": "2026-05-20"
+      },
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-05-21",
+        "end": "2026-05-21"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "S&P 2026 Official Source",
+        "url": "https://sp2026.ieee-security.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "S&P",
     "fullName": "IEEE Symposium on Security and Privacy",
     "category": "Other",
@@ -2827,14 +4248,40 @@
     "id": "sc-2026",
     "seriesId": "sc",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-15",
+    "overallEnd": "2026-11-20",
+    "locations": [
+      {
+        "city": "Chicago",
+        "country": "United States",
+        "region": "Illinois",
+        "role": "main",
+        "venue": "McCormick Place"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-15",
+        "end": "2026-11-20"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SC 2026 Official Source",
+        "url": "https://sc26.supercomputing.org/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "SC",
     "fullName": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
     "category": "Other",
@@ -2849,14 +4296,52 @@
     "id": "sigcomm-2026",
     "seriesId": "sigcomm",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-08-17",
+    "overallEnd": "2026-08-21",
+    "locations": [
+      {
+        "city": "Denver",
+        "country": "United States",
+        "region": "Colorado",
+        "role": "main",
+        "venue": "Colorado Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-08-17",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "tutorial",
+        "label": "Tutorials",
+        "start": "2026-08-17",
+        "end": "2026-08-17"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-18",
+        "end": "2026-08-21"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SIGCOMM 2026 Official Source",
+        "url": "https://conferences.sigcomm.org/sigcomm/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "SIGCOMM",
     "fullName": "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
     "category": "Other",
@@ -2871,14 +4356,40 @@
     "id": "soda-2026",
     "seriesId": "soda",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-01-11",
+    "overallEnd": "2026-01-14",
+    "locations": [
+      {
+        "city": "Vancouver",
+        "country": "Canada",
+        "region": null,
+        "role": "main",
+        "venue": "Hyatt Regency Vancouver"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-01-11",
+        "end": "2026-01-14"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SODA 2026 Official Source",
+        "url": "https://www.siam.org/conferences-events/siam-conferences/soda26/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "SODA",
     "fullName": "ACM-SIAM Symposium on Discrete Algorithms",
     "category": "Other",
@@ -2893,14 +4404,40 @@
     "id": "sosp-2026",
     "seriesId": "sosp",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-09-29",
+    "overallEnd": "2026-10-02",
+    "locations": [
+      {
+        "city": "Prague",
+        "country": "Czechia",
+        "region": null,
+        "role": "main",
+        "venue": "Clarion Congress Hotel Prague"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-09-29",
+        "end": "2026-10-02"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "SOSP 2026 Official Source",
+        "url": "https://sigops.org/s/conferences/sosp/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "SOSP",
     "fullName": "ACM Symposium on Operating Systems Principles",
     "category": "Other",
@@ -2915,14 +4452,40 @@
     "id": "stoc-2026",
     "seriesId": "stoc",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-06-22",
+    "overallEnd": "2026-06-27",
+    "locations": [
+      {
+        "city": "Salt Lake City",
+        "country": "United States",
+        "region": "Utah",
+        "role": "main",
+        "venue": null
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-06-22",
+        "end": "2026-06-27"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "STOC 2026 Official Source",
+        "url": "https://acm-stoc.org/stoc2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "STOC",
     "fullName": "ACM Symposium on the Theory of Computing",
     "category": "Other",
@@ -2937,14 +4500,40 @@
     "id": "ubicomp-2026",
     "seriesId": "ubicomp",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-10-11",
+    "overallEnd": "2026-10-15",
+    "locations": [
+      {
+        "city": "Shanghai",
+        "country": "China",
+        "region": null,
+        "role": "main",
+        "venue": "Shanghai International Convention Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-10-11",
+        "end": "2026-10-15"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_organization",
+        "label": "UbiComp 2026 Official Source",
+        "url": "https://sigchi.org/events/ubicomp-iswc-2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "UbiComp",
     "fullName": "ACM international joint conference on Pervasive and Ubiquitous Computing",
     "category": "Other",
@@ -2959,14 +4548,46 @@
     "id": "uist-2026",
     "seriesId": "uist",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-11-02",
+    "overallEnd": "2026-11-05",
+    "locations": [
+      {
+        "city": "Detroit",
+        "country": "United States",
+        "region": "Michigan",
+        "role": "main",
+        "venue": "Detroit Marriott at the Renaissance Center"
+      }
+    ],
+    "events": [
+      {
+        "type": "workshop",
+        "label": "Workshops",
+        "start": "2026-11-02",
+        "end": "2026-11-02"
+      },
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-11-03",
+        "end": "2026-11-05"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "UIST 2026 Official Source",
+        "url": "https://uist.acm.org/2026/",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "UIST",
     "fullName": "ACM Symposium on User Interface Software and Technology",
     "category": "Other",
@@ -2981,14 +4602,40 @@
     "id": "usenix-security-2026",
     "seriesId": "usenix-security",
     "year": 2026,
-    "status": "tba",
-    "overallStart": null,
-    "overallEnd": null,
-    "locations": [],
-    "events": [],
-    "sources": [],
-    "lastVerifiedAt": null,
-    "notes": "Requires official verification",
+    "status": "confirmed",
+    "overallStart": "2026-08-12",
+    "overallEnd": "2026-08-14",
+    "locations": [
+      {
+        "city": "Baltimore",
+        "country": "United States",
+        "region": "Maryland",
+        "role": "main",
+        "venue": "Baltimore Marriott Waterfront"
+      }
+    ],
+    "events": [
+      {
+        "type": "main",
+        "label": "Main Conference",
+        "start": "2026-08-12",
+        "end": "2026-08-14"
+      }
+    ],
+    "sources": [
+      {
+        "type": "official_conference_site",
+        "label": "USENIX Security 2026 Official Source",
+        "url": "https://www.usenix.org/conference/usenixsecurity26",
+        "supports": [
+          "overall_dates",
+          "location",
+          "events"
+        ]
+      }
+    ],
+    "lastVerifiedAt": "2026-08-05T12:44:01.058Z",
+    "notes": null,
     "name": "USENIX Security",
     "fullName": "USENIX Security Symposium",
     "category": "Other",

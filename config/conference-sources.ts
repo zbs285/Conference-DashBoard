@@ -164,6 +164,7 @@ export const conferenceSources: ConferenceSourceConfig[] = [
   },
   ...makeCatalogSourceAdditions(),
   ...makeAdditionalSources(),
+  ...makeAuditedCatalogSources(),
 ];
 
 function makeCatalogSourceAdditions(): ConferenceSourceConfig[] {
@@ -214,6 +215,95 @@ function makeAdditionalSources(): ConferenceSourceConfig[] {
   officialDomains: officialDomains as string[],
   parser: parser as ConferenceSourceConfig["parser"],
   }));
+}
+
+type AuditedSourceSpec = readonly [
+  id: string,
+  currentYearUrl: string,
+  officialDomains: readonly string[],
+  parser: ConferenceSourceConfig["parser"],
+];
+
+function makeAuditedCatalogSources(): ConferenceSourceConfig[] {
+  // Official 2026 sites discovered during the full TBA audit. Keeping these in
+  // configuration makes later sync runs revisit them instead of relying on a
+  // one-off data correction.
+  const specs: AuditedSourceSpec[] = [
+    ["aamas", "https://www.ifaamas.org/previousaamas.html", ["ifaamas.org"], "generic"],
+    ["accv", "https://accv2026.org/", ["accv2026.org"], "generic"],
+    ["usenix-atc", "https://sigops.org/s/conferences/atc/2026/", ["sigops.org", "acm.org"], "acm"],
+    ["ase", "https://conf.researchr.org/home/ase-2026", ["researchr.org", "acm.org"], "acm"],
+    ["asplos", "https://www.asplos-conference.org/asplos2026/", ["asplos-conference.org", "acm.org"], "acm"],
+    ["cav", "https://conferences.i-cav.org/2026/", ["i-cav.org"], "generic"],
+    ["ccs", "https://www.sigsac.org/ccs/CCS2026/", ["sigsac.org", "acm.org"], "acm"],
+    ["chi", "https://chi2026.acm.org/", ["chi2026.acm.org", "acm.org"], "acm"],
+    ["conll", "https://www.conll.org/2026", ["conll.org", "aclweb.org"], "acl"],
+    ["crypto", "https://www.iacr.org/cryptodb/data/conf.php?venue=crypto&year=2026", ["iacr.org"], "generic"],
+    ["cscw", "https://cscw.acm.org/2026/", ["cscw.acm.org", "acm.org"], "acm"],
+    ["dac", "https://dac.com/", ["dac.com", "acm.org", "ieee.org"], "generic"],
+    ["dai", "https://www.adai.ai/dai/2026/", ["adai.ai"], "generic"],
+    ["eurocrypt", "https://www.iacr.org/cryptodb/data/conf.php?venue=eurocrypt&year=2026", ["iacr.org"], "generic"],
+    ["eurosys", "https://2026.eurosys.org/", ["eurosys.org", "acm.org"], "acm"],
+    ["fast", "https://www.usenix.org/conference/fast26", ["usenix.org"], "generic"],
+    ["fg", "https://fg2026.ieee-biometrics.org/", ["ieee-biometrics.org", "ieee.org"], "ieee"],
+    ["focs", "https://focs.computer.org/2026/", ["computer.org", "ieee.org"], "ieee"],
+    ["fse", "https://conf.researchr.org/home/fse-2026", ["researchr.org", "acm.org"], "acm"],
+    ["fm", "https://conf.researchr.org/home/fm-2026", ["researchr.org", "fmeurope.org"], "generic"],
+    ["gecco", "https://gecco-2026.sigevo.org/HomePage", ["sigevo.org", "acm.org"], "acm"],
+    ["hpca", "https://2026.hpca-conf.org/", ["hpca-conf.org", "ieee.org"], "ieee"],
+    ["hpdc", "https://hpdc.sci.utah.edu/2026/", ["utah.edu", "acm.org"], "acm"],
+    ["icann", "https://e-nns.org/icann2026/", ["e-nns.org"], "generic"],
+    ["icdar", "https://icdar2026.org/", ["icdar2026.org", "ieee.org"], "ieee"],
+    ["iconip", "https://www.iconip2026.org/", ["iconip2026.org"], "generic"],
+    ["icpr", "https://icpr2026.org/", ["icpr2026.org", "ieee.org"], "ieee"],
+    ["icse", "https://conf.researchr.org/home/icse-2026", ["researchr.org", "acm.org", "ieee.org"], "acm"],
+    ["ictai", "https://ictai.computer.org/2026/", ["computer.org", "ieee.org"], "ieee"],
+    ["ieee-cec", "https://attend.ieee.org/wcci-2026/", ["ieee.org"], "ieee"],
+    ["ijcb", "https://ieee-biometrics.org/conferences/flagship/ijcb/", ["ieee-biometrics.org", "ieee.org"], "ieee"],
+    ["ijcnn", "https://www.inns.org/ijcnn-home", ["inns.org", "ieee.org"], "ieee"],
+    ["infocom", "https://infocom2026.ieee-infocom.org/", ["ieee-infocom.org", "ieee.org"], "ieee"],
+    ["isca", "https://www.iscaconf.org/isca2026/", ["iscaconf.org", "acm.org", "ieee.org"], "acm"],
+    ["issta", "https://conf.researchr.org/home/issta-2026", ["researchr.org", "acm.org"], "acm"],
+    ["ksem", "https://ksem2026.rosc.org.cn/", ["rosc.org.cn"], "generic"],
+    ["lics", "https://lics.siglog.org/lics26/", ["siglog.org", "acm.org", "ieee.org"], "acm"],
+    ["micro", "https://microarch.org/micro59/", ["microarch.org", "acm.org", "ieee.org"], "acm"],
+    ["mobicom", "https://sigmobile.org/mobicom/2026/", ["sigmobile.org", "acm.org"], "acm"],
+    ["ndss", "https://www.ndss-symposium.org/ndss2026/", ["ndss-symposium.org", "internet-society.org"], "generic"],
+    ["nlpcc", "https://tcci.ccf.org.cn/conference/2026/", ["ccf.org.cn"], "generic"],
+    ["nsdi", "https://www.usenix.org/conference/nsdi26", ["usenix.org"], "generic"],
+    ["oopsla", "https://conf.researchr.org/home/splash-2026", ["researchr.org", "acm.org"], "acm"],
+    ["osdi", "https://www.usenix.org/conference/osdi26", ["usenix.org"], "generic"],
+    ["pldi", "https://pldi26.sigplan.org/", ["sigplan.org", "acm.org"], "acm"],
+    ["popl", "https://popl26.sigplan.org/", ["sigplan.org", "acm.org"], "acm"],
+    ["ppopp", "https://ppopp26.sigplan.org/", ["sigplan.org", "acm.org"], "acm"],
+    ["pricai", "https://2026.pricai.org/", ["pricai.org"], "generic"],
+    ["rtss", "https://2026.rtss.org/", ["rtss.org", "ieee.org"], "ieee"],
+    ["ieee-sp", "https://sp2026.ieee-security.org/", ["ieee-security.org", "ieee.org"], "ieee"],
+    ["sc", "https://sc26.supercomputing.org/", ["supercomputing.org", "acm.org", "ieee.org"], "generic"],
+    ["sigcomm", "https://conferences.sigcomm.org/sigcomm/2026/", ["conferences.sigcomm.org", "sigcomm.org", "acm.org"], "acm"],
+    ["soda", "https://www.siam.org/conferences-events/siam-conferences/soda26/", ["siam.org"], "generic"],
+    ["sosp", "https://sigops.org/s/conferences/sosp/2026/", ["sigops.org", "acm.org"], "acm"],
+    ["stoc", "https://acm-stoc.org/stoc2026/", ["acm-stoc.org", "acm.org"], "acm"],
+    ["ubicomp", "https://www.ubicomp.org/ubicomp-iswc-2026/", ["ubicomp.org", "acm.org"], "acm"],
+    ["uist", "https://uist.acm.org/2026/", ["uist.acm.org", "acm.org"], "acm"],
+    ["usenix-security", "https://www.usenix.org/conference/usenixsecurity26", ["usenix.org"], "generic"],
+  ];
+  const catalog = catalogData as ConferenceCatalogEntry[];
+  const byId = new Map(catalog.map((entry) => [entry.id, entry]));
+  return specs.flatMap(([id, currentYearUrl, domains, parser]) => {
+    const entry = byId.get(id);
+    if (!entry) return [];
+    return [{
+      id,
+      name: entry.name,
+      fullName: entry.fullName,
+      category: entry.category,
+      tier: entry.priority === "甲" || entry.priority === "乙" ? "core" : "additional",
+      currentYearUrl,
+      officialDomains: [...domains],
+      parser,
+    }];
+  });
 }
 
 export function sourceUrlForYear(source: ConferenceSourceConfig, year: number): string {
