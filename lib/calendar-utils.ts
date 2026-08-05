@@ -68,21 +68,6 @@ export function getConferencePhase(conference: ConferenceRecord, today = new Dat
   return "ongoing";
 }
 
-export function getOverlaps(conferences: ConferenceRecord[]): Array<{ a: ConferenceRecord; b: ConferenceRecord; start: string; end: string }> {
-  const dated = conferences.filter((conference) => conference.overallStart && conference.overallEnd);
-  const overlaps: Array<{ a: ConferenceRecord; b: ConferenceRecord; start: string; end: string }> = [];
-  for (let i = 0; i < dated.length; i += 1) {
-    for (let j = i + 1; j < dated.length; j += 1) {
-      const a = dated[i];
-      const b = dated[j];
-      const start = a.overallStart! > b.overallStart! ? a.overallStart! : b.overallStart!;
-      const end = a.overallEnd! < b.overallEnd! ? a.overallEnd! : b.overallEnd!;
-      if (start <= end) overlaps.push({ a, b, start, end });
-    }
-  }
-  return overlaps;
-}
-
 export function segmentEdges(conference: ConferenceRecord, day: CalendarDay, index: number, monthDays: CalendarDay[]): { starts: boolean; ends: boolean } {
   const previous = monthDays[index - 1];
   const next = monthDays[index + 1];
