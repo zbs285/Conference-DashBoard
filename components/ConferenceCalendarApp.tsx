@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { ConferenceRecord, SyncResult, SyncStatusFile } from "@/lib/conference-types";
+import { CONFERENCE_PRIORITY_LABELS, type ConferenceRecord, type SyncResult, type SyncStatusFile } from "@/lib/conference-types";
 import { isStale } from "@/lib/date-utils";
 import { getConferenceRegionLabel } from "@/lib/location-utils";
 import { ConferenceDrawer } from "./ConferenceDrawer";
@@ -34,7 +34,7 @@ const categoryMatches: Record<CategoryFilter, (value: string) => boolean> = {
 
 export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, year }: Props) {
   const [query, setQuery] = useState("");
-  const [priority, setPriority] = useState<PriorityFilter>("甲");
+  const [priorities, setPriorities] = useState<PriorityFilter[]>(["甲"]);
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [selected, setSelected] = useState<ConferenceRecord | null>(null);
   const [syncStatus, setSyncStatus] = useState<SyncStatusFile>(initialSyncStatus);
@@ -44,7 +44,7 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
     return conferences.filter((conference) => {
-      const priorityMatch = conference.priority === priority;
+      const priorityMatch = priorities.includes(conference.priority);
       const categoryMatch = categoryMatches[category](conference.subject);
       const searchable = [
         conference.name,
@@ -52,6 +52,7 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
         conference.category,
         conference.subject,
         conference.priority,
+        CONFERENCE_PRIORITY_LABELS[conference.priority],
         `CCF ${conference.ccfRank}`,
         conference.publisher,
         getConferenceRegionLabel(conference),
@@ -62,12 +63,19 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
         .toLocaleLowerCase();
       return priorityMatch && categoryMatch && (!normalizedQuery || searchable.includes(normalizedQuery));
     });
-  }, [category, conferences, priority, query]);
+  }, [category, conferences, priorities, query]);
 
   const dated = filtered.filter((conference) => conference.overallStart && conference.overallEnd && conference.status !== "cancelled");
   const tba = filtered.filter((conference) => !conference.overallStart || !conference.overallEnd || conference.status === "tba");
 
   const onSyncStateChange = (next: SyncStatusFile | SyncResult) => setSyncStatus(next);
+  const onPriorityToggle = (value: PriorityFilter) => {
+    setPriorities((current) => {
+      if (current.includes(value)) return current.length === 1 ? current : current.filter((item) => item !== value);
+      const selected = new Set([...current, value]);
+      return (["甲", "乙", "丙"] as PriorityFilter[]).filter((item) => selected.has(item));
+    });
+  };
 
   return (
     <main className="site-shell">
@@ -81,14 +89,14 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
             <span className="stale-note">建议同步后再规划行程</span>
           </div>
         ) : null}
-        <Hero conferences={filtered} year={year} priority={priority} />
+        <Hero conferences={filtered} year={year} priorities={priorities} />
         <ConferenceFilters
           query={query}
-          priority={priority}
+          priorities={priorities}
           category={category}
           resultCount={filtered.length}
           onQueryChange={setQuery}
-          onPriorityChange={setPriority}
+          onPriorityToggle={onPriorityToggle}
           onCategoryChange={setCategory}
         />
         <YearCalendar year={year} conferences={dated} onSelect={setSelected} />

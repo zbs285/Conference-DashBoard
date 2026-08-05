@@ -102,20 +102,19 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .country-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .country-heading > span { color: #74787e; font-size: 8px; font-weight: 660; letter-spacing: .13em; }
 .country-heading small { color: #a0a3a7; font-size: 8px; }
-.country-bar { height: 8px; margin-top: 12px; border-radius: 999px; display: flex; gap: 2px; overflow: hidden; background: #e8e9e7; }
-.country-bar i { min-width: 5px; height: 100%; }
-.country-legend { margin-top: 11px; display: flex; flex-wrap: wrap; gap: 8px 17px; }
-.country-legend span { display: inline-flex; align-items: center; gap: 5px; color: #7c8085; font-size: 8px; }
-.country-legend i { width: 7px; height: 7px; border-radius: 50%; }
-.country-legend strong { color: #55595f; font-weight: 570; }
-.country-legend em { color: #a0a3a8; font-style: normal; }
+.country-list { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 7px; }
+.country-list span { min-height: 27px; padding: 0 9px; border: 1px solid rgba(24,27,31,.06); border-radius: 999px; background: rgba(255,255,255,.58); display: inline-flex; align-items: center; gap: 6px; color: #7c8085; font-size: 8px; }
+.country-list i { width: 7px; height: 7px; border-radius: 50%; background: #9b9da0; }
+.country-list strong { color: #55595f; font-weight: 570; }
+.country-list em { padding-left: 2px; color: #7f8389; font-size: 9px; font-style: normal; font-weight: 650; }
+.country-list .country-unknown { border-style: dashed; background: rgba(238,239,237,.65); }
+.country-list .country-unknown i { background: #b9bbbe; }
 .country-distribution [data-country-index="0"] { background: #536f9d; }
 .country-distribution [data-country-index="1"] { background: #7f73ae; }
 .country-distribution [data-country-index="2"] { background: #579397; }
 .country-distribution [data-country-index="3"] { background: #7c9c7c; }
 .country-distribution [data-country-index="4"] { background: #ba806e; }
 .country-distribution [data-country-index="5"] { background: #9b9da0; }
-.country-distribution > p { margin: 12px 0 0; color: #999ca1; font-size: 9px; }
 
 .filters-card { border: 1px solid rgba(255,255,255,.78); border-radius: 30px; padding: 16px; background: rgba(255,255,255,.57); backdrop-filter: blur(22px); box-shadow: inset 0 0 0 1px rgba(31, 34, 40, .025); }
 .search-box { height: 68px; border-radius: 999px; border: 1px solid rgba(22, 25, 30, .075); background: rgba(255,255,255,.7); padding: 0 10px 0 25px; display: flex; align-items: center; transition: border .2s ease, box-shadow .2s ease; }

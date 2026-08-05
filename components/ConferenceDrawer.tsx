@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import type { ConferenceRecord, ConferenceStatus } from "@/lib/conference-types";
+import { CONFERENCE_PRIORITY_LABELS, type ConferenceRecord, type ConferenceStatus } from "@/lib/conference-types";
 import { formatLocation } from "@/lib/calendar-utils";
 import { formatDateRange, formatTimestamp } from "@/lib/date-utils";
 import { getConferenceRegionLabel } from "@/lib/location-utils";
@@ -15,8 +15,6 @@ const statusLabel: Record<ConferenceStatus, string> = {
   postponed: "Postponed · Current dates official",
   cancelled: "Cancelled",
 };
-
-const priorityLabel = { 甲: "重点", 乙: "关注", 丙: "扩展" } as const;
 
 export function ConferenceDrawer({ conference, onClose }: { conference: ConferenceRecord | null; onClose: () => void }) {
   useEffect(() => {
@@ -39,7 +37,7 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
       <aside className="drawer-panel">
         <div className="drawer-handle" />
         <button className="drawer-close" onClick={onClose} aria-label="关闭" type="button">×</button>
-        <div className="drawer-topline"><span>{conference.subject}</span><em data-priority={conference.priority}>{conference.priority} · {priorityLabel[conference.priority]}</em></div>
+        <div className="drawer-topline"><span>{conference.subject}</span><em data-priority={conference.priority}>{CONFERENCE_PRIORITY_LABELS[conference.priority]}</em></div>
         <h2 id="drawer-title">{conference.name} <span>{conference.year}</span><small>{regionLabel}</small></h2>
         <p className="drawer-fullname">{conference.fullName}</p>
         <div className="drawer-summary">

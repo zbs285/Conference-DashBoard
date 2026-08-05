@@ -1,22 +1,22 @@
-import type { ConferencePriority } from "@/lib/conference-types";
+import { CONFERENCE_PRIORITY_LABELS, type ConferencePriority } from "@/lib/conference-types";
 
 export type PriorityFilter = ConferencePriority;
 export type CategoryFilter = "all" | "ai" | "data" | "graphics" | "systems" | "network" | "security" | "software" | "theory" | "human" | "cross";
 
 interface Props {
   query: string;
-  priority: PriorityFilter;
+  priorities: PriorityFilter[];
   category: CategoryFilter;
   resultCount: number;
   onQueryChange: (value: string) => void;
-  onPriorityChange: (value: PriorityFilter) => void;
+  onPriorityToggle: (value: PriorityFilter) => void;
   onCategoryChange: (value: CategoryFilter) => void;
 }
 
-const priorities: Array<[PriorityFilter, string, string]> = [
-  ["甲", "重点", "AI 顶会"],
-  ["乙", "关注", "重点相关"],
-  ["丙", "扩展", "完整目录"],
+const priorityOptions: Array<[PriorityFilter, string]> = [
+  ["甲", "最高关注"],
+  ["乙", "重点关注"],
+  ["丙", "扩展关注"],
 ];
 const categories: Array<[CategoryFilter, string]> = [
   ["all", "全部学科"], ["ai", "人工智能"], ["data", "数据 / 检索"], ["graphics", "图形 / 多媒体"],
@@ -37,14 +37,18 @@ export function ConferenceFilters(props: Props) {
         <span className="search-action" aria-hidden="true">⌕</span>
       </label>
       <div className="filter-row">
-        <div className="segmented priority-switch" aria-label="会议关注级别">
-          {priorities.map(([value, label, hint]) => (
-            <button key={value} data-priority={value} className={props.priority === value ? "active" : ""} onClick={() => props.onPriorityChange(value)} type="button">
-              <b>{value}</b><span>{label}<small>{hint}</small></span>
-            </button>
-          ))}
+        <div className="segmented priority-switch" aria-label="会议关注级别，可多选">
+          {priorityOptions.map(([value, hint]) => {
+            const label = CONFERENCE_PRIORITY_LABELS[value];
+            const active = props.priorities.includes(value);
+            return (
+              <button key={value} data-priority={value} className={active ? "active" : ""} aria-pressed={active} onClick={() => props.onPriorityToggle(value)} type="button">
+                <b>{label[0]}</b><span>{label}<small>{hint}</small></span>
+              </button>
+            );
+          })}
         </div>
-        <div className="filter-count">显示 {props.resultCount} 场</div>
+        <div className="filter-count">可多选 · 显示 {props.resultCount} 场</div>
       </div>
       <div className="category-row" aria-label="研究方向">
         {categories.map(([value, label]) => (

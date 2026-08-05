@@ -11,6 +11,11 @@ export const CONFERENCE_CATEGORIES = [
 export type ConferenceCategory = (typeof CONFERENCE_CATEGORIES)[number];
 export type ConferenceTier = "core" | "additional";
 export type ConferencePriority = "甲" | "乙" | "丙";
+export const CONFERENCE_PRIORITY_LABELS: Record<ConferencePriority, "A级" | "B级" | "C级"> = {
+  甲: "A级",
+  乙: "B级",
+  丙: "C级",
+};
 export type CCFRank = "A" | "B" | "C";
 export type ConferenceStatus = "confirmed" | "partial" | "tentative" | "tba" | "postponed" | "cancelled";
 export type ConferenceEventType = "main" | "workshop" | "tutorial" | "expo" | "industry" | "career" | "other";

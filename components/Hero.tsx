@@ -1,4 +1,4 @@
-import type { ConferencePriority, ConferenceRecord } from "@/lib/conference-types";
+import { CONFERENCE_PRIORITY_LABELS, type ConferencePriority, type ConferenceRecord } from "@/lib/conference-types";
 import { getPrimaryLocation } from "@/lib/location-utils";
 
 const countryLabels: Record<string, string> = {
@@ -30,19 +30,15 @@ function getCountryDistribution(conferences: ConferenceRecord[]) {
     if (country) counts.set(country, (counts.get(country) || 0) + 1);
   }
   const total = [...counts.values()].reduce((sum, count) => sum + count, 0);
-  const ranked = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const visible = ranked.slice(0, 5).map(([country, count]) => ({
+  const countries = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([country, count]) => ({
     country,
     label: countryLabels[country] || country,
     count,
-    percentage: total ? Math.round((count / total) * 100) : 0,
   }));
-  const otherCount = ranked.slice(5).reduce((sum, [, count]) => sum + count, 0);
-  if (otherCount) visible.push({ country: "Other", label: "其他", count: otherCount, percentage: Math.round((otherCount / total) * 100) });
-  return { total, countries: visible };
+  return { total, countries, unknown: conferences.length - total };
 }
 
-export function Hero({ conferences, year, priority }: { conferences: ConferenceRecord[]; year: number; priority: ConferencePriority }) {
+export function Hero({ conferences, year, priorities }: { conferences: ConferenceRecord[]; year: number; priorities: ConferencePriority[] }) {
   const officialDates = conferences.filter((conference) =>
     conference.overallStart &&
     conference.overallEnd &&
@@ -51,6 +47,8 @@ export function Hero({ conferences, year, priority }: { conferences: ConferenceR
   ).length;
   const tba = conferences.filter((conference) => !conference.overallStart).length;
   const distribution = getCountryDistribution(conferences);
+  const priorityLabel = priorities.map((value) => CONFERENCE_PRIORITY_LABELS[value]).join(" + ");
+  const priorityShortLabel = priorities.map((value) => CONFERENCE_PRIORITY_LABELS[value][0]).join("+");
 
   return (
     <section className="hero" id="top">
@@ -58,28 +56,22 @@ export function Hero({ conferences, year, priority }: { conferences: ConferenceR
       <h1>看见今年，<br className="mobile-break" />每一场重要的计算机会议</h1>
       <p>按关注级别组织的会议时间、地点与 Workshop 日历</p>
       <div className="hero-stats" aria-label={`${year} 年会议数据概览`}>
-        <div><strong>{priority}</strong><span>当前级别</span></div>
+        <div><strong>{priorityShortLabel}</strong><span>当前级别</span></div>
         <div><strong>{conferences.length}</strong><span>收录会议</span></div>
         <div><strong>{officialDates}</strong><span>官方日期</span></div>
         <div><strong>{tba}</strong><span>等待公布</span></div>
       </div>
-      <div className="country-distribution" aria-label={`${priority}类会议举办国家分布`}>
+      <div className="country-distribution" aria-label={`${priorityLabel}会议举办国家数量`}>
         <div className="country-heading">
-          <span>HOST COUNTRY MIX · {priority}类</span>
-          <small>{distribution.total ? `${distribution.total} 场已公布主会场` : "主会场尚未公布"}</small>
+          <span>HOST COUNTRY COUNTS · {priorityLabel}</span>
+          <small>{distribution.total} 场已公布主会场 · {distribution.unknown} 场地点待定</small>
         </div>
-        {distribution.total ? (
-          <>
-            <div className="country-bar" aria-hidden="true">
-              {distribution.countries.map((country, index) => <i key={country.country} data-country-index={index} style={{ flexGrow: country.count }} />)}
-            </div>
-            <div className="country-legend">
-              {distribution.countries.map((country, index) => (
-                <span key={country.country}><i data-country-index={index} /><strong>{country.label}</strong><em>{country.percentage}%</em></span>
-              ))}
-            </div>
-          </>
-        ) : <p>当前结果中还没有经过官方来源确认的举办国家。</p>}
+        <div className="country-list">
+          {distribution.countries.map((country, index) => (
+            <span key={country.country}><i data-country-index={index % 6} /><strong>{country.label}</strong><em>{country.count} 场</em></span>
+          ))}
+          {distribution.unknown ? <span className="country-unknown"><i /><strong>地点待定</strong><em>{distribution.unknown} 场</em></span> : null}
+        </div>
       </div>
     </section>
   );
