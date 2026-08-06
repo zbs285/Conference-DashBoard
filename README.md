@@ -12,16 +12,96 @@
 
 A / B / C 级是对用户表格权重甲 / 乙 / 丙的 UI 映射，不等同于 CCF A/B/C。每条记录同时保留 `priority` 与 `ccfRank`，详情抽屉会分别展示。
 
-## 本地运行
+## 本地使用指南
 
-需要 macOS、Node.js 20.9 或更高版本，以及 npm。
+需要 macOS、Node.js 20.9 或更高版本，以及 npm。Codex 只负责协助开发，日常打开和演示网页不需要保持 Codex 运行。
+
+### 在当前电脑再次打开
+
+打开 macOS“终端”，执行：
+
+```bash
+cd "/Users/boshen.z.ai/Documents/Codex/2026-08-05/w"
+npm run dev
+```
+
+等待终端显示 `Ready` 后，在浏览器打开 [http://localhost:3000](http://localhost:3000)。演示期间不要关闭这个终端窗口；结束时回到终端按 `Control + C` 停止服务。
+
+项目的正式本地端口是 **3000**。3001、3002 只是在调试端口冲突时曾使用的临时端口，不是日常访问地址。
+
+如果看到 `EADDRINUSE: address already in use :::3000`，说明已有程序占用 3000。先查看占用进程：
+
+```bash
+lsof -nP -iTCP:3000 -sTCP:LISTEN
+```
+
+如果确认是本项目遗留的 `node` 进程，使用输出中的实际 PID 替换 `<PID>`，然后重新启动：
+
+```bash
+kill <PID>
+npm run dev
+```
+
+### 在另一台电脑首次运行
+
+1. 安装 [Node.js](https://nodejs.org/) 20.9 或更高版本（建议使用当前 LTS）。
+2. 打开终端，克隆公开仓库并进入项目：
+
+```bash
+git clone https://github.com/zbs285/Conference-DashBoard.git
+cd Conference-DashBoard
+```
+
+3. 安装依赖并启动：
 
 ```bash
 npm install
 npm run dev
 ```
 
-打开 [http://localhost:3000](http://localhost:3000)。
+4. 在这台电脑的浏览器打开 [http://localhost:3000](http://localhost:3000)。`localhost` 始终指当前正在运行项目的电脑，因此不能直接在另一台电脑上输入该地址访问原电脑的服务。
+
+### 已克隆项目后获取最新版
+
+进入项目目录后执行：
+
+```bash
+git pull --ff-only
+npm install
+npm run dev
+```
+
+再次执行 `npm install` 是安全的，并能在依赖发生变化时补齐新版本。
+
+### 更稳定的本地演示方式
+
+开发模式便于即时查看修改；正式向他人演示时，也可以先构建再运行生产模式：
+
+```bash
+npm install
+npm run build
+npm run start
+```
+
+访问地址仍是 [http://localhost:3000](http://localhost:3000)，结束时同样按 `Control + C`。
+
+### 同步会议信息
+
+普通启动只读取仓库内已有数据，不会访问会议官网。需要更新官方信息时运行：
+
+```bash
+npm run sync
+```
+
+也可以同步完成后自动启动网页：
+
+```bash
+npm run dev:sync
+```
+
+同步需要联网，部分官网可能返回 403 或暂时不可访问；失败时程序会继续保留上一次可靠数据。也可以在网页右上角点击“同步官方信息”。
+
+## 开发与检查命令
 
 可用命令：
 
