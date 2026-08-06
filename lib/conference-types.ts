@@ -8,7 +8,21 @@ export const CONFERENCE_CATEGORIES = [
   "Other",
 ] as const;
 
+export const CONFERENCE_SUBJECTS = [
+  "计算机体系结构/并行与分布计算/存储系统",
+  "计算机网络",
+  "网络与信息安全",
+  "软件工程/系统软件/程序设计语言",
+  "数据库/数据挖掘/内容检索",
+  "计算机科学理论",
+  "计算机图形学与多媒体",
+  "人工智能",
+  "人机交互与普适计算",
+  "交叉/综合/新兴",
+] as const;
+
 export type ConferenceCategory = (typeof CONFERENCE_CATEGORIES)[number];
+export type ConferenceSubject = (typeof CONFERENCE_SUBJECTS)[number];
 export type ConferenceTier = "core" | "additional";
 export type ConferencePriority = "甲" | "乙" | "丙";
 export const CONFERENCE_PRIORITY_LABELS: Record<ConferencePriority, "A级" | "B级" | "C级"> = {
@@ -55,7 +69,7 @@ export interface ConferenceRecord {
   tier: ConferenceTier;
   priority: ConferencePriority;
   ccfRank: CCFRank;
-  subject: string;
+  subject: ConferenceSubject;
   publisher: string;
   catalogUrl: string;
   status: ConferenceStatus;
@@ -72,7 +86,7 @@ export interface ConferenceCatalogEntry {
   id: string;
   name: string;
   fullName: string;
-  subject: string;
+  subject: ConferenceSubject;
   ccfRank: CCFRank;
   priority: ConferencePriority;
   publisher: string;
