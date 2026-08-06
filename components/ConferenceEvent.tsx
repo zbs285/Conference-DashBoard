@@ -4,22 +4,15 @@ import type { ConferenceEventType, ConferenceRecord } from "@/lib/conference-typ
 import { daysFromToday, formatDateRange } from "@/lib/date-utils";
 import { getConferenceRegionLabel } from "@/lib/location-utils";
 
-const categorySlug: Record<ConferenceRecord["category"], string> = {
-  "General AI / Machine Learning": "general",
-  "NLP / LLM": "nlp",
-  "Speech / Audio AI": "speech",
-  "Computer Vision / Graphics / Multimedia": "vision",
-  "Search / Recommendation / Data Mining": "search",
-  "Robotics / Embodied AI": "robotics",
-  Other: "other",
-};
-
-const subjectSlug: Record<string, string> = {
+const subjectSlug: Record<ConferenceRecord["subject"], string> = {
   "计算机体系结构/并行与分布计算/存储系统": "systems",
   计算机网络: "network",
   网络与信息安全: "security",
   "软件工程/系统软件/程序设计语言": "software",
+  "数据库/数据挖掘/内容检索": "data",
   计算机科学理论: "theory",
+  计算机图形学与多媒体: "graphics",
+  人工智能: "ai",
   人机交互与普适计算: "human",
   "交叉/综合/新兴": "cross",
 };
@@ -35,7 +28,7 @@ export function ConferenceEvent({ conference, day, index, lane, monthDays, onSel
   const continuesIntoNextMonth = edges.ends && day.date.getDate() === lastDayOfMonth && Boolean(conference.overallEnd && conference.overallEnd > day.key);
   const phase = getConferencePhase(conference);
   const regionLabel = getConferenceRegionLabel(conference) || "地点待定";
-  const colorSlug = conference.category === "Other" ? subjectSlug[conference.subject] || "other" : categorySlug[conference.category];
+  const colorSlug = subjectSlug[conference.subject];
   const remaining = conference.overallStart ? daysFromToday(conference.overallStart) : null;
   const continuationLabel = [continuesFromPreviousMonth ? "从上月延续" : null, continuesIntoNextMonth ? "延续至下月" : null].filter(Boolean).join(" · ");
   const tooltip = `${conference.name} · ${formatLocation(conference)} · ${formatDateRange(conference.overallStart, conference.overallEnd)}${continuationLabel ? ` · ${continuationLabel}` : ""}`;
@@ -44,7 +37,7 @@ export function ConferenceEvent({ conference, day, index, lane, monthDays, onSel
     <button
       type="button"
       className={`event-chip ${edges.starts ? "segment-start" : ""} ${edges.ends ? "segment-end" : ""} ${continuesFromPreviousMonth ? "continues-in" : ""} ${continuesIntoNextMonth ? "continues-out" : ""} ${phase}`}
-      data-category={colorSlug}
+      data-subject={colorSlug}
       data-event={dominantType}
       style={{ gridRow: lane + 1 }}
       onClick={() => onSelect(conference)}

@@ -6,19 +6,17 @@
   --hairline: rgba(21, 24, 29, 0.08);
   --paper: #f7f7f5;
   --glass: rgba(255, 255, 255, 0.72);
-  --general: #5278d1;
-  --nlp: #8064c2;
-  --vision: #3f9ea9;
-  --speech: #d48848;
-  --search: #55976b;
-  --robotics: #d17162;
-  --other: #6d7e99;
+  --ai: #5278d1;
+  --data: #55976b;
+  --graphics: #3f9ea9;
+  --systems: #6d7e99;
   --network: #5a86b5;
   --security: #b96d77;
   --software: #776eb2;
   --theory: #ae855f;
   --human: #b66e98;
   --cross: #648f83;
+  --other: #6d7e99;
 }
 
 * { box-sizing: border-box; }
@@ -141,7 +139,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .category-row button:hover { background: rgba(255,255,255,.8); }
 .category-row button.active { border-color: rgba(24,27,31,.12); background: #232427; color: #fff; }
 .category-row i, .calendar-legend i { width: 6px; height: 6px; border-radius: 50%; background: var(--other); }
-[data-filter="ai"] { background: var(--general) !important; } [data-filter="data"] { background: var(--search) !important; } [data-filter="graphics"] { background: var(--vision) !important; } [data-filter="systems"] { background: var(--other) !important; } [data-filter="network"] { background: #648ab2 !important; } [data-filter="security"] { background: #a96e73 !important; } [data-filter="software"] { background: #7d7bb1 !important; } [data-filter="theory"] { background: #8a7a6a !important; } [data-filter="human"] { background: #b27b9c !important; } [data-filter="cross"] { background: #7b9a92 !important; }
+[data-filter="ai"] { background: var(--ai) !important; } [data-filter="data"] { background: var(--data) !important; } [data-filter="graphics"] { background: var(--graphics) !important; } [data-filter="systems"] { background: var(--systems) !important; } [data-filter="network"] { background: var(--network) !important; } [data-filter="security"] { background: var(--security) !important; } [data-filter="software"] { background: var(--software) !important; } [data-filter="theory"] { background: var(--theory) !important; } [data-filter="human"] { background: var(--human) !important; } [data-filter="cross"] { background: var(--cross) !important; }
 
 .calendar-section, .tba-section { padding-top: 96px; }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; margin-bottom: 26px; }
@@ -178,8 +176,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .event-chip b { margin-left: auto; padding: 1px 2px; border-radius: 3px; background: rgba(255,255,255,.55); font-size: 5px; line-height: 1; }
 .continuation-mark { flex: 0 0 auto; font-size: 7px; font-style: normal; font-weight: 700; line-height: 1; opacity: .7; }
 .continuation-mark.continuation-out { margin-left: auto; }
-.event-chip[data-category="general"] { --event-color: var(--general); } .event-chip[data-category="nlp"] { --event-color: var(--nlp); } .event-chip[data-category="vision"] { --event-color: var(--vision); } .event-chip[data-category="speech"] { --event-color: var(--speech); } .event-chip[data-category="search"] { --event-color: var(--search); } .event-chip[data-category="robotics"] { --event-color: var(--robotics); }
-.event-chip[data-category="network"] { --event-color: var(--network); } .event-chip[data-category="security"] { --event-color: var(--security); } .event-chip[data-category="software"] { --event-color: var(--software); } .event-chip[data-category="theory"] { --event-color: var(--theory); } .event-chip[data-category="human"] { --event-color: var(--human); } .event-chip[data-category="cross"] { --event-color: var(--cross); }
+.event-chip[data-subject="ai"] { --event-color: var(--ai); } .event-chip[data-subject="data"] { --event-color: var(--data); } .event-chip[data-subject="graphics"] { --event-color: var(--graphics); } .event-chip[data-subject="systems"] { --event-color: var(--systems); }
+.event-chip[data-subject="network"] { --event-color: var(--network); } .event-chip[data-subject="security"] { --event-color: var(--security); } .event-chip[data-subject="software"] { --event-color: var(--software); } .event-chip[data-subject="theory"] { --event-color: var(--theory); } .event-chip[data-subject="human"] { --event-color: var(--human); } .event-chip[data-subject="cross"] { --event-color: var(--cross); }
 .event-chip[data-event="main"] { background: color-mix(in srgb, var(--event-color) 76%, white); color: color-mix(in srgb, var(--event-color) 30%, #0d0f12); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--event-color) 34%, transparent); }
 .event-chip[data-event="workshop"] { background: color-mix(in srgb, var(--event-color) 28%, white); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--event-color) 54%, transparent); }
 .event-chip[data-event="tutorial"], .event-chip[data-event="expo"] { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--event-color) 22%, white) 0 3px, color-mix(in srgb, var(--event-color) 40%, white) 3px 4px); }
@@ -189,7 +187,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .calendar-legend { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 16px; padding: 18px 4px 0; color: #999ca0; font-size: 9px; }
 .calendar-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .calendar-legend i { width: 12px; height: 7px; border-radius: 3px; }
-.legend-main { background: color-mix(in srgb, var(--general) 76%, white) !important; } .legend-workshop { background: color-mix(in srgb, var(--general) 28%, white) !important; border: 1px solid color-mix(in srgb, var(--general) 54%, white); } .legend-light { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--general) 22%, white) 0 3px, color-mix(in srgb, var(--general) 40%, white) 3px 4px) !important; } .legend-today { width: 8px !important; height: 8px !important; border-radius: 50% !important; background: #1d1e20 !important; }
+.legend-main { background: color-mix(in srgb, var(--ai) 76%, white) !important; } .legend-workshop { background: color-mix(in srgb, var(--ai) 28%, white) !important; border: 1px solid color-mix(in srgb, var(--ai) 54%, white); } .legend-light { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--ai) 22%, white) 0 3px, color-mix(in srgb, var(--ai) 40%, white) 3px 4px) !important; } .legend-today { width: 8px !important; height: 8px !important; border-radius: 50% !important; background: #1d1e20 !important; }
 .empty-calendar { border: 1px solid rgba(25,28,33,.07); border-radius: 28px; padding: 70px 20px; text-align: center; background: rgba(255,255,255,.55); }
 .empty-calendar span { width: 46px; height: 46px; margin: 0 auto; border-radius: 50%; display: grid; place-items: center; background: #efefed; color: #73767a; font-size: 21px; }
 .empty-calendar h3 { margin: 16px 0 5px; font-size: 16px; font-weight: 590; }
@@ -268,7 +266,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .program-list { display: flex; flex-direction: column; gap: 15px; }
 .program-list > div { display: flex; align-items: flex-start; gap: 11px; }
 .program-list i { width: 8px; height: 8px; margin-top: 4px; border-radius: 3px; background: #b1b4ba; }
-.program-list i[data-event="main"] { background: var(--general); } .program-list i[data-event="workshop"] { border-radius: 50%; background: var(--nlp); } .program-list i[data-event="tutorial"] { background: var(--vision); } .program-list i[data-event="expo"] { background: var(--search); }
+.program-list i[data-event="main"] { background: var(--ai); } .program-list i[data-event="workshop"] { border-radius: 50%; background: var(--software); } .program-list i[data-event="tutorial"] { background: var(--graphics); } .program-list i[data-event="expo"] { background: var(--data); }
 .program-list span { display: flex; flex-direction: column; gap: 3px; }
 .program-list strong { font-size: 11px; font-weight: 560; }
 .program-list small { color: #92959a; font-size: 9px; }
