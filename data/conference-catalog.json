@@ -727,7 +727,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/eccv/",
     "pdfPage": 58,
     "category": "Computer Vision / Graphics / Multimedia",
-    "inactiveYears": []
+    "inactiveYears": [
+      2027
+    ]
   },
   {
     "id": "icra",
@@ -833,7 +835,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/ppsn/",
     "pdfPage": 58,
     "category": "General AI / Machine Learning",
-    "inactiveYears": []
+    "inactiveYears": [
+      2027
+    ]
   },
   {
     "id": "naacl",
@@ -887,7 +891,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/accv/",
     "pdfPage": 59,
     "category": "Computer Vision / Graphics / Multimedia",
-    "inactiveYears": []
+    "inactiveYears": [
+      2027
+    ]
   },
   {
     "id": "acml",
@@ -1044,7 +1050,8 @@
     "pdfPage": 60,
     "category": "General AI / Machine Learning",
     "inactiveYears": [
-      2026
+      2026,
+      2027
     ]
   },
   {
@@ -1084,7 +1091,9 @@
     "catalogUrl": "http://dblp.uni-trier.de/db/conf/icpr/",
     "pdfPage": 60,
     "category": "Computer Vision / Graphics / Multimedia",
-    "inactiveYears": []
+    "inactiveYears": [
+      2027
+    ]
   },
   {
     "id": "ijcb",

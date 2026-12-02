@@ -5,7 +5,7 @@ const MONTHS: Record<string, number> = {
 };
 
 const NEGATIVE = /submission|abstract\s+(?:submission\s+)?deadline|paper\s+(?:submission\s+)?deadline|notification|camera[ -]?ready|author\s+response|rebuttal|review(?:er)?\s+deadline/i;
-const POSITIVE = /conference|meeting|venue|program|schedule|workshop|tutorial|expo|in-person|held\s+in|taking\s+place|main\s+(?:conference|sessions|program)/i;
+const POSITIVE = /conference|meeting|venue|program|schedule|workshop|tutorial|expo|in-person|held\s+in|taking\s+place|will\s+(?:take\s+place|be\s+held)|main\s+(?:conference|sessions|program)/i;
 
 export interface DateRangeCandidate {
   start: string;
@@ -37,45 +37,91 @@ function addCandidate(results: DateRangeCandidate[], fullText: string, index: nu
   results.push({ start, end, context, score });
 }
 
+type RangeParser = (match: RegExpExecArray & { groups: Record<string, string | undefined> }) => [string | null, string | null];
+
+function range(date: (groups: Record<string, string | undefined>, monthKey: string, dayKey: string) => string | null, groups: Record<string, string | undefined>, startKeys: readonly [string, string], endKeys: readonly [string, string]): [string | null, string | null] {
+  const start = date(groups, startKeys[0], startKeys[1]);
+  const end = date(groups, endKeys[0], endKeys[1]);
+  return start && end ? [start, end] : [null, null];
+}
+
 export function extractDateRanges(text: string, year: number): DateRangeCandidate[] {
   const normalized = text.replace(/[–—−]/g, "-").replace(/\s+/g, " ");
   const results: DateRangeCandidate[] = [];
   const monthPattern = Object.keys(MONTHS).sort((a, b) => b.length - a.length).join("|");
-  const patterns: Array<{ regex: RegExp; parse: (match: RegExpExecArray) => [string | null, string | null] }> = [
+  const day = String.raw`(?:(?:mon|tues?|wed(?:nes)?|thu(?:r|rs)?|fri|sat(?:ur)?|sun)[a-z]*\.?\s+)?(?<day>\d{1,2})(?:st|nd|rd|th)?`;
+  const y = `(?<year>${year})`;
+  const comma = "[,]?\\s*";
+
+  const at = (groups: Record<string, string | undefined>, monthKey: string, dayKey: string): string | null => {
+    const monthName = groups[monthKey];
+    const dayNumber = groups[dayKey];
+    if (!monthName || !dayNumber) return null;
+    return iso(year, MONTHS[monthName.toLowerCase()], Number(dayNumber));
+  };
+
+  const patterns: Array<{ regex: RegExp; parse: RangeParser }> = [
     {
-      regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\s*[-]\\s*(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => [iso(Number(m[5]), MONTHS[m[1].toLowerCase()], Number(m[2])), iso(Number(m[5]), MONTHS[m[3].toLowerCase()], Number(m[4]))],
+      // April 26-30, 2027 · August 7-13, 2027
+      regex: new RegExp(String.raw`\b(?<m1>${monthPattern})\.?\s+${day}\s*[-]\s*(?<m2>${monthPattern})\.?\s+(?<day2>\d{1,2})(?:st|nd|rd|th)?${comma}${y}\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m2", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\s*[-]\\s*(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => [iso(Number(m[4]), MONTHS[m[1].toLowerCase()], Number(m[2])), iso(Number(m[4]), MONTHS[m[1].toLowerCase()], Number(m[3]))],
+      // April 26 to May 1, 2027 · from February 16 to February 23, 2027
+      regex: new RegExp(String.raw`\b(?<m1>${monthPattern})\.?\s+${day}\s+(?:to|through|until)\s+(?<m2>${monthPattern})\.?\s+(?<day2>\d{1,2})(?:st|nd|rd|th)?${comma}${y}\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m2", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s*[-]\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+(${monthPattern})[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => [iso(Number(m[4]), MONTHS[m[3].toLowerCase()], Number(m[1])), iso(Number(m[4]), MONTHS[m[3].toLowerCase()], Number(m[2]))],
+      // 25 April - Sat 1 May 2027 · 28 June - 1 July 2027 (day-first, cross-month)
+      regex: new RegExp(String.raw`${day}\s+(?<m1>${monthPattern})\.?\s*[-]\s*${day.replace("day", "day2")}\s+(?<m2>${monthPattern})\.?${comma}${y}\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m2", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\s*[-]\\s*(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => [iso(Number(m[3]), MONTHS[m[1].toLowerCase()], Number(m[2])), iso(Number(m[6]), MONTHS[m[4].toLowerCase()], Number(m[5]))],
+      // June 27, 2027 to July 2, 2027 · June 27, 2027 - July 2, 2027 (year on both sides)
+      regex: new RegExp(String.raw`\b(?<m1>${monthPattern})\.?\s+${day}${comma}(?<year1>${year})\s*(?:to|through|until|[-])\s*(?<m2>${monthPattern})\.?\s+(?<day2>\d{1,2})(?:st|nd|rd|th)?${comma}(?<year2>${year})\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m2", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(${year})-(\\d{2})-(\\d{2})\\s*(?:to|through|[-])\\s*(${year})-(\\d{2})-(\\d{2})\\b`, "gi"),
-      parse: (m) => [iso(Number(m[1]), Number(m[2]), Number(m[3])), iso(Number(m[4]), Number(m[5]), Number(m[6]))],
+      // May 3rd - 6th, 2027 · July 31 - August 6, 2027
+      regex: new RegExp(String.raw`\b(?<m1>${monthPattern})\.?\s+${day}\s*[-]\s*(?<day2>\d{1,2})(?:st|nd|rd|th)?${comma}${y}\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m1", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(${monthPattern})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => { const date = iso(Number(m[3]), MONTHS[m[1].toLowerCase()], Number(m[2])); return [date, date]; },
+      // 22 to 26 March 2027 · Mon 12 - Fri 16 July 2027 · 19-24 June 2027
+      regex: new RegExp(String.raw`${day}\s*(?:(?:to|through|until)\s*|[-]\s*)${day.replace("day", "day2")}\s+(?<m1>${monthPattern})${comma}${y}\b`, "gi"),
+      parse: (m) => range(at, m.groups, ["m1", "day"], ["m1", "day2"]),
     },
     {
-      regex: new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(${monthPattern})[,]?\\s+(${year})\\b`, "gi"),
-      parse: (m) => { const date = iso(Number(m[3]), MONTHS[m[2].toLowerCase()], Number(m[1])); return [date, date]; },
+      // 2027-05-10 to 2027-05-14
+      regex: new RegExp(String.raw`\b(?<year1>${year})-(?<m1n>\d{2})-(?<day>\d{2})\s*(?:to|through|[-])\s*(?<year2>${year})-(?<m2n>\d{2})-(?<day2>\d{2})\b`, "gi"),
+      parse: (m) => {
+        const start = m.groups.year1 && m.groups.m1n && m.groups.day ? iso(year, Number(m.groups.m1n), Number(m.groups.day)) : null;
+        const end = m.groups.year2 && m.groups.m2n && m.groups.day2 ? iso(year, Number(m.groups.m2n), Number(m.groups.day2)) : null;
+        return start && end ? [start, end] : [null, null];
+      },
+    },
+    {
+      // May 10, 2027 (single date)
+      regex: new RegExp(String.raw`\b(?<m1>${monthPattern})\.?\s+${day}${comma}${y}\b`, "gi"),
+      parse: (m) => {
+        const date = at(m.groups, "m1", "day");
+        return date ? [date, date] : [null, null];
+      },
+    },
+    {
+      // 10 May 2027 (single date)
+      regex: new RegExp(String.raw`${day}\s+(?<m1>${monthPattern})${comma}${y}\b`, "gi"),
+      parse: (m) => {
+        const date = at(m.groups, "m1", "day");
+        return date ? [date, date] : [null, null];
+      },
     },
   ];
 
   for (const { regex, parse } of patterns) {
     let match: RegExpExecArray | null;
     while ((match = regex.exec(normalized)) !== null) {
-      const [start, end] = parse(match);
+      const [start, end] = parse(match as RegExpExecArray & { groups: Record<string, string | undefined> });
       addCandidate(results, normalized, match.index, match[0].length, start, end);
     }
   }

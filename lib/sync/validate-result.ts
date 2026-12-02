@@ -29,7 +29,15 @@ export function validateResult(candidate: ParsedConferenceCandidate, source: Con
     const datesDiffer = candidate.overallStart !== oldRecord.overallStart || candidate.overallEnd !== oldRecord.overallEnd;
     const strongDateEvidence = candidate.evidence.some((evidence) =>
       evidence.startsWith("JSON-LD") ||
-      /conference\s+dates|meeting\s+dates|overall\s+conference|will\s+(?:take\s+place|be\s+held)|conference\s+(?:takes\s+place|is\s+held)/i.test(evidence),
+      /conference\s+dates|meeting\s+dates|overall\s+conference|will\s+(?:take\s+place|be\s+held)|conference\s+(?:takes\s+place|is\s+held)/i.test(evidence) ||
+      // Hero-banner announcements name the series next to the dates, e.g.
+      // "ICLR 2027 … California April 26-30, 2027". Accept them only when the
+      // evidence line pairs the target year and a series token with a venue /
+      // event word, and carries no deadline vocabulary.
+      (evidence.includes(String(year)) &&
+        /(conference|symposium|meeting|workshop|tutorial|venue|program|schedule|held|place|expo)/i.test(evidence) &&
+        !/deadline|notification|rebuttal|submission|camera[ -]?ready/i.test(evidence) &&
+        identityTokens.some((token) => evidence.toLowerCase().includes(token))),
     );
     if (datesDiffer && !strongDateEvidence) reasons.push("A differing date range lacks explicit conference-date evidence");
     if (datesDiffer && duration < 2) reasons.push("A single date cannot replace an existing or TBA conference range");

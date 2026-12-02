@@ -15,7 +15,10 @@ import { YearCalendar } from "./YearCalendar";
 interface Props {
   initialConferences: ConferenceRecord[];
   initialSyncStatus: SyncStatusFile;
-  year: number;
+  initialYear: number;
+  availableYears: number[];
+  staticMode: boolean;
+  basePath: string;
 }
 
 const categoryMatches: Record<CategoryFilter, (value: string) => boolean> = {
@@ -32,12 +35,13 @@ const categoryMatches: Record<CategoryFilter, (value: string) => boolean> = {
   cross: (value) => value === "交叉/综合/新兴",
 };
 
-export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, year }: Props) {
+export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, initialYear, availableYears, staticMode, basePath }: Props) {
   const [query, setQuery] = useState("");
   const [priorities, setPriorities] = useState<PriorityFilter[]>(["甲"]);
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [selected, setSelected] = useState<ConferenceRecord | null>(null);
   const [syncStatus, setSyncStatus] = useState<SyncStatusFile>(initialSyncStatus);
+  const [year, setYear] = useState(initialYear);
 
   const conferences = useMemo(() => initialConferences.filter((conference) => conference.year === year), [initialConferences, year]);
 
@@ -81,9 +85,9 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
     <main className="site-shell">
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
-      <Header year={year} syncStatus={syncStatus} onSyncStateChange={onSyncStateChange} />
+      <Header year={year} availableYears={availableYears} onYearChange={setYear} syncStatus={syncStatus} onSyncStateChange={onSyncStateChange} staticMode={staticMode} />
       <div className="content-shell">
-        {isStale(syncStatus.lastSuccessfulSyncAt) && !syncStatus.running ? (
+        {!staticMode && isStale(syncStatus.lastSuccessfulSyncAt) && !syncStatus.running ? (
           <div className="stale-banner" role="status">
             <span><i />会议数据超过 24 小时未同步</span>
             <span className="stale-note">建议同步后再规划行程</span>
@@ -103,7 +107,7 @@ export function ConferenceCalendarApp({ initialConferences, initialSyncStatus, y
         <TbaConferenceList conferences={tba} onSelect={setSelected} />
         <SyncStatus status={syncStatus} />
       </div>
-      <ConferenceDrawer conference={selected} onClose={() => setSelected(null)} />
+      <ConferenceDrawer conference={selected} basePath={basePath} onClose={() => setSelected(null)} />
     </main>
   );
 }

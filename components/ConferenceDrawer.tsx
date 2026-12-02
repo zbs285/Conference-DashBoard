@@ -16,7 +16,7 @@ const statusLabel: Record<ConferenceStatus, string> = {
   cancelled: "Cancelled",
 };
 
-export function ConferenceDrawer({ conference, onClose }: { conference: ConferenceRecord | null; onClose: () => void }) {
+export function ConferenceDrawer({ conference, basePath, onClose }: { conference: ConferenceRecord | null; basePath: string; onClose: () => void }) {
   useEffect(() => {
     if (!conference) return;
     const closeOnEscape = (event: KeyboardEvent) => event.key === "Escape" && onClose();
@@ -45,7 +45,7 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
           <div><span>LOCATION</span><strong>{formatLocation(conference)}</strong></div>
         </div>
 
-        <LocationMap conference={conference} />
+        <LocationMap conference={conference} basePath={basePath} />
 
         <section className="drawer-section">
           <h3>Program breakdown</h3>
@@ -78,7 +78,7 @@ export function ConferenceDrawer({ conference, onClose }: { conference: Conferen
                 <span><strong>{source.label}</strong><small>{new URL(source.url).hostname}</small></span><i>↗</i>
               </a>
             ))}
-          </div> : <div className="detail-empty">2026 official source not configured yet</div>}
+          </div> : <div className="detail-empty">Official source not configured yet</div>}
         </section>
 
         <section className="drawer-section">

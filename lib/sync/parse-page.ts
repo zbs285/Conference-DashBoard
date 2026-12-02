@@ -45,12 +45,16 @@ function statusEvidence(metadata: string, evidence: string[], overallStart: stri
   return [...selectedDateEvidence, structuredDateSummary].join(" ");
 }
 
-function eventFromText(text: string, year: number, type: ConferenceEvent["type"], keywords: string[]): ConferenceEvent | null {
+function eventFromText(text: string, year: number, type: ConferenceEvent["type"], keywords: string[], overallStart: string | null, overallEnd: string | null): ConferenceEvent | null {
+  const overallIsSingleDay = Boolean(overallStart && overallEnd && overallStart === overallEnd);
   for (const keyword of keywords) {
     const index = text.toLowerCase().indexOf(keyword.toLowerCase());
     if (index < 0) continue;
     const section = text.slice(Math.max(0, index - 30), index + keyword.length + 145);
-    const candidate = extractDateRanges(section, year).find((item) => item.score >= 0.5);
+    const candidates = extractDateRanges(section, year).filter((item) => item.score >= 0.5);
+    // Keyword windows also contain neighbouring deadlines; a multi-day range
+    // next to the keyword is far more likely to describe the event itself.
+    const candidate = candidates.find((item) => item.start !== item.end) ?? (overallIsSingleDay ? candidates[0] : undefined);
     if (candidate) return { type, label: type === "main" ? "Main Conference" : type === "workshop" ? "Workshops" : type === "tutorial" ? "Tutorials" : type === "expo" ? "Expo" : keyword, start: candidate.start, end: candidate.end };
   }
   return null;
@@ -95,13 +99,28 @@ export function parseOfficialPage(source: ConferenceSourceConfig, html: string, 
     const dateCandidates = extractDateRanges(text, year).map((candidate) => {
       const preferredBoost = options.preferredKeywords?.some((keyword) => candidate.context.toLowerCase().includes(keyword.toLowerCase())) ? 0.08 : 0;
       return { ...candidate, score: Math.min(1, candidate.score + preferredBoost) };
-    }).sort((a, b) => b.score - a.score);
+    }).sort((a, b) => b.score - a.score || a.start.localeCompare(b.start));
     const best = dateCandidates.find((candidate) => candidate.score >= 0.65);
     if (best) {
-      overallStart = best.start;
-      overallEnd = best.end;
+      // Pages often publish the event programme as consecutive blocks
+      // ("May 10-11: Workshops · May 12-14: Main Conference"). The overall
+      // range spans adjacent, similarly trusted blocks, not just the first.
+      const overall = { ...best };
+      const pool = dateCandidates.filter((candidate) => candidate !== best && candidate.score >= 0.65);
+      for (let guard = 0; guard < 2; guard += 1) {
+        const extension = pool
+          .filter((candidate) => {
+            const gapDays = Math.round((Date.parse(`${candidate.start}T00:00:00Z`) - Date.parse(`${overall.end}T00:00:00Z`)) / 86_400_000);
+            return gapDays >= 0 && gapDays <= 1 && candidate.end > overall.end;
+          })
+          .sort((a, b) => b.end.localeCompare(a.end))[0];
+        if (!extension) break;
+        overall.end = extension.end;
+      }
+      overallStart = overall.start;
+      overallEnd = overall.end;
       confidence = Math.max(confidence, best.score);
-      evidence.push(`Visible text: ${best.context.slice(0, 170)}`);
+      evidence.push(`Visible text: ${best.context}`);
     }
   }
 
@@ -116,7 +135,7 @@ export function parseOfficialPage(source: ConferenceSourceConfig, html: string, 
     ...options.eventKeywords,
   };
   const events = (Object.entries(eventKeywords) as Array<[ConferenceEvent["type"], string[]]>)
-    .map(([type, keywords]) => eventFromText(text, year, type, keywords))
+    .map(([type, keywords]) => eventFromText(text, year, type, keywords, overallStart, overallEnd))
     .filter((event): event is ConferenceEvent => Boolean(event));
 
   const status = explicitStatus(statusEvidence(metadata, evidence, overallStart, overallEnd));

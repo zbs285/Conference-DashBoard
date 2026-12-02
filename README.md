@@ -1,14 +1,14 @@
 # Conference Calendar · 学术会议日历
 
-一个纯本地、面向参会与招聘规划的 2026 计算机学术会议日历。会议目录来自用户提供的 `CCF_2026_国际学术会议精选_含权重Tag.xlsx`，UI 默认只显示 A级，并支持 A / B / C 多选，避免把 94 个目录条目一次性堆进日历。
+一个纯本地、面向参会与招聘规划的计算机学术会议日历，当前以 **2027 年**为主视图（2026 年数据保留，可通过右上角年份切换查看）。会议目录来自用户提供的 `CCF_2026_国际学术会议精选_含权重Tag.xlsx`，UI 默认只显示 A级，并支持 A / B / C 多选，避免把 94 个目录条目一次性堆进日历。
 
 页面只展示会议举办日期、地点、Main Conference、Workshop、Tutorial、Expo 等参会信息，不包含投稿截止日期、录用通知或 Camera-ready 日期。
 
 ## 关注级别
 
-- A级（表格权重甲）：7 个目录会议；2026 年实际展示 6 个，ICCV 当年不举办。
-- B级（表格权重乙）：23 个目录会议；2026 年实际展示 21 个，NAACL、COLING 当年不举办。
-- C级（表格权重丙）：64 个目录会议；2026 年实际展示 63 个，ILP 未找到可确认的 2026 独立届次。
+- A级（表格权重甲）：7 个目录会议；2027 年 7 个全部展示（ICCV 回归）。
+- B级（表格权重乙）：23 个目录会议；2027 年展示 21 个，ECCV、PPSN 为双数年会议不举办。
+- C级（表格权重丙）：64 个目录会议；2027 年展示 61 个，ACCV、ICPR 为双数年会议，ILP 未找到可确认的独立届次。
 
 A / B / C 级是对用户表格权重甲 / 乙 / 丙的 UI 映射，不等同于 CCF A/B/C。每条记录同时保留 `priority` 与 `ccfRank`，详情抽屉会分别展示。
 
@@ -83,7 +83,7 @@ npm run build
 npm run start
 ```
 
-访问地址仍是 [http://localhost:3000](http://localhost:3000)，结束时同样按 `Control + C`。
+访问地址仍是 [http://localhost:3000](http://localhost:3000)，结束时同样按 `Control + C`。生产模式在构建时读取一次数据，因此每次 `npm run sync` 之后需要重新 `npm run build` 才会展示新数据；日常使用建议直接 `npm run dev`（每次刷新都读取最新本地数据）。
 
 ### 同步会议信息
 
@@ -99,28 +99,68 @@ npm run sync
 npm run dev:sync
 ```
 
-同步需要联网，部分官网可能返回 403 或暂时不可访问；失败时程序会继续保留上一次可靠数据。也可以在网页右上角点击“同步官方信息”。
+同步需要联网，部分官网可能返回 403 或暂时不可访问；失败时程序会继续保留上一次可靠数据。也可以在网页右上角点击“同步 2027 官方信息”（按钮跟随当前选中的年份）。
+
+### 跨年切换
+
+页面右上角 `YEAR` 区域可在本地已有的年份之间切换（如 2027 / 2026）。默认展示数据中最新的年份，因此在 2026 年底同步完 2027 数据后，无需等到新年即可查看 2027 日历。
+
+### 开启一个新年份（例如 2028）
+
+同步程序只会“更新”本地已有的年度记录，不会凭空创建新年份记录。开启新年份的流程：
+
+```bash
+npm run bootstrap -- --year=2028   # 按目录生成该年 TBA 基础记录（自动跳过当年不举办的会议）
+npm run sync -- --year=2028        # 从官方网站逐个核验并填充日期
+npm run validate:data              # 校验数据一致性
+```
+
+`bootstrap` 会优先沿用上一年记录的人工整理元数据（priority / CCF 等级 / 学科等），并把官方来源 URL 指向新年份。
+
+## 发布为 GitHub Pages 网站
+
+仓库内置两条 GitHub Actions 工作流，可以把看板发布成任何人都能打开的静态网站（`https://<用户名>.github.io/Conference-DashBoard/`），无需自己维护服务器。
+
+### 一次性开启
+
+1. 把代码推送到 GitHub 仓库的 `main` 分支。
+2. 打开仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
+3. 手动触发一次 `Deploy static site to GitHub Pages` 工作流（或随便推一个提交），之后每次推送 `main` 都会自动重新构建发布。
+
+### 数据如何更新
+
+静态网站上没有同步按钮（访客只读）。数据更新有两种方式：
+
+- **手动**：本地运行 `npm run sync`，确认页面无误后 `git add data && git commit && git push`，Pages 会自动重新发布。
+- **自动**：仓库自带 `Sync official conference data` 工作流，每天（UTC 22:00 / 北京时间 06:00）在云端运行一次官方站点同步，有变化时自动提交并触发重新发布。不需要时在 **Actions** 里禁用该工作流即可；开启新年份后记得把其中的 `--year=2027` 改成新年份。
+
+### 本地预览静态版
+
+```bash
+npm run build:static          # 产出 out/ 目录（等价于线上 Pages 的内容）
+npx serve out                 # 或任何静态服务器，打开 http://localhost:3000
+```
+
+静态构建默认使用 `/Conference-DashBoard` 子路径（与仓库 Pages 地址一致）；仓库改名或部署为用户主站时，用 `NEXT_PUBLIC_BASE_PATH=/ npm run build:static` 覆盖。
 
 ## 开发与检查命令
 
 可用命令：
 
 ```bash
-npm run dev            # 启动网页
-npm run sync           # 检查已配置的官方会议网站
-npm run dev:sync       # 先同步，再启动网页
-npm run validate:data  # 校验目录与年度记录的一致性
+npm run dev              # 启动网页
+npm run sync             # 检查已配置的官方会议网站
+npm run dev:sync         # 先同步，再启动网页
+npm run bootstrap        # 为指定年份生成 TBA 基础记录
+npm run build:static     # 静态导出（GitHub Pages 用）
+npm run validate:data    # 校验目录与年度记录的一致性
 npm run test:sync-parser # 同步解析器回归检查
 npm run lint
 npm run typecheck
 npm run build
 ```
 
-也可以指定同步年份：
-
-```bash
-npm run sync -- --year=2027
-```
+`sync` / `bootstrap` / `validate:data` 都支持 `--year=YYYY`；缺省同步当前年份，`validate:data` 校验数据中出现的所有年份。
 
 ## 数据链路
 
@@ -138,21 +178,25 @@ app/                         Next.js 页面、布局和本地同步 API
 components/                  搜索、优先级筛选、日历、会议详情与地图
 config/conference-sources.ts 官方来源白名单和 parser 路由
 data/conference-catalog.json 表格导入的 94 个会议目录
-data/conferences.json        2026 年实际展示记录
+data/conferences.json        各年度实际展示记录（当前含 2026 与 2027）
 data/sync-status.json        最近同步结果与友好错误日志
 lib/conference-types.ts      会议、目录、来源、事件与同步类型
 lib/calendar-utils.ts        月历、跨周与跨月分段、重叠与会议状态
 lib/location-utils.ts        地区标签与地图坐标
 lib/sync/                    抓取、解析、校验、合并和同步编排
 scripts/parsers/             专门 parser 与 generic fallback
+scripts/bootstrap-year.ts    为新年份生成 TBA 基础记录
+scripts/build-static.mjs     GitHub Pages 静态导出构建
+.github/workflows/           Pages 自动发布 + 每日云端同步
 scripts/apply-2026-official-audit.ts  2026 官方信息审计迁移记录
+scripts/apply-2027-curation.ts        2027 官方信息审计迁移记录
 scripts/validate-conference-data.ts 目录和年度数据校验
 ```
 
 ## 新增一个会议
 
 1. 在 `data/conference-catalog.json` 增加目录条目，填写唯一 `id`、简称、全称、表格学科、CCF 等级、甲乙丙优先级、出版社和目录参考链接。
-2. 如果该会议在 2026 年实际举办，在 `data/conferences.json` 增加同 `seriesId` 的年度记录。未核实日期时使用 `status: "tba"`、日期 `null`、空地点/活动/来源数组，并写入 `notes: "Requires official verification"`。
+2. 如果该会议在目标年份实际举办，在 `data/conferences.json` 增加同 `seriesId` 的年度记录（或直接跑 `npm run bootstrap -- --year=YYYY`）。未核实日期时使用 `status: "tba"`、日期 `null`、空地点/活动/来源数组，并写入 `notes: "Requires official verification"`。
 3. 如果某年明确不举办，把年份加入目录条目的 `inactiveYears`，不要生成该年的 TBA 卡片。
 4. 如果需要自动同步，再在 `config/conference-sources.ts` 配置官方年度 URL、官方域名和 parser。
 5. 运行 `npm run validate:data`。
@@ -173,7 +217,7 @@ scripts/validate-conference-data.ts 目录和年度数据校验
 
 当前专门 parser：ICML、NeurIPS、ICLR、ACL 系列、CVPR 系列、SIGKDD、AAAI、IEEE 通用、ACM 通用。
 
-90 个活跃的 2026 会议都已配置官方来源。结构较稳定的系列使用上述专门 parser；其余会议使用 generic fallback，后续可以逐个替换，不影响前端或数据结构。
+绝大多数目录会议都已配置官方来源；`config/conference-sources.ts` 中的 URL 尽量使用 `{year}` / `{yearShort}` 模板，只有 URL 无固定规律的系列按届次硬编码。结构较稳定的系列使用专门 parser；其余会议使用 generic fallback，后续可以逐个替换，不影响前端或数据结构。
 
 ## 数据安全原则
 
@@ -186,17 +230,18 @@ scripts/validate-conference-data.ts 目录和年度数据校验
 - TBA、tentative、403/500、离线、解析失败或官网结构变化都不会清空旧数据。
 - 写入采用临时文件和原子替换；异常 JSON 不会被同步程序覆盖。
 
-## 2026 初始数据状态
+## 2027 数据状态（2026-12 审计）
 
-- 甲：6 个实际举办记录全部已有日期；ICCV 作为非 2026 会议不展示。
-- B级：21 个实际展示记录均已有官方日期；NAACL、COLING 不展示。
-- C级：63 个实际展示记录均已有官方日期；ILP 不展示。
-- 全部 90 个活跃记录中，76 个为 confirmed、13 个为 partial、1 个为 postponed，当前没有虚构的 TBA 卡片。
+- 2027 年共 89 条活跃记录：甲 7 · 乙 21 · 丙 61。
+- 其中 48 条已从官方网站核验日期（含 ICLR、ICML、CVPR、AAAI、ACL、IJCAI、ICCV 等甲等会议），其余保持 TBA，等官网公布后运行 `npm run sync -- --year=2027` 自动核验。
+- NeurIPS 2027 官方站点尚未上线（neurips.cc/Conferences/2027 暂为 404），记录保持 TBA。
+- 同一份数据仍保留完整 2026 记录（90 条，全部有官方日期），可在页面右上角切换查看。
 
 ## 已知限制
 
-- 表格是会议目录，不是 2026 日程表；多年一届会议仍需在每个新年份逐项核验，不能自动沿用 2026 日期。
+- 表格是会议目录，不是日程表；每年仍需逐项核验，不能自动沿用往年日期。
 - 官网结构差异很大，generic parser 会保守跳过表达不明确的真实信息。
 - 部分会议只公布整体日期，无法可靠拆分 Main / Workshop / Tutorial 时显示为 partial。
+- 双数年会议（ECCV、ACCV、ICPR、PPSN）与 ILP 已通过目录 `inactiveYears` 标注，不会生成 TBA 卡片；若某系列改为每年举办，需要同步更新目录与来源配置。
 - 同步依赖本机网络；官网返回 403 时会继续展示上一次可靠数据。
 - 第一版保留 `year` 和 URL 年份模板，但 UI 只展示系统当前年份。
