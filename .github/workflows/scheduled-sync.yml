@@ -24,8 +24,10 @@ jobs:
         run: npm run validate:data
       - name: Commit synced data (triggers the Pages deploy)
         run: |
-          if git diff --quiet data/conferences.json data/sync-status.json; then
-            echo "No data changes; skipping commit"
+          # Skip commits when only per-record verification timestamps moved.
+          strip() { jq 'map(.lastVerifiedAt = null) | sort_by(.id)' "$1"; }
+          if [ "$(strip data/conferences.json)" = "$(git show HEAD:data/conferences.json | jq 'map(.lastVerifiedAt = null) | sort_by(.id)')" ]; then
+            echo "Only verification timestamps changed; skipping commit"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
