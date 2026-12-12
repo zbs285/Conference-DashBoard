@@ -1,10 +1,10 @@
 {
-  "lastAttemptAt": "2026-12-10T10:13:10.377Z",
-  "lastSuccessfulSyncAt": "2026-12-10T10:13:23.636Z",
+  "lastAttemptAt": "2026-12-12T11:44:57.680Z",
+  "lastSuccessfulSyncAt": "2026-12-12T11:45:08.867Z",
   "checked": 89,
-  "verified": 48,
+  "verified": 49,
   "updated": 1,
-  "skipped": 22,
+  "skipped": 21,
   "failed": 19,
   "incomplete": 80,
   "running": false,
@@ -13,249 +13,243 @@
       "conferenceId": "neurips",
       "url": "https://neurips.cc/Conferences/2027",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:10.788Z"
+      "at": "2026-12-12T11:44:58.165Z"
     },
     {
       "conferenceId": "emnlp",
       "url": "https://2027.emnlp.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:11.215Z"
+      "at": "2026-12-12T11:44:58.383Z"
     },
     {
       "conferenceId": "siggraph",
       "url": "https://s2027.siggraph.org/",
       "message": "A differing date range lacks explicit conference-date evidence; A single date cannot replace an existing or TBA conference range",
-      "at": "2026-12-10T10:13:11.569Z"
+      "at": "2026-12-12T11:44:58.710Z"
     },
     {
       "conferenceId": "kdd",
       "url": "https://kdd2027.kdd.org/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:11.687Z"
+      "at": "2026-12-12T11:44:58.901Z"
     },
     {
       "conferenceId": "icra",
       "url": "https://2027.ieee-icra.org/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:12.396Z"
+      "at": "2026-12-12T11:44:59.223Z"
     },
     {
       "conferenceId": "iros",
       "url": "https://iros-pittsburgh.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:12.325Z"
+      "at": "2026-12-12T11:44:59.156Z"
     },
     {
       "conferenceId": "ieee-vis",
       "url": "https://ieeevis.org/",
       "message": "Official page returned an unexpectedly short response",
-      "at": "2026-12-10T10:13:13.035Z"
+      "at": "2026-12-12T11:44:59.647Z"
     },
     {
       "conferenceId": "ecai",
       "url": "https://2027.ecai.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:12.929Z"
+      "at": "2026-12-12T11:44:59.660Z"
     },
     {
       "conferenceId": "iccbr",
       "url": "https://2027.iccbr.org/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:13.394Z"
+      "at": "2026-12-12T11:45:00.248Z"
     },
     {
       "conferenceId": "kr",
       "url": "https://kr.org/KR27/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:13.410Z"
+      "at": "2026-12-12T11:45:00.085Z"
     },
     {
       "conferenceId": "colt",
       "url": "https://learningtheory.org/colt2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:13.262Z"
+      "at": "2026-12-12T11:44:59.903Z"
     },
     {
       "conferenceId": "coling",
       "url": "https://coling2027.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:13.404Z"
+      "at": "2026-12-12T11:45:00.044Z"
     },
     {
       "conferenceId": "bmvc",
       "url": "https://bmvc2027.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:13.571Z"
+      "at": "2026-12-12T11:45:00.088Z"
     },
     {
       "conferenceId": "acml",
       "url": "https://www.acml-conf.org/2027/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:14.518Z"
+      "at": "2026-12-12T11:45:00.949Z"
     },
     {
       "conferenceId": "alt",
       "url": "https://algorithmiclearningtheory.org/alt2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:13.675Z"
+      "at": "2026-12-12T11:45:00.310Z"
     },
     {
       "conferenceId": "aamas",
       "url": "https://www.ifaamas.org/previousaamas.html",
       "message": "Page does not contain year 2027; No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:13.922Z"
+      "at": "2026-12-12T11:45:00.578Z"
     },
     {
       "conferenceId": "ccs",
       "url": "https://www.sigsac.org/ccs/CCS2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:14.957Z"
+      "at": "2026-12-12T11:45:01.069Z"
     },
     {
       "conferenceId": "conll",
       "url": "https://www.conll.org/2027",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:15.086Z"
+      "at": "2026-12-12T11:45:01.297Z"
     },
     {
       "conferenceId": "crypto",
       "url": "https://www.iacr.org/cryptodb/data/conf.php?venue=crypto&year=2027",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:15.045Z"
+      "at": "2026-12-12T11:45:01.247Z"
     },
     {
       "conferenceId": "dac",
       "url": "https://dac.com/2027",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:15.152Z"
+      "at": "2026-12-12T11:45:01.480Z"
     },
     {
       "conferenceId": "dai",
       "url": "https://www.adai.ai/dai/2027/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:15.539Z"
+      "at": "2026-12-12T11:45:01.759Z"
     },
     {
       "conferenceId": "eurocrypt",
       "url": "https://www.iacr.org/cryptodb/data/conf.php?venue=eurocrypt&year=2027",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:15.335Z"
+      "at": "2026-12-12T11:45:01.559Z"
     },
     {
       "conferenceId": "fg",
       "url": "https://fg2027.ieee-biometrics.org/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:15.649Z"
+      "at": "2026-12-12T11:45:01.799Z"
     },
     {
       "conferenceId": "focs",
       "url": "https://focs.computer.org/2027/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:16.314Z"
+      "at": "2026-12-12T11:45:02.344Z"
     },
     {
       "conferenceId": "hpca",
       "url": "https://2027.hpca-conf.org/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:16.250Z"
+      "at": "2026-12-12T11:45:02.467Z"
     },
     {
       "conferenceId": "hpdc",
       "url": "https://hpdc.sci.utah.edu/2027/",
       "message": "Confidence 0.66 is below the update threshold; Official page marks dates as tba",
-      "at": "2026-12-10T10:13:16.477Z"
+      "at": "2026-12-12T11:45:02.475Z"
     },
     {
       "conferenceId": "icann",
       "url": "https://e-nns.org/icann2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:16.708Z"
+      "at": "2026-12-12T11:45:02.897Z"
     },
     {
       "conferenceId": "iconip",
       "url": "https://www.iconip2027.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:16.629Z"
+      "at": "2026-12-12T11:45:02.599Z"
     },
     {
       "conferenceId": "ictai",
       "url": "https://ictai.computer.org/2026/",
       "message": "Page does not contain year 2027; No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:17.534Z"
+      "at": "2026-12-12T11:45:03.013Z"
     },
     {
       "conferenceId": "ieee-cec",
       "url": "https://attend.ieee.org/cec-2027/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:17.008Z"
+      "at": "2026-12-12T11:45:03.383Z"
     },
     {
       "conferenceId": "ijcnn",
       "url": "https://www.inns.org/ijcnn-home",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:17.216Z"
+      "at": "2026-12-12T11:45:03.434Z"
     },
     {
       "conferenceId": "isca",
       "url": "https://www.iscaconf.org/isca2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:17.500Z"
+      "at": "2026-12-12T11:45:03.717Z"
     },
     {
       "conferenceId": "ksem",
       "url": "https://ksem2027.rosc.org.cn/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:17.943Z"
+      "at": "2026-12-12T11:45:04.106Z"
     },
     {
       "conferenceId": "micro",
       "url": "https://microarch.org/micro60/",
       "message": "Official site returned HTTP 404",
-      "at": "2026-12-10T10:13:18.070Z"
+      "at": "2026-12-12T11:45:04.252Z"
     },
     {
       "conferenceId": "nlpcc",
       "url": "https://tcci.ccf.org.cn/conference/2027/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:19.474Z"
-    },
-    {
-      "conferenceId": "oopsla",
-      "url": "https://conf.researchr.org/home/splash-2027",
-      "message": "A differing date range lacks explicit conference-date evidence",
-      "at": "2026-12-10T10:13:18.344Z"
+      "at": "2026-12-12T11:45:05.125Z"
     },
     {
       "conferenceId": "popl",
       "url": "https://popl27.sigplan.org/",
       "message": "A differing date range lacks explicit conference-date evidence; A single date cannot replace an existing or TBA conference range",
-      "at": "2026-12-10T10:13:19.698Z"
+      "at": "2026-12-12T11:45:05.734Z"
     },
     {
       "conferenceId": "pricai",
       "url": "https://2027.pricai.org/",
       "message": "fetch failed",
-      "at": "2026-12-10T10:13:19.437Z"
+      "at": "2026-12-12T11:45:05.332Z"
     },
     {
       "conferenceId": "soda",
       "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
       "message": "Official site returned HTTP 403",
-      "at": "2026-12-10T10:13:19.972Z"
+      "at": "2026-12-12T11:45:05.776Z"
     },
     {
       "conferenceId": "sosp",
       "url": "https://www.sigops.org/2016/sosp-2017/",
       "message": "Page does not contain year 2027; No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:23.068Z"
+      "at": "2026-12-12T11:45:08.848Z"
     },
     {
       "conferenceId": "stoc",
       "url": "https://acm-stoc.org/stoc2027/",
       "message": "No reliable event date range found; Confidence 0.00 is below the update threshold",
-      "at": "2026-12-10T10:13:20.362Z"
+      "at": "2026-12-12T11:45:05.955Z"
     }
   ],
   "message": "同步完成：检查 89 个会议，更新 1 个会议，80 个会议日期或日程尚未完整公布。",
-  "durationMs": 13259
+  "durationMs": 11187
 }
